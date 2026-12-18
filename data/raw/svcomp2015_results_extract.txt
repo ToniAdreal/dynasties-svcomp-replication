@@ -1,0 +1,18 @@
+Source: https://sv-comp.sosy-lab.org/2015/results/ (fetched 2026-12-18 via browser text)
+Ranking by Category (gold/silver/bronze):
+Arrays: SMACK+Corral, Ultimate Kojak, Ultimate Automizer
+BitVectors: ESBMC 1.24.1, CBMC, CPAchecker
+Concurrency: Lazy-CSeq, MU-CSeq, CBMC
+ControlFlow: CPAchecker, SeaHorn, ESBMC 1.24.1
+DeviceDrivers64: BLAST 2.7.3, SeaHorn, CPAchecker
+Floats: CBMC, CPAchecker, ESBMC 1.24.1
+HeapManipulation: Predator, SMACK+Corral, CBMC
+MemorySafety: CPAchecker, Predator, Cascade
+Recursive: SMACK+Corral, Ultimate Automizer, CPArec
+Sequentialized: ESBMC 1.24.1, CPAchecker, Ultimate Automizer
+Simple: SeaHorn, CPAchecker, SMACK+Corral
+Termination: AProVE, Ultimate Automizer, HIPTNT+
+Overall: CPAchecker, Ultimate Automizer, CBMC
+Participants (22): AProVE (Aachen, Germany), Beagle (Beijing, China), BLAST 2.7.3 (Moscow, Russia), Cascade (New York, USA), CBMC (London, UK), CPAchecker (Passau, Germany), CPArec (Taipei, Taiwan), ESBMC 1.24.1 (Bristol, UK), FOREST (Cantabria, Spain), Forester (Brno, Czechia), FuncTion (Paris, France), HIPTNT+ (Singapore), Lazy-CSeq (Southampton, UK), Map2Check (Manaus, Brazil), MU-CSeq (Stellenbosch, South Africa), Perentie (Sydney, Australia), Predator (Brno, Czechia), SeaHorn (Pittsburgh, USA), SMACK+Corral (Salt Lake City, USA), Ultimate Automizer (Freiburg, Germany), Ultimate Kojak (Freiburg, Germany), Unbounded Lazy-CSeq (Southampton, UK)
+Overall scores (5803 tasks, max 9562): CBMC 1731, CPAchecker 4889, ESBMC 1.24.1 -2161, SeaHorn -6228, Ultimate Automizer 2301, Ultimate Kojak 231; others opted out.
+Category task counts: Arrays 86, BitVectors 47, Concurrency 1003, ControlFlow 1927, DeviceDrivers64 1650, Floats 81, HeapManipulation 80, MemorySafety 205, Recursive 24, Sequentialized 261, Simple 46, Termination 393, Overall 5803.

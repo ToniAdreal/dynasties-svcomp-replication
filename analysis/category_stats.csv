@@ -1,0 +1,10 @@
+family,n_years,champion_retention_rate,top_family_pooled,top_family_share_pooled,is_meta
+ConcurrencySafety,11,0.4,CSeq,0.3485,False
+FalsificationOverall,10,0.3333,CPAchecker,0.5167,True
+JavaOverall,7,0.1667,CProver,0.3571,True
+MemSafety,11,0.4,Symbiotic,0.3056,False
+NoOverflows,9,0.375,Ultimate,0.7037,False
+Overall,11,0.5,CPAchecker,0.4848,True
+ReachSafety,11,0.4,CPAchecker,0.3583,False
+SoftwareSystems,11,0.4,CPAchecker,0.3939,False
+Termination,11,0.7,Ultimate,0.4242,False

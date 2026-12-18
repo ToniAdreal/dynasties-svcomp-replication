@@ -1,0 +1,307 @@
+year,category,harmonized,is_meta,rank,entry,family,technique,score,points_321
+2015,Arrays,ReachSafety,False,1,SMACK+Corral,SMACK,BMC/k-induction,,3
+2015,Arrays,ReachSafety,False,2,Ultimate Kojak,Ultimate,CEGAR,,2
+2015,Arrays,ReachSafety,False,3,Ultimate Automizer,Ultimate,CEGAR,,1
+2015,BitVectors,ReachSafety,False,1,ESBMC 1.24.1,ESBMC,BMC/k-induction,,3
+2015,BitVectors,ReachSafety,False,2,CBMC,CProver,BMC/k-induction,,2
+2015,BitVectors,ReachSafety,False,3,CPAchecker,CPAchecker,CEGAR,,1
+2015,Concurrency,ConcurrencySafety,False,1,Lazy-CSeq,CSeq,Concurrency sequentialization,,3
+2015,Concurrency,ConcurrencySafety,False,2,MU-CSeq,CSeq,Concurrency sequentialization,,2
+2015,Concurrency,ConcurrencySafety,False,3,CBMC,CProver,BMC/k-induction,,1
+2015,ControlFlow,ReachSafety,False,1,CPAchecker,CPAchecker,CEGAR,,3
+2015,ControlFlow,ReachSafety,False,2,SeaHorn,SeaHorn,CHC/Horn solving,,2
+2015,ControlFlow,ReachSafety,False,3,ESBMC 1.24.1,ESBMC,BMC/k-induction,,1
+2015,DeviceDrivers64,SoftwareSystems,False,1,BLAST 2.7.3,BLAST,CEGAR,,3
+2015,DeviceDrivers64,SoftwareSystems,False,2,SeaHorn,SeaHorn,CHC/Horn solving,,2
+2015,DeviceDrivers64,SoftwareSystems,False,3,CPAchecker,CPAchecker,CEGAR,,1
+2015,Floats,ReachSafety,False,1,CBMC,CProver,BMC/k-induction,,3
+2015,Floats,ReachSafety,False,2,CPAchecker,CPAchecker,CEGAR,,2
+2015,Floats,ReachSafety,False,3,ESBMC 1.24.1,ESBMC,BMC/k-induction,,1
+2015,HeapManipulation,MemSafety,False,1,Predator,Predator,Shape analysis,,3
+2015,HeapManipulation,MemSafety,False,2,SMACK+Corral,SMACK,BMC/k-induction,,2
+2015,HeapManipulation,MemSafety,False,3,CBMC,CProver,BMC/k-induction,,1
+2015,MemorySafety,MemSafety,False,1,CPAchecker,CPAchecker,CEGAR,,3
+2015,MemorySafety,MemSafety,False,2,Predator,Predator,Shape analysis,,2
+2015,MemorySafety,MemSafety,False,3,Cascade,Cascade,Abstract interpretation,,1
+2015,Recursive,ReachSafety,False,1,SMACK+Corral,SMACK,BMC/k-induction,,3
+2015,Recursive,ReachSafety,False,2,Ultimate Automizer,Ultimate,CEGAR,,2
+2015,Recursive,ReachSafety,False,3,CPArec,CPAchecker,CEGAR,,1
+2015,Sequentialized,ReachSafety,False,1,ESBMC 1.24.1,ESBMC,BMC/k-induction,,3
+2015,Sequentialized,ReachSafety,False,2,CPAchecker,CPAchecker,CEGAR,,2
+2015,Sequentialized,ReachSafety,False,3,Ultimate Automizer,Ultimate,CEGAR,,1
+2015,Simple,ReachSafety,False,1,SeaHorn,SeaHorn,CHC/Horn solving,,3
+2015,Simple,ReachSafety,False,2,CPAchecker,CPAchecker,CEGAR,,2
+2015,Simple,ReachSafety,False,3,SMACK+Corral,SMACK,BMC/k-induction,,1
+2015,Termination,Termination,False,1,AProVE,AProVE,Termination,,3
+2015,Termination,Termination,False,2,Ultimate Automizer,Ultimate,CEGAR,,2
+2015,Termination,Termination,False,3,HIPTNT+,HIPTNT,Termination,,1
+2015,Overall,Overall,True,1,CPAchecker,CPAchecker,CEGAR,,3
+2015,Overall,Overall,True,2,Ultimate Automizer,Ultimate,CEGAR,,2
+2015,Overall,Overall,True,3,CBMC,CProver,BMC/k-induction,,1
+2016,Arrays,ReachSafety,False,1,ESBMC,ESBMC,BMC/k-induction,,3
+2016,Arrays,ReachSafety,False,2,SMACK+Corral,SMACK,BMC/k-induction,,2
+2016,Arrays,ReachSafety,False,3,Symbiotic,Symbiotic,Symbolic execution,,1
+2016,BitVectors,ReachSafety,False,1,CPA-Seq,CPAchecker,CEGAR,,3
+2016,BitVectors,ReachSafety,False,2,ESBMC,ESBMC,BMC/k-induction,,2
+2016,BitVectors,ReachSafety,False,3,CPA-kInd,CPAchecker,BMC/k-induction,,1
+2016,Heap,MemSafety,False,1,PredatorHP,Predator,Shape analysis,,3
+2016,Heap,MemSafety,False,2,CPA-Seq,CPAchecker,CEGAR,,2
+2016,Heap,MemSafety,False,3,Cascade,Cascade,Abstract interpretation,,1
+2016,Floats,ReachSafety,False,1,2LS,2LS,BMC/k-induction,,3
+2016,Floats,ReachSafety,False,2,Ceagle,Ceagle,CEGAR,,2
+2016,Floats,ReachSafety,False,3,CBMC,CProver,BMC/k-induction,,1
+2016,IntegersControlFlow,ReachSafety,False,1,CPA-Seq,CPAchecker,CEGAR,,3
+2016,IntegersControlFlow,ReachSafety,False,2,CPA-kInd,CPAchecker,BMC/k-induction,,2
+2016,IntegersControlFlow,ReachSafety,False,3,SMACK+Corral,SMACK,BMC/k-induction,,1
+2016,Termination,Termination,False,1,AProVE,AProVE,Termination,,3
+2016,Termination,Termination,False,2,UAutomizer,Ultimate,CEGAR,,2
+2016,Termination,Termination,False,3,SeaHorn,SeaHorn,CHC/Horn solving,,1
+2016,Concurrency,ConcurrencySafety,False,1,MU-CSeq,CSeq,Concurrency sequentialization,,3
+2016,Concurrency,ConcurrencySafety,False,2,Lazy-CSeq,CSeq,Concurrency sequentialization,,2
+2016,Concurrency,ConcurrencySafety,False,3,CIVL,CIVL,Symbolic execution,,1
+2016,DeviceDriversLinux64,SoftwareSystems,False,1,CPA-RefSel,CPAchecker,CEGAR,,3
+2016,DeviceDriversLinux64,SoftwareSystems,False,2,CPA-Seq,CPAchecker,CEGAR,,2
+2016,DeviceDriversLinux64,SoftwareSystems,False,3,BLAST,BLAST,CEGAR,,1
+2016,FalsificationOverall,FalsificationOverall,True,1,UAutomizer,Ultimate,CEGAR,,3
+2016,FalsificationOverall,FalsificationOverall,True,2,SMACK+Corral,SMACK,BMC/k-induction,,2
+2016,FalsificationOverall,FalsificationOverall,True,3,CPA-kInd,CPAchecker,BMC/k-induction,,1
+2016,Overall,Overall,True,1,UAutomizer,Ultimate,CEGAR,,3
+2016,Overall,Overall,True,2,CPA-Seq,CPAchecker,CEGAR,,2
+2016,Overall,Overall,True,3,SMACK+Corral,SMACK,BMC/k-induction,,1
+2017,ReachSafety,ReachSafety,False,1,SMACK,SMACK,BMC/k-induction,,3
+2017,ReachSafety,ReachSafety,False,2,CPA-Seq,CPAchecker,CEGAR,,2
+2017,ReachSafety,ReachSafety,False,3,UAutomizer,Ultimate,CEGAR,,1
+2017,MemSafety,MemSafety,False,1,PredatorHP,Predator,Shape analysis,,3
+2017,MemSafety,MemSafety,False,2,UAutomizer,Ultimate,CEGAR,,2
+2017,MemSafety,MemSafety,False,3,Symbiotic,Symbiotic,Symbolic execution,,1
+2017,ConcurrencySafety,ConcurrencySafety,False,1,Yogar-CBMC,CProver,BMC/k-induction,,3
+2017,ConcurrencySafety,ConcurrencySafety,False,2,Lazy-CSeq-Abs,CSeq,Concurrency sequentialization,,2
+2017,ConcurrencySafety,ConcurrencySafety,False,3,Lazy-CSeq-Swarm,CSeq,Concurrency sequentialization,,1
+2017,Overflows,NoOverflows,False,1,SMACK,SMACK,BMC/k-induction,,3
+2017,Overflows,NoOverflows,False,2,UAutomizer,Ultimate,CEGAR,,2
+2017,Overflows,NoOverflows,False,3,UTaipan,Ultimate,CEGAR,,1
+2017,Termination,Termination,False,1,UAutomizer,Ultimate,CEGAR,,3
+2017,Termination,Termination,False,2,AProVE,AProVE,Termination,,2
+2017,Termination,Termination,False,3,CPA-Seq,CPAchecker,CEGAR,,1
+2017,SoftwareSystems,SoftwareSystems,False,1,SMACK,SMACK,BMC/k-induction,,3
+2017,SoftwareSystems,SoftwareSystems,False,2,UTaipan,Ultimate,CEGAR,,2
+2017,SoftwareSystems,SoftwareSystems,False,3,UAutomizer,Ultimate,CEGAR,,1
+2017,FalsificationOverall,FalsificationOverall,True,1,CBMC,CProver,BMC/k-induction,,3
+2017,FalsificationOverall,FalsificationOverall,True,2,ESBMC-kind,ESBMC,BMC/k-induction,,2
+2017,FalsificationOverall,FalsificationOverall,True,3,ESBMC-incr,ESBMC,BMC/k-induction,,1
+2017,Overall,Overall,True,1,UAutomizer,Ultimate,CEGAR,,3
+2017,Overall,Overall,True,2,SMACK,SMACK,BMC/k-induction,,2
+2017,Overall,Overall,True,3,CPA-Seq,CPAchecker,CEGAR,,1
+2018,ReachSafety,ReachSafety,False,1,CPA-Seq,CPAchecker,CEGAR,,3
+2018,ReachSafety,ReachSafety,False,2,VeriAbs,TCS,Abstraction + testing,,2
+2018,ReachSafety,ReachSafety,False,3,UAutomizer,Ultimate,CEGAR,,1
+2018,MemSafety,MemSafety,False,1,Symbiotic,Symbiotic,Symbolic execution,,3
+2018,MemSafety,MemSafety,False,2,PredatorHP,Predator,Shape analysis,,2
+2018,MemSafety,MemSafety,False,3,UKojak,Ultimate,CEGAR,,1
+2018,ConcurrencySafety,ConcurrencySafety,False,1,Yogar-CBMC,CProver,BMC/k-induction,,3
+2018,ConcurrencySafety,ConcurrencySafety,False,2,CPA-Seq,CPAchecker,CEGAR,,2
+2018,ConcurrencySafety,ConcurrencySafety,False,3,CBMC,CProver,BMC/k-induction,,1
+2018,NoOverflows,NoOverflows,False,1,UAutomizer,Ultimate,CEGAR,,3
+2018,NoOverflows,NoOverflows,False,2,CPA-Seq,CPAchecker,CEGAR,,2
+2018,NoOverflows,NoOverflows,False,3,UTaipan,Ultimate,CEGAR,,1
+2018,Termination,Termination,False,1,UAutomizer,Ultimate,CEGAR,,3
+2018,Termination,Termination,False,2,AProVE,AProVE,Termination,,2
+2018,Termination,Termination,False,3,CPA-Seq,CPAchecker,CEGAR,,1
+2018,SoftwareSystems,SoftwareSystems,False,1,CPA-BAM-BnB,CPAchecker,CEGAR,,3
+2018,SoftwareSystems,SoftwareSystems,False,2,UAutomizer,Ultimate,CEGAR,,2
+2018,SoftwareSystems,SoftwareSystems,False,3,CPA-BAM-Slicing,CPAchecker,CEGAR,,1
+2018,FalsificationOverall,FalsificationOverall,True,1,CPA-Seq,CPAchecker,CEGAR,,3
+2018,FalsificationOverall,FalsificationOverall,True,2,CBMC,CProver,BMC/k-induction,,2
+2018,FalsificationOverall,FalsificationOverall,True,3,Symbiotic,Symbiotic,Symbolic execution,,1
+2018,Overall,Overall,True,1,CPA-Seq,CPAchecker,CEGAR,,3
+2018,Overall,Overall,True,2,UAutomizer,Ultimate,CEGAR,,2
+2018,Overall,Overall,True,3,ESBMC-kind,ESBMC,BMC/k-induction,,1
+2019,ReachSafety,ReachSafety,False,1,VeriAbs,TCS,Abstraction + testing,,3
+2019,ReachSafety,ReachSafety,False,2,CPA-Seq,CPAchecker,CEGAR,,2
+2019,ReachSafety,ReachSafety,False,3,PeSCo,CPAchecker,CEGAR,,1
+2019,MemSafety,MemSafety,False,1,Symbiotic,Symbiotic,Symbolic execution,,3
+2019,MemSafety,MemSafety,False,2,PredatorHP,Predator,Shape analysis,,2
+2019,MemSafety,MemSafety,False,3,CPA-Seq,CPAchecker,CEGAR,,1
+2019,ConcurrencySafety,ConcurrencySafety,False,1,Yogar-CBMC,CProver,BMC/k-induction,,3
+2019,ConcurrencySafety,ConcurrencySafety,False,2,Lazy-CSeq,CSeq,Concurrency sequentialization,,2
+2019,ConcurrencySafety,ConcurrencySafety,False,3,CPA-Seq,CPAchecker,CEGAR,,1
+2019,NoOverflows,NoOverflows,False,1,UAutomizer,Ultimate,CEGAR,,3
+2019,NoOverflows,NoOverflows,False,2,UTaipan,Ultimate,CEGAR,,2
+2019,NoOverflows,NoOverflows,False,3,CPA-Seq,CPAchecker,CEGAR,,1
+2019,Termination,Termination,False,1,UAutomizer,Ultimate,CEGAR,,3
+2019,Termination,Termination,False,2,AProVE,AProVE,Termination,,2
+2019,Termination,Termination,False,3,CPA-Seq,CPAchecker,CEGAR,,1
+2019,SoftwareSystems,SoftwareSystems,False,1,CPA-BAM-BnB,CPAchecker,CEGAR,,3
+2019,SoftwareSystems,SoftwareSystems,False,2,CPA-Seq,CPAchecker,CEGAR,,2
+2019,SoftwareSystems,SoftwareSystems,False,3,VeriAbs,TCS,Abstraction + testing,,1
+2019,C-FalsificationOverall,FalsificationOverall,True,1,CPA-Seq,CPAchecker,CEGAR,,3
+2019,C-FalsificationOverall,FalsificationOverall,True,2,PeSCo,CPAchecker,CEGAR,,2
+2019,C-FalsificationOverall,FalsificationOverall,True,3,ESBMC-kind,ESBMC,BMC/k-induction,,1
+2019,C-Overall,Overall,True,1,CPA-Seq,CPAchecker,CEGAR,,3
+2019,C-Overall,Overall,True,2,PeSCo,CPAchecker,CEGAR,,2
+2019,C-Overall,Overall,True,3,UAutomizer,Ultimate,CEGAR,,1
+2019,Java-Overall,JavaOverall,True,1,JBMC,CProver,BMC/k-induction,,3
+2019,Java-Overall,JavaOverall,True,2,SPF,SPF,Symbolic execution,,2
+2019,Java-Overall,JavaOverall,True,3,JPF,JPF,Symbolic/explicit model checking,,1
+2020,ReachSafety,ReachSafety,False,1,VeriAbs,TCS,Abstraction + testing,5543,3
+2020,ReachSafety,ReachSafety,False,2,CPA-Seq,CPAchecker,CEGAR,4396,2
+2020,ReachSafety,ReachSafety,False,3,PeSCo,CPAchecker,CEGAR,4376,1
+2020,MemSafety,MemSafety,False,1,PredatorHP,Predator,Shape analysis,611,3
+2020,MemSafety,MemSafety,False,2,Symbiotic,Symbiotic,Symbolic execution,516,2
+2020,MemSafety,MemSafety,False,3,CPA-Seq,CPAchecker,CEGAR,355,1
+2020,ConcurrencySafety,ConcurrencySafety,False,1,Lazy-CSeq,CSeq,Concurrency sequentialization,1279,3
+2020,ConcurrencySafety,ConcurrencySafety,False,2,Yogar-Cbmc,CProver,BMC/k-induction,1275,2
+2020,ConcurrencySafety,ConcurrencySafety,False,3,CPA-Seq,CPAchecker,CEGAR,996,1
+2020,NoOverflows,NoOverflows,False,1,CPA-Seq,CPAchecker,CEGAR,483,3
+2020,NoOverflows,NoOverflows,False,2,UAutomizer,Ultimate,CEGAR,466,2
+2020,NoOverflows,NoOverflows,False,3,UTaipan,Ultimate,CEGAR,461,1
+2020,Termination,Termination,False,1,UAutomizer,Ultimate,CEGAR,2942,3
+2020,Termination,Termination,False,2,CPA-Seq,CPAchecker,CEGAR,1720,2
+2020,Termination,Termination,False,3,2ls,2LS,BMC/k-induction,1264,1
+2020,SoftwareSystems,SoftwareSystems,False,1,Symbiotic,Symbiotic,Symbolic execution,954,3
+2020,SoftwareSystems,SoftwareSystems,False,2,CPA-Seq,CPAchecker,CEGAR,746,2
+2020,SoftwareSystems,SoftwareSystems,False,3,CPA-BAM-BnB,CPAchecker,CEGAR,602,1
+2020,FalsificationOverall,FalsificationOverall,True,1,CPA-Seq,CPAchecker,CEGAR,2772,3
+2020,FalsificationOverall,FalsificationOverall,True,2,Symbiotic,Symbiotic,Symbolic execution,1828,2
+2020,FalsificationOverall,FalsificationOverall,True,3,Esbmc,ESBMC,BMC/k-induction,1639,1
+2020,Overall,Overall,True,1,CPA-Seq,CPAchecker,CEGAR,9219,3
+2020,Overall,Overall,True,2,UAutomizer,Ultimate,CEGAR,8178,2
+2020,Overall,Overall,True,3,PeSCo,CPAchecker,CEGAR,8023,1
+2020,JavaOverall,JavaOverall,True,1,Java-Ranger,Java-Ranger,Symbolic execution,549,3
+2020,JavaOverall,JavaOverall,True,2,JBmc,CProver,BMC/k-induction,527,2
+2020,JavaOverall,JavaOverall,True,3,JDart,JDart,Symbolic execution,524,1
+2021,ReachSafety,ReachSafety,False,1,VeriAbs,TCS,Abstraction + testing,5771,3
+2021,ReachSafety,ReachSafety,False,2,CPAchecker,CPAchecker,CEGAR,4764,2
+2021,ReachSafety,ReachSafety,False,3,PeSCo,CPAchecker,CEGAR,3864,1
+2021,MemSafety,MemSafety,False,1,Symbiotic,Symbiotic,Symbolic execution,3125,3
+2021,MemSafety,MemSafety,False,2,CPAchecker,CPAchecker,CEGAR,2992,2
+2021,MemSafety,MemSafety,False,3,UAutomizer,Ultimate,CEGAR,1615,1
+2021,ConcurrencySafety,ConcurrencySafety,False,1,Lazy-CSeq,CSeq,Concurrency sequentialization,1206,3
+2021,ConcurrencySafety,ConcurrencySafety,False,2,CPAchecker,CPAchecker,CEGAR,1050,2
+2021,ConcurrencySafety,ConcurrencySafety,False,3,UAutomizer,Ultimate,CEGAR,943,1
+2021,NoOverflows,NoOverflows,False,1,CPAchecker,CPAchecker,CEGAR,531,3
+2021,NoOverflows,NoOverflows,False,2,UAutomizer,Ultimate,CEGAR,512,2
+2021,NoOverflows,NoOverflows,False,3,UTaipan,Ultimate,CEGAR,506,1
+2021,Termination,Termination,False,1,UAutomizer,Ultimate,CEGAR,3019,3
+2021,Termination,Termination,False,2,CPAchecker,CPAchecker,CEGAR,1356,2
+2021,Termination,Termination,False,3,2LS,2LS,BMC/k-induction,1315,1
+2021,SoftwareSystems,SoftwareSystems,False,1,Symbiotic,Symbiotic,Symbolic execution,2001,3
+2021,SoftwareSystems,SoftwareSystems,False,2,SMACK,SMACK,BMC/k-induction,894,2
+2021,SoftwareSystems,SoftwareSystems,False,3,PeSCo,CPAchecker,CEGAR,878,1
+2021,FalsificationOverall,FalsificationOverall,True,1,CPAchecker,CPAchecker,CEGAR,4356,3
+2021,FalsificationOverall,FalsificationOverall,True,2,PeSCo,CPAchecker,CEGAR,4329,2
+2021,FalsificationOverall,FalsificationOverall,True,3,UAutomizer,Ultimate,CEGAR,3432,1
+2021,Overall,Overall,True,1,CPAchecker,CPAchecker,CEGAR,12217,3
+2021,Overall,Overall,True,2,PeSCo,CPAchecker,CEGAR,12208,2
+2021,Overall,Overall,True,3,UAutomizer,Ultimate,CEGAR,11769,1
+2021,JavaOverall,JavaOverall,True,1,Java-Ranger,Java-Ranger,Symbolic execution,630,3
+2021,JavaOverall,JavaOverall,True,2,JDart,JDart,Symbolic execution,623,2
+2021,JavaOverall,JavaOverall,True,3,JBMC,CProver,BMC/k-induction,603,1
+2022,ReachSafety,ReachSafety,False,1,VeriAbs,TCS,Abstraction + testing,6923,3
+2022,ReachSafety,ReachSafety,False,2,CPAchecker 2.1,CPAchecker,CEGAR,5572,2
+2022,ReachSafety,ReachSafety,False,3,PeSCo,CPAchecker,CEGAR,5080,1
+2022,MemSafety,MemSafety,False,1,Symbiotic,Symbiotic,Symbolic execution,,3
+2022,MemSafety,MemSafety,False,2,CPA-BAM-SMG,CPAchecker,CEGAR,,2
+2022,MemSafety,MemSafety,False,3,CPAchecker 2.1,CPAchecker,CEGAR,,1
+2022,ConcurrencySafety,ConcurrencySafety,False,1,Deagle,Deagle,BMC/k-induction,,3
+2022,ConcurrencySafety,ConcurrencySafety,False,2,CSeq,CSeq,Concurrency sequentialization,,2
+2022,ConcurrencySafety,ConcurrencySafety,False,3,UGemCutter,Ultimate,CEGAR,,1
+2022,NoOverflows,NoOverflows,False,1,CPAchecker 2.1,CPAchecker,CEGAR,,3
+2022,NoOverflows,NoOverflows,False,2,UAutomizer,Ultimate,CEGAR,,2
+2022,NoOverflows,NoOverflows,False,3,UTaipan,Ultimate,CEGAR,,1
+2022,Termination,Termination,False,1,UAutomizer,Ultimate,CEGAR,,3
+2022,Termination,Termination,False,2,AProVE,AProVE,Termination,,2
+2022,Termination,Termination,False,3,2LS,2LS,BMC/k-induction,,1
+2022,SoftwareSystems,SoftwareSystems,False,1,Symbiotic,Symbiotic,Symbolic execution,,3
+2022,SoftwareSystems,SoftwareSystems,False,2,CPAchecker 2.1,CPAchecker,CEGAR,,2
+2022,SoftwareSystems,SoftwareSystems,False,3,Graves-CPA,CPAchecker,CEGAR,,1
+2022,FalsificationOverall,FalsificationOverall,True,1,CPAchecker 2.1,CPAchecker,CEGAR,3835,3
+2022,FalsificationOverall,FalsificationOverall,True,2,PeSCo,CPAchecker,CEGAR,3683,2
+2022,FalsificationOverall,FalsificationOverall,True,3,Symbiotic,Symbiotic,Symbolic execution,3274,1
+2022,Overall,Overall,True,1,Symbiotic,Symbiotic,Symbolic execution,12249,3
+2022,Overall,Overall,True,2,CPAchecker 2.1,CPAchecker,CEGAR,11904,2
+2022,Overall,Overall,True,3,UAutomizer,Ultimate,CEGAR,11802,1
+2022,JavaOverall,JavaOverall,True,1,JDart,JDart,Symbolic execution,714,3
+2022,JavaOverall,JavaOverall,True,2,JBMC,CProver,BMC/k-induction,700,2
+2022,JavaOverall,JavaOverall,True,3,Java-Ranger,Java-Ranger,Symbolic execution,670,1
+2023,ReachSafety,ReachSafety,False,1,VeriAbs,TCS,Abstraction + testing,6628,3
+2023,ReachSafety,ReachSafety,False,2,VeriAbsL,TCS,Abstraction + testing,6478,2
+2023,ReachSafety,ReachSafety,False,3,PeSCo-CPA,CPAchecker,CEGAR,5576,1
+2023,MemSafety,MemSafety,False,1,Symbiotic,Symbiotic,Symbolic execution,,3
+2023,MemSafety,MemSafety,False,2,CPAchecker,CPAchecker,CEGAR,,2
+2023,MemSafety,MemSafety,False,3,UTaipan,Ultimate,CEGAR,,1
+2023,ConcurrencySafety,ConcurrencySafety,False,1,Deagle,Deagle,BMC/k-induction,,3
+2023,ConcurrencySafety,ConcurrencySafety,False,2,UAutomizer,Ultimate,CEGAR,,2
+2023,ConcurrencySafety,ConcurrencySafety,False,3,UGemCutter,Ultimate,CEGAR,,1
+2023,NoOverflows,NoOverflows,False,1,UAutomizer,Ultimate,CEGAR,,3
+2023,NoOverflows,NoOverflows,False,2,UTaipan,Ultimate,CEGAR,,2
+2023,NoOverflows,NoOverflows,False,3,UKojak,Ultimate,CEGAR,,1
+2023,Termination,Termination,False,1,VeriFuzz,TCS,Fuzzing/testing,,3
+2023,Termination,Termination,False,2,UAutomizer,Ultimate,CEGAR,,2
+2023,Termination,Termination,False,3,2LS,2LS,BMC/k-induction,,1
+2023,SoftwareSystems,SoftwareSystems,False,1,Symbiotic,Symbiotic,Symbolic execution,,3
+2023,SoftwareSystems,SoftwareSystems,False,2,Bubaak,Bubaak,CHC/Horn solving,,2
+2023,SoftwareSystems,SoftwareSystems,False,3,Mopsa,Mopsa,Abstract interpretation,,1
+2023,FalsificationOverall,FalsificationOverall,True,1,Bubaak,Bubaak,CHC/Horn solving,4313,3
+2023,FalsificationOverall,FalsificationOverall,True,2,PeSCo-CPA,CPAchecker,CEGAR,4258,2
+2023,FalsificationOverall,FalsificationOverall,True,3,CPAchecker,CPAchecker,CEGAR,4254,1
+2023,Overall,Overall,True,1,UAutomizer,Ultimate,CEGAR,19589,3
+2023,Overall,Overall,True,2,PeSCo-CPA,CPAchecker,CEGAR,14652,2
+2023,Overall,Overall,True,3,CPAchecker,CPAchecker,CEGAR,14559,1
+2023,JavaOverall,JavaOverall,True,1,JBMC,CProver,BMC/k-induction,667,3
+2023,JavaOverall,JavaOverall,True,2,GDart,GDart,Symbolic execution,652,2
+2023,JavaOverall,JavaOverall,True,3,MLB,MLB,Symbolic execution,495,1
+2024,ReachSafety,ReachSafety,False,1,VeriAbsL,TCS,Abstraction + testing,10735,3
+2024,ReachSafety,ReachSafety,False,2,VeriAbs,TCS,Abstraction + testing,10541,2
+2024,ReachSafety,ReachSafety,False,3,CPAchecker,CPAchecker,CEGAR,10084,1
+2024,MemSafety,MemSafety,False,1,PredatorHP,Predator,Shape analysis,,3
+2024,MemSafety,MemSafety,False,2,Symbiotic,Symbiotic,Symbolic execution,,2
+2024,MemSafety,MemSafety,False,3,UAutomizer,Ultimate,CEGAR,,1
+2024,ConcurrencySafety,ConcurrencySafety,False,1,Dartagnan,Dartagnan,Concurrency (SMT-based),,3
+2024,ConcurrencySafety,ConcurrencySafety,False,2,UGemCutter,Ultimate,CEGAR,,2
+2024,ConcurrencySafety,ConcurrencySafety,False,3,UAutomizer,Ultimate,CEGAR,,1
+2024,NoOverflows,NoOverflows,False,1,UAutomizer,Ultimate,CEGAR,,3
+2024,NoOverflows,NoOverflows,False,2,UTaipan,Ultimate,CEGAR,,2
+2024,NoOverflows,NoOverflows,False,3,CPAchecker,CPAchecker,CEGAR,,1
+2024,Termination,Termination,False,1,PROTON,TCS,Termination,,3
+2024,Termination,Termination,False,2,UAutomizer,Ultimate,CEGAR,,2
+2024,Termination,Termination,False,3,2LS,2LS,BMC/k-induction,,1
+2024,SoftwareSystems,SoftwareSystems,False,1,Mopsa,Mopsa,Abstract interpretation,,3
+2024,SoftwareSystems,SoftwareSystems,False,2,Bubaak-SpLit,Bubaak,CHC/Horn solving,,2
+2024,SoftwareSystems,SoftwareSystems,False,3,CPAchecker,CPAchecker,CEGAR,,1
+2024,FalsificationOverall,FalsificationOverall,True,1,CPAchecker,CPAchecker,CEGAR,4812,3
+2024,FalsificationOverall,FalsificationOverall,True,2,Symbiotic,Symbiotic,Symbolic execution,4050,2
+2024,FalsificationOverall,FalsificationOverall,True,3,UTaipan,Ultimate,CEGAR,3157,1
+2024,Overall,Overall,True,1,UAutomizer,Ultimate,CEGAR,26396,3
+2024,Overall,Overall,True,2,CPAchecker,CPAchecker,CEGAR,21568,2
+2024,Overall,Overall,True,3,UTaipan,Ultimate,CEGAR,18042,1
+2024,JavaOverall,JavaOverall,True,1,MLB,MLB,Symbolic execution,676,3
+2024,JavaOverall,JavaOverall,True,2,JBMC,CProver,BMC/k-induction,618,2
+2024,JavaOverall,JavaOverall,True,3,GDart,GDart,Symbolic execution,616,1
+2025,ReachSafety,ReachSafety,False,1,CPAchecker,CPAchecker,CEGAR,10368,3
+2025,ReachSafety,ReachSafety,False,2,ESBMC-kind,ESBMC,BMC/k-induction,8717,2
+2025,ReachSafety,ReachSafety,False,3,CPV,CPAchecker,CEGAR,7755,1
+2025,MemSafety,MemSafety,False,1,CPAchecker,CPAchecker,CEGAR,4892,3
+2025,MemSafety,MemSafety,False,2,Symbiotic,Symbiotic,Symbolic execution,4479,2
+2025,MemSafety,MemSafety,False,3,UAutomizer,Ultimate,CEGAR,3909,1
+2025,ConcurrencySafety,ConcurrencySafety,False,1,Deagle,Deagle,BMC/k-induction,4604,3
+2025,ConcurrencySafety,ConcurrencySafety,False,2,Dartagnan,Dartagnan,Concurrency (SMT-based),3385,2
+2025,ConcurrencySafety,ConcurrencySafety,False,3,UGemCutter,Ultimate,CEGAR,3144,1
+2025,NoOverflows,NoOverflows,False,1,UAutomizer,Ultimate,CEGAR,11074,3
+2025,NoOverflows,NoOverflows,False,2,UTaipan,Ultimate,CEGAR,10736,2
+2025,NoOverflows,NoOverflows,False,3,UKojak,Ultimate,CEGAR,8878,1
+2025,Termination,Termination,False,1,PROTON,TCS,Termination,3685,3
+2025,Termination,Termination,False,2,UAutomizer,Ultimate,CEGAR,3334,2
+2025,Termination,Termination,False,3,AProVE (KoAT + LoAT),AProVE,Termination,2219,1
+2025,SoftwareSystems,SoftwareSystems,False,1,CPAchecker,CPAchecker,CEGAR,2178,3
+2025,SoftwareSystems,SoftwareSystems,False,2,Mopsa,Mopsa,Abstract interpretation,2086,2
+2025,SoftwareSystems,SoftwareSystems,False,3,Symbiotic,Symbiotic,Symbolic execution,1822,1
+2025,FalsificationOverall,FalsificationOverall,True,1,CPAchecker,CPAchecker,CEGAR,6999,3
+2025,FalsificationOverall,FalsificationOverall,True,2,Symbiotic,Symbiotic,Symbolic execution,6459,2
+2025,FalsificationOverall,FalsificationOverall,True,3,Bubaak,Bubaak,CHC/Horn solving,5565,1
+2025,Overall,Overall,True,1,UAutomizer,Ultimate,CEGAR,29710,3
+2025,Overall,Overall,True,2,CPAchecker,CPAchecker,CEGAR,26786,2
+2025,Overall,Overall,True,3,Symbiotic,Symbiotic,Symbolic execution,20691,1
+2025,JavaOverall,JavaOverall,True,1,Java-Ranger,Java-Ranger,Symbolic execution,676,3
+2025,JavaOverall,JavaOverall,True,2,JBMC,CProver,BMC/k-induction,628,2
+2025,JavaOverall,JavaOverall,True,3,GDart,GDart,Symbolic execution,627,1

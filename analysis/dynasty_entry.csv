@@ -1,0 +1,66 @@
+unit,medal_years,medals,golds,overall_golds,points_321,max_champion_streak,dynasty_gate
+UAutomizer,10,42,17,5,89,6,True
+CPA-Seq,5,30,10,3,61,3,True
+CPAchecker,5,28,11,2,60,2,True
+Symbiotic,10,22,10,1,48,4,True
+VeriAbs,7,8,5,0,20,5,True
+UTaipan,9,13,0,0,18,0,True
+PredatorHP,6,6,4,0,16,2,True
+PeSCo,4,11,0,0,16,0,False
+SMACK+Corral,2,8,2,0,15,0,False
+CBMC,4,9,2,0,15,1,False
+AProVE,6,6,2,0,14,2,True
+Lazy-CSeq,5,5,3,0,13,2,True
+SMACK,2,5,3,0,13,1,False
+JBMC,6,6,2,0,13,1,True
+CPAchecker 2.1,1,6,2,0,13,1,False
+Java-Ranger,4,4,3,0,10,2,False
+Yogar-CBMC,3,3,3,0,9,3,True
+Deagle,3,3,3,0,9,2,False
+Ultimate Automizer,1,5,0,0,8,0,False
+ESBMC 1.24.1,1,4,2,0,8,0,False
+SeaHorn,2,4,1,0,8,0,False
+2LS,5,5,1,0,7,0,True
+CPA-BAM-BnB,3,3,2,0,7,2,False
+ESBMC-kind,4,4,0,0,6,0,False
+JDart,3,3,1,0,6,1,False
+Bubaak,2,3,1,0,6,1,False
+Mopsa,3,3,1,0,6,1,False
+PROTON,2,2,2,0,6,2,False
+MU-CSeq,2,2,1,0,5,1,False
+Predator,1,2,1,0,5,1,False
+ESBMC,1,2,1,0,5,0,False
+UGemCutter,4,4,0,0,5,0,False
+VeriAbsL,2,2,1,0,5,1,False
+PeSCo-CPA,1,3,0,0,5,0,False
+Dartagnan,2,2,1,0,5,1,False
+CPA-kInd,1,3,0,0,4,0,False
+GDart,3,3,0,0,4,0,False
+MLB,2,2,1,0,4,1,False
+BLAST 2.7.3,1,1,1,0,3,1,False
+CPA-RefSel,1,1,1,0,3,1,False
+UKojak,3,3,0,0,3,0,False
+VeriFuzz,1,1,1,0,3,1,False
+Ultimate Kojak,1,1,0,0,2,0,False
+Cascade,2,2,0,0,2,0,False
+Ceagle,1,1,0,0,2,0,False
+Lazy-CSeq-Abs,1,1,0,0,2,0,False
+SPF,1,1,0,0,2,0,False
+Yogar-Cbmc,1,1,0,0,2,0,False
+JBmc,1,1,0,0,2,0,False
+CPA-BAM-SMG,1,1,0,0,2,0,False
+CSeq,1,1,0,0,2,0,False
+Bubaak-SpLit,1,1,0,0,2,0,False
+CPArec,1,1,0,0,1,0,False
+HIPTNT+,1,1,0,0,1,0,False
+CIVL,1,1,0,0,1,0,False
+BLAST,1,1,0,0,1,0,False
+Lazy-CSeq-Swarm,1,1,0,0,1,0,False
+ESBMC-incr,1,1,0,0,1,0,False
+CPA-BAM-Slicing,1,1,0,0,1,0,False
+JPF,1,1,0,0,1,0,False
+2ls,1,1,0,0,1,0,False
+Esbmc,1,1,0,0,1,0,False
+Graves-CPA,1,1,0,0,1,0,False
+CPV,1,1,0,0,1,0,False
+AProVE (KoAT + LoAT),1,1,0,0,1,0,False

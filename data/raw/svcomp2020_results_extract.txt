@@ -1,0 +1,16 @@
+Source: official SV-COMP 2020 competition report (Beyer, TACAS 2020, LNCS 12079, pp. 347-367, DOI 10.1007/978-3-030-45237-7_21), Tables 7-8, fetched 2026-12-18 from https://www.sosy-lab.org/research/pub/2020-TACAS.Advances_in_Automatic_Software_Verification_SV-COMP_2020.pdf . The results web page https://sv-comp.sosy-lab.org/2020/results returned no extractable text via the fetch tool; the report tables are the official record and cross-checked against the Zenodo results archive DOI 10.5281/zenodo.3630205 (cited in report).
+Ranking (Table 8 top-three per category):
+ReachSafety: VeriAbs 5543, CPA-Seq 4396, PeSCo 4376
+MemSafety: PredatorHP 611, Symbiotic 516, CPA-Seq 355
+ConcurrencySafety: Lazy-CSeq 1279, Yogar-Cbmc 1275, CPA-Seq 996
+NoOverflows: CPA-Seq 483, UAutomizer 466, UTaipan 461
+Termination: UAutomizer 2942, CPA-Seq 1720, 2ls 1264
+SoftwareSystems: Symbiotic 954, CPA-Seq 746, CPA-BAM-BnB 602
+FalsificationOverall: CPA-Seq 2772, Symbiotic 1828, Esbmc 1639
+Overall (C-Overall): CPA-Seq 9219, UAutomizer 8178, PeSCo 8023
+JavaOverall: Java-Ranger 549, JBmc 527, JDart 524
+Participants (28 systems, 11 countries): 2ls, Brick, Cbmc, Coastal, CPA-BAM-BnB, CPA-Lockator, CPA-Seq, Dartagnan, Divine, Esbmc, Gacal, Java-Ranger, JayHorn, JBmc, JDart, Lazy-CSeq, Map2Check, PeSCo, Pinaka, PredatorHP, SPF, Symbiotic, UAutomizer, UKojak, UTaipan, VeriAbs, VeriFuzz, Yogar-Cbmc.
+Overall scores (11052 tasks, max 17328; 11 verifiers in C-Overall): 2ls 4924, Cbmc 3365, CPA-Seq 9219, Divine 1151, Esbmc 5567, PeSCo 8023, Symbiotic 5985, UAutomizer 8178, UKojak 3710, UTaipan 5057, VeriAbs 2656.
+Category scores (Table 7): 2ls Reach 2491 Mem 298 Conc 0 NoOv 340 Term 1264 SoftSys 13 Fals 914; Cbmc 2864 -162 554 268 499 30 1256; CPA-Seq 4396 355 996 483 1720 746 2772; Divine -76 71 550 0 0 -12 585; Esbmc 3481 334 325 264 777 500 1639; Symbiotic 2753 516 0 294 1022 954 1828; UAutomizer 2696 354 296 466 2942 591 893; UKojak 1702 231 0 387 0 501 1148; UTaipan 2185 316 289 461 0 482 805; VeriAbs 5543 0 0 0 0 244 273; PeSCo Reach 4376 Fals 1590 (other cells not legible in extraction); CPA-BAM-BnB SoftSys 602; CPA-Lockator Conc -387; Dartagnan Conc 173; Lazy-CSeq Conc 1279; Yogar-Cbmc Conc 1275; PredatorHP Mem 611; Pinaka Reach 2585 (other cells ambiguous in extraction, not used); VeriFuzz Reach 1206 (second value 146 ambiguous, not used); Map2Check -68 -89 (ambiguous, not used).
+JavaOverall scores (416 tasks, max 602): Coastal 472, Java-Ranger 549, JayHorn 278, JBmc 527, JDart 524, SPF 410.
+Category task counts: ReachSafety 4079, MemSafety 512, ConcurrencySafety 1082, NoOverflows 397, Termination 2043, SoftwareSystems 2939, FalsificationOverall 9009, Overall 11052, JavaOverall 416.

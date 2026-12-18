@@ -1,0 +1,17 @@
+Source: https://sv-comp.sosy-lab.org/2019/results/index.php (fetched 2026-12-18)
+Ranking by Category:
+ReachSafety: VeriAbs, CPA-Seq, PeSCo
+MemSafety: Symbiotic, PredatorHP, CPA-Seq
+ConcurrencySafety: Yogar-CBMC, Lazy-CSeq, CPA-Seq
+NoOverflows: UAutomizer, UTaipan, CPA-Seq
+Termination: UAutomizer, AProVE, CPA-Seq
+SoftwareSystems: CPA-BAM-BnB, CPA-Seq, VeriAbs
+C-FalsificationOverall: CPA-Seq, PeSCo, ESBMC-kind
+C-Overall: CPA-Seq, PeSCo, UAutomizer
+Java-Overall: JBMC, SPF, JPF
+Participants (31): 2LS (Sussex, UK), AProVE (RWTH Aachen, Germany), CBMC (AWS, UK), CBMC-Path (UCL, UK), CPA-BAM-BnB (ISP RAS, Russia), CPA-Lockator (ISP RAS, Russia), CPA-Seq (LMU Munich, Germany), DepthK (Manchester, UK), DIVINE-explicit (Masaryk, Czechia), DIVINE-SMT (Masaryk, Czechia), ESBMC-kind (Southampton, UK), JayHorn (Uppsala, Sweden), JBMC (Manchester, UK), JPF (KTH, Denmark), Lazy-CSeq (GSSI, Italy), Map2Check (UFRR, Brazil), PeSCo (Paderborn, Germany), Pinaka (IIT Hyderabad, India), PredatorHP (BUT Brno, Czechia), Skink (Macquarie, Australia), SMACK (Utah, USA), SPF (Stellenbosch, South Africa), Symbiotic (Masaryk, Czechia), UAutomizer (Freiburg, Germany), UKojak (Freiburg, Germany), UTaipan (Freiburg, Germany), VeriAbs (TCS, India), VeriFuzz (TCS Research, India), VIAP (HKUST, China), Yogar-CBMC (NUDT, China), Yogar-CBMC-Parallel (NUDT, China)
+C-Overall scores (10522 tasks, max 16663): 2LS 4174, CBMC 4341, CBMC-Path 1587, CPA-Seq 9329, DepthK 159, DIVINE-explicit 1547, DIVINE-SMT 726, ESBMC-kind 3636, PeSCo 8466, Symbiotic 6129, UAutomizer 6727, UKojak 2595, UTaipan 4188.
+Java-Overall scores (368 tasks, max 532): JayHorn 247, JBMC 470, JPF 290, SPF 365.
+ReachSafety scores (3831 tasks, max 6296): 2LS 2397, CBMC 2781, CBMC-Path 1657, CPA-Seq 4299, DepthK 986, DIVINE-explicit 1413, DIVINE-SMT 1778, ESBMC-kind 3404, PeSCo 4239, Symbiotic 3143, UAutomizer 3264, UKojak 2195, UTaipan 3012, VeriAbs 4638, VeriFuzz 1132. (SMACK marked *) disqualified in several categories.)
+MemSafety scores (434 tasks, max 649): 2LS 129, CBMC 60, CBMC-Path -59, CPA-Seq 349, DepthK -113, DIVINE-explicit 25, DIVINE-SMT -158, ESBMC-kind -208, Map2Check 38, PredatorHP 416, Symbiotic 426, UAutomizer -163, UKojak -211, UTaipan -91.
+Note: SMACK disqualified from several categories in 2019 (uses file names to set parameters). Java category added 2019.

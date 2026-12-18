@@ -1,0 +1,6803 @@
+{
+ "coverage": {
+  "years": [
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "n_medals": 306,
+  "categories_per_year": {
+   "2015": 13,
+   "2016": 10,
+   "2017": 8,
+   "2018": 8,
+   "2019": 9,
+   "2020": 9,
+   "2021": 9,
+   "2022": 9,
+   "2023": 9,
+   "2024": 9,
+   "2025": 9
+  },
+  "ranked_participants_per_year": {
+   "2015": 22,
+   "2016": 35,
+   "2017": 32,
+   "2018": 21,
+   "2019": 31,
+   "2020": 28,
+   "2021": 27,
+   "2022": 33,
+   "2023": 33,
+   "2024": 32,
+   "2025": 33
+  },
+  "listed_participants_per_year": {
+   "2015": 22,
+   "2016": 35,
+   "2017": 32,
+   "2018": 21,
+   "2019": 31,
+   "2020": 28,
+   "2021": 30,
+   "2022": 47,
+   "2023": 52,
+   "2024": 58,
+   "2025": 62
+  },
+  "distinct_medalist_entries": 65,
+  "distinct_medalist_families": 27,
+  "score_hhi_missing_years": [
+   2017
+  ]
+ },
+ "concentration": {
+  "entry_321_meta": [
+   {
+    "year": 2015,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 13,
+    "n_medals": 39,
+    "total_points": 78,
+    "n_medalists": 15,
+    "hhi": 0.1108,
+    "hhi_normalized": 0.0473,
+    "gini_participants": 0.6061,
+    "top1_share": 0.2179,
+    "top3_share": 0.4359,
+    "leader": "CPAchecker",
+    "leader_points": 17
+   },
+   {
+    "year": 2016,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 10,
+    "n_medals": 30,
+    "total_points": 60,
+    "n_medalists": 18,
+    "hhi": 0.0956,
+    "hhi_normalized": 0.0424,
+    "gini_participants": 0.7,
+    "top1_share": 0.2,
+    "top3_share": 0.4333,
+    "leader": "CPA-Seq",
+    "leader_points": 12
+   },
+   {
+    "year": 2017,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 48,
+    "n_medalists": 13,
+    "hhi": 0.1441,
+    "hhi_normalized": 0.0728,
+    "gini_participants": 0.7682,
+    "top1_share": 0.25,
+    "top3_share": 0.5625,
+    "leader": "UAutomizer",
+    "leader_points": 12
+   },
+   {
+    "year": 2018,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 48,
+    "n_medalists": 13,
+    "hhi": 0.1632,
+    "hhi_normalized": 0.0935,
+    "gini_participants": 0.6766,
+    "top1_share": 0.2917,
+    "top3_share": 0.6042,
+    "leader": "CPA-Seq",
+    "leader_points": 14
+   },
+   {
+    "year": 2019,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 15,
+    "hhi": 0.118,
+    "hhi_normalized": 0.055,
+    "gini_participants": 0.7025,
+    "top1_share": 0.2593,
+    "top3_share": 0.4815,
+    "leader": "CPA-Seq",
+    "leader_points": 14
+   },
+   {
+    "year": 2020,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 15,
+    "hhi": 0.1509,
+    "hhi_normalized": 0.0902,
+    "gini_participants": 0.7222,
+    "top1_share": 0.3148,
+    "top3_share": 0.5741,
+    "leader": "CPA-Seq",
+    "leader_points": 17
+   },
+   {
+    "year": 2021,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 12,
+    "hhi": 0.1646,
+    "hhi_normalized": 0.0887,
+    "gini_participants": 0.7654,
+    "top1_share": 0.3148,
+    "top3_share": 0.5926,
+    "leader": "CPAchecker",
+    "leader_points": 17
+   },
+   {
+    "year": 2022,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 16,
+    "hhi": 0.1241,
+    "hhi_normalized": 0.0658,
+    "gini_participants": 0.7351,
+    "top1_share": 0.2407,
+    "top3_share": 0.537,
+    "leader": "CPAchecker 2.1",
+    "leader_points": 13
+   },
+   {
+    "year": 2023,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 17,
+    "hhi": 0.0892,
+    "hhi_normalized": 0.0322,
+    "gini_participants": 0.6734,
+    "top1_share": 0.1852,
+    "top3_share": 0.3889,
+    "leader": "UAutomizer",
+    "leader_points": 10
+   },
+   {
+    "year": 2024,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 16,
+    "hhi": 0.0919,
+    "hhi_normalized": 0.0314,
+    "gini_participants": 0.6609,
+    "top1_share": 0.1852,
+    "top3_share": 0.4074,
+    "leader": "UAutomizer",
+    "leader_points": 10
+   },
+   {
+    "year": 2025,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 17,
+    "hhi": 0.1255,
+    "hhi_normalized": 0.0709,
+    "gini_participants": 0.725,
+    "top1_share": 0.2593,
+    "top3_share": 0.537,
+    "leader": "CPAchecker",
+    "leader_points": 14
+   }
+  ],
+  "entry_321_nometa": [
+   {
+    "year": 2015,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 12,
+    "n_medals": 36,
+    "total_points": 72,
+    "n_medalists": 15,
+    "hhi": 0.1038,
+    "hhi_normalized": 0.0398,
+    "gini_participants": 0.5922,
+    "top1_share": 0.1944,
+    "top3_share": 0.4306,
+    "leader": "CPAchecker",
+    "leader_points": 14
+   },
+   {
+    "year": 2016,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 48,
+    "n_medalists": 18,
+    "hhi": 0.0894,
+    "hhi_normalized": 0.0358,
+    "gini_participants": 0.6655,
+    "top1_share": 0.2083,
+    "top3_share": 0.375,
+    "leader": "CPA-Seq",
+    "leader_points": 10
+   },
+   {
+    "year": 2017,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 10,
+    "hhi": 0.1605,
+    "hhi_normalized": 0.0672,
+    "gini_participants": 0.8056,
+    "top1_share": 0.25,
+    "top3_share": 0.5833,
+    "leader": "SMACK",
+    "leader_points": 9
+   },
+   {
+    "year": 2018,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 12,
+    "hhi": 0.1451,
+    "hhi_normalized": 0.0673,
+    "gini_participants": 0.664,
+    "top1_share": 0.25,
+    "top3_share": 0.5556,
+    "leader": "UAutomizer",
+    "leader_points": 9
+   },
+   {
+    "year": 2019,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 11,
+    "hhi": 0.1235,
+    "hhi_normalized": 0.0358,
+    "gini_participants": 0.7527,
+    "top1_share": 0.2222,
+    "top3_share": 0.5,
+    "leader": "CPA-Seq",
+    "leader_points": 8
+   },
+   {
+    "year": 2020,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 11,
+    "hhi": 0.159,
+    "hhi_normalized": 0.0748,
+    "gini_participants": 0.7718,
+    "top1_share": 0.3056,
+    "top3_share": 0.5833,
+    "leader": "CPA-Seq",
+    "leader_points": 11
+   },
+   {
+    "year": 2021,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 9,
+    "hhi": 0.1806,
+    "hhi_normalized": 0.0781,
+    "gini_participants": 0.8045,
+    "top1_share": 0.3056,
+    "top3_share": 0.6667,
+    "leader": "CPAchecker",
+    "leader_points": 11
+   },
+   {
+    "year": 2022,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 13,
+    "hhi": 0.1235,
+    "hhi_normalized": 0.0504,
+    "gini_participants": 0.7626,
+    "top1_share": 0.2222,
+    "top3_share": 0.5278,
+    "leader": "CPAchecker 2.1",
+    "leader_points": 8
+   },
+   {
+    "year": 2023,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 14,
+    "hhi": 0.1065,
+    "hhi_normalized": 0.0377,
+    "gini_participants": 0.7256,
+    "top1_share": 0.1944,
+    "top3_share": 0.4444,
+    "leader": "UAutomizer",
+    "leader_points": 7
+   },
+   {
+    "year": 2024,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 13,
+    "hhi": 0.0957,
+    "hhi_normalized": 0.0203,
+    "gini_participants": 0.6823,
+    "top1_share": 0.1944,
+    "top3_share": 0.3611,
+    "leader": "UAutomizer",
+    "leader_points": 7
+   },
+   {
+    "year": 2025,
+    "unit": "entry",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 13,
+    "hhi": 0.1265,
+    "hhi_normalized": 0.0538,
+    "gini_participants": 0.7559,
+    "top1_share": 0.25,
+    "top3_share": 0.5,
+    "leader": "CPAchecker",
+    "leader_points": 9
+   }
+  ],
+  "entry_531_meta": [
+   {
+    "year": 2015,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 13,
+    "n_medals": 39,
+    "total_points": 117,
+    "n_medalists": 15,
+    "hhi": 0.1124,
+    "hhi_normalized": 0.049,
+    "gini_participants": 0.6127,
+    "top1_share": 0.2222,
+    "top3_share": 0.4444,
+    "leader": "CPAchecker",
+    "leader_points": 26
+   },
+   {
+    "year": 2016,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 10,
+    "n_medals": 30,
+    "total_points": 90,
+    "n_medalists": 18,
+    "hhi": 0.1027,
+    "hhi_normalized": 0.0499,
+    "gini_participants": 0.7187,
+    "top1_share": 0.2111,
+    "top3_share": 0.4444,
+    "leader": "CPA-Seq",
+    "leader_points": 19
+   },
+   {
+    "year": 2017,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 72,
+    "n_medalists": 13,
+    "hhi": 0.1532,
+    "hhi_normalized": 0.0826,
+    "gini_participants": 0.7804,
+    "top1_share": 0.25,
+    "top3_share": 0.5694,
+    "leader": "SMACK",
+    "leader_points": 18
+   },
+   {
+    "year": 2018,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 72,
+    "n_medalists": 13,
+    "hhi": 0.1748,
+    "hhi_normalized": 0.106,
+    "gini_participants": 0.7024,
+    "top1_share": 0.3056,
+    "top3_share": 0.625,
+    "leader": "CPA-Seq",
+    "leader_points": 22
+   },
+   {
+    "year": 2019,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 15,
+    "hhi": 0.1148,
+    "hhi_normalized": 0.0515,
+    "gini_participants": 0.7049,
+    "top1_share": 0.2469,
+    "top3_share": 0.4691,
+    "leader": "CPA-Seq",
+    "leader_points": 20
+   },
+   {
+    "year": 2020,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 15,
+    "hhi": 0.1593,
+    "hhi_normalized": 0.0992,
+    "gini_participants": 0.7474,
+    "top1_share": 0.321,
+    "top3_share": 0.5926,
+    "leader": "CPA-Seq",
+    "leader_points": 26
+   },
+   {
+    "year": 2021,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 12,
+    "hhi": 0.1727,
+    "hhi_normalized": 0.0975,
+    "gini_participants": 0.7746,
+    "top1_share": 0.3333,
+    "top3_share": 0.6049,
+    "leader": "CPAchecker",
+    "leader_points": 27
+   },
+   {
+    "year": 2022,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 16,
+    "hhi": 0.1324,
+    "hhi_normalized": 0.0746,
+    "gini_participants": 0.7565,
+    "top1_share": 0.2469,
+    "top3_share": 0.5556,
+    "leader": "CPAchecker 2.1",
+    "leader_points": 20
+   },
+   {
+    "year": 2023,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 17,
+    "hhi": 0.0965,
+    "hhi_normalized": 0.04,
+    "gini_participants": 0.6958,
+    "top1_share": 0.1975,
+    "top3_share": 0.4198,
+    "leader": "UAutomizer",
+    "leader_points": 16
+   },
+   {
+    "year": 2024,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 16,
+    "hhi": 0.0907,
+    "hhi_normalized": 0.0301,
+    "gini_participants": 0.6601,
+    "top1_share": 0.1852,
+    "top3_share": 0.3951,
+    "leader": "UAutomizer",
+    "leader_points": 15
+   },
+   {
+    "year": 2025,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 17,
+    "hhi": 0.1395,
+    "hhi_normalized": 0.0857,
+    "gini_participants": 0.752,
+    "top1_share": 0.284,
+    "top3_share": 0.5556,
+    "leader": "CPAchecker",
+    "leader_points": 23
+   }
+  ],
+  "entry_531_nometa": [
+   {
+    "year": 2015,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 12,
+    "n_medals": 36,
+    "total_points": 108,
+    "n_medalists": 15,
+    "hhi": 0.1051,
+    "hhi_normalized": 0.0412,
+    "gini_participants": 0.6002,
+    "top1_share": 0.1944,
+    "top3_share": 0.4352,
+    "leader": "CPAchecker",
+    "leader_points": 21
+   },
+   {
+    "year": 2016,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 72,
+    "n_medalists": 18,
+    "hhi": 0.0984,
+    "hhi_normalized": 0.0453,
+    "gini_participants": 0.6976,
+    "top1_share": 0.2222,
+    "top3_share": 0.4028,
+    "leader": "CPA-Seq",
+    "leader_points": 16
+   },
+   {
+    "year": 2017,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 10,
+    "hhi": 0.1701,
+    "hhi_normalized": 0.0779,
+    "gini_participants": 0.8183,
+    "top1_share": 0.2778,
+    "top3_share": 0.6111,
+    "leader": "SMACK",
+    "leader_points": 15
+   },
+   {
+    "year": 2018,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 12,
+    "hhi": 0.1529,
+    "hhi_normalized": 0.0759,
+    "gini_participants": 0.6896,
+    "top1_share": 0.2593,
+    "top3_share": 0.5741,
+    "leader": "UAutomizer",
+    "leader_points": 14
+   },
+   {
+    "year": 2019,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 11,
+    "hhi": 0.1193,
+    "hhi_normalized": 0.0313,
+    "gini_participants": 0.7503,
+    "top1_share": 0.1852,
+    "top3_share": 0.4815,
+    "leader": "CPA-Seq",
+    "leader_points": 10
+   },
+   {
+    "year": 2020,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 11,
+    "hhi": 0.1619,
+    "hhi_normalized": 0.0781,
+    "gini_participants": 0.7844,
+    "top1_share": 0.2963,
+    "top3_share": 0.5926,
+    "leader": "CPA-Seq",
+    "leader_points": 16
+   },
+   {
+    "year": 2021,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 9,
+    "hhi": 0.19,
+    "hhi_normalized": 0.0887,
+    "gini_participants": 0.8162,
+    "top1_share": 0.3148,
+    "top3_share": 0.6852,
+    "leader": "CPAchecker",
+    "leader_points": 17
+   },
+   {
+    "year": 2022,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 13,
+    "hhi": 0.1337,
+    "hhi_normalized": 0.0616,
+    "gini_participants": 0.7845,
+    "top1_share": 0.2222,
+    "top3_share": 0.5556,
+    "leader": "CPAchecker 2.1",
+    "leader_points": 12
+   },
+   {
+    "year": 2023,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 14,
+    "hhi": 0.118,
+    "hhi_normalized": 0.0501,
+    "gini_participants": 0.7531,
+    "top1_share": 0.2037,
+    "top3_share": 0.4815,
+    "leader": "UAutomizer",
+    "leader_points": 11
+   },
+   {
+    "year": 2024,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 13,
+    "hhi": 0.096,
+    "hhi_normalized": 0.0207,
+    "gini_participants": 0.691,
+    "top1_share": 0.1852,
+    "top3_share": 0.3704,
+    "leader": "UAutomizer",
+    "leader_points": 10
+   },
+   {
+    "year": 2025,
+    "unit": "entry",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 13,
+    "hhi": 0.1413,
+    "hhi_normalized": 0.0697,
+    "gini_participants": 0.7789,
+    "top1_share": 0.2778,
+    "top3_share": 0.537,
+    "leader": "CPAchecker",
+    "leader_points": 15
+   }
+  ],
+  "entry_gold_meta": [
+   {
+    "year": 2015,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 13,
+    "n_medals": 39,
+    "total_points": 13,
+    "n_medalists": 15,
+    "hhi": 0.1361,
+    "hhi_normalized": 0.0744,
+    "gini_participants": 0.6818,
+    "top1_share": 0.2308,
+    "top3_share": 0.5385,
+    "leader": "CPAchecker",
+    "leader_points": 3
+   },
+   {
+    "year": 2016,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 10,
+    "n_medals": 30,
+    "total_points": 10,
+    "n_medalists": 18,
+    "hhi": 0.14,
+    "hhi_normalized": 0.0894,
+    "gini_participants": 0.8057,
+    "top1_share": 0.2,
+    "top3_share": 0.5,
+    "leader": "CPA-Seq",
+    "leader_points": 2
+   },
+   {
+    "year": 2017,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 8,
+    "n_medalists": 13,
+    "hhi": 0.25,
+    "hhi_normalized": 0.1875,
+    "gini_participants": 0.8828,
+    "top1_share": 0.375,
+    "top3_share": 0.75,
+    "leader": "SMACK",
+    "leader_points": 3
+   },
+   {
+    "year": 2018,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 8,
+    "n_medalists": 13,
+    "hhi": 0.25,
+    "hhi_normalized": 0.1875,
+    "gini_participants": 0.8214,
+    "top1_share": 0.375,
+    "top3_share": 0.75,
+    "leader": "CPA-Seq",
+    "leader_points": 3
+   },
+   {
+    "year": 2019,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 15,
+    "hhi": 0.1605,
+    "hhi_normalized": 0.1005,
+    "gini_participants": 0.81,
+    "top1_share": 0.2222,
+    "top3_share": 0.5556,
+    "leader": "CPA-Seq",
+    "leader_points": 2
+   },
+   {
+    "year": 2020,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 15,
+    "hhi": 0.1852,
+    "hhi_normalized": 0.127,
+    "gini_participants": 0.7976,
+    "top1_share": 0.3333,
+    "top3_share": 0.5556,
+    "leader": "CPA-Seq",
+    "leader_points": 3
+   },
+   {
+    "year": 2021,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 12,
+    "hhi": 0.2099,
+    "hhi_normalized": 0.138,
+    "gini_participants": 0.8313,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "CPAchecker",
+    "leader_points": 3
+   },
+   {
+    "year": 2022,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 16,
+    "hhi": 0.2099,
+    "hhi_normalized": 0.1572,
+    "gini_participants": 0.862,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "Symbiotic",
+    "leader_points": 3
+   },
+   {
+    "year": 2023,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 17,
+    "hhi": 0.1605,
+    "hhi_normalized": 0.108,
+    "gini_participants": 0.8215,
+    "top1_share": 0.2222,
+    "top3_share": 0.5556,
+    "leader": "Symbiotic",
+    "leader_points": 2
+   },
+   {
+    "year": 2024,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 16,
+    "hhi": 0.1358,
+    "hhi_normalized": 0.0782,
+    "gini_participants": 0.7743,
+    "top1_share": 0.2222,
+    "top3_share": 0.4444,
+    "leader": "UAutomizer",
+    "leader_points": 2
+   },
+   {
+    "year": 2025,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 17,
+    "hhi": 0.284,
+    "hhi_normalized": 0.2392,
+    "gini_participants": 0.8956,
+    "top1_share": 0.4444,
+    "top3_share": 0.7778,
+    "leader": "CPAchecker",
+    "leader_points": 4
+   }
+  ],
+  "entry_gold_nometa": [
+   {
+    "year": 2015,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 12,
+    "n_medals": 36,
+    "total_points": 12,
+    "n_medalists": 15,
+    "hhi": 0.125,
+    "hhi_normalized": 0.0625,
+    "gini_participants": 0.6591,
+    "top1_share": 0.1667,
+    "top3_share": 0.5,
+    "leader": "SMACK+Corral",
+    "leader_points": 2
+   },
+   {
+    "year": 2016,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 8,
+    "n_medalists": 18,
+    "hhi": 0.1562,
+    "hhi_normalized": 0.1066,
+    "gini_participants": 0.8214,
+    "top1_share": 0.25,
+    "top3_share": 0.5,
+    "leader": "CPA-Seq",
+    "leader_points": 2
+   },
+   {
+    "year": 2017,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 10,
+    "hhi": 0.3333,
+    "hhi_normalized": 0.2593,
+    "gini_participants": 0.9062,
+    "top1_share": 0.5,
+    "top3_share": 0.8333,
+    "leader": "SMACK",
+    "leader_points": 3
+   },
+   {
+    "year": 2018,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 12,
+    "hhi": 0.2222,
+    "hhi_normalized": 0.1515,
+    "gini_participants": 0.7937,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "UAutomizer",
+    "leader_points": 2
+   },
+   {
+    "year": 2019,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 11,
+    "hhi": 0.2222,
+    "hhi_normalized": 0.1444,
+    "gini_participants": 0.8602,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "UAutomizer",
+    "leader_points": 2
+   },
+   {
+    "year": 2020,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 11,
+    "hhi": 0.1667,
+    "hhi_normalized": 0.0833,
+    "gini_participants": 0.7857,
+    "top1_share": 0.1667,
+    "top3_share": 0.5,
+    "leader": "VeriAbs",
+    "leader_points": 1
+   },
+   {
+    "year": 2021,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 9,
+    "hhi": 0.2222,
+    "hhi_normalized": 0.125,
+    "gini_participants": 0.8395,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "Symbiotic",
+    "leader_points": 2
+   },
+   {
+    "year": 2022,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 13,
+    "hhi": 0.2222,
+    "hhi_normalized": 0.1574,
+    "gini_participants": 0.8687,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "Symbiotic",
+    "leader_points": 2
+   },
+   {
+    "year": 2023,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 14,
+    "hhi": 0.2222,
+    "hhi_normalized": 0.1624,
+    "gini_participants": 0.8687,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "Symbiotic",
+    "leader_points": 2
+   },
+   {
+    "year": 2024,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 13,
+    "hhi": 0.1667,
+    "hhi_normalized": 0.0972,
+    "gini_participants": 0.8125,
+    "top1_share": 0.1667,
+    "top3_share": 0.5,
+    "leader": "VeriAbsL",
+    "leader_points": 1
+   },
+   {
+    "year": 2025,
+    "unit": "entry",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 13,
+    "hhi": 0.3333,
+    "hhi_normalized": 0.2778,
+    "gini_participants": 0.9091,
+    "top1_share": 0.5,
+    "top3_share": 0.8333,
+    "leader": "CPAchecker",
+    "leader_points": 3
+   }
+  ],
+  "family_321_meta": [
+   {
+    "year": 2015,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 13,
+    "n_medals": 39,
+    "total_points": 78,
+    "n_medalists": 12,
+    "hhi": 0.1236,
+    "hhi_normalized": 0.0439,
+    "gini_participants": 0.5798,
+    "top1_share": 0.2308,
+    "top3_share": 0.4744,
+    "leader": "CPAchecker",
+    "leader_points": 18
+   },
+   {
+    "year": 2016,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 10,
+    "n_medals": 30,
+    "total_points": 60,
+    "n_medalists": 15,
+    "hhi": 0.1522,
+    "hhi_normalized": 0.0917,
+    "gini_participants": 0.7235,
+    "top1_share": 0.3167,
+    "top3_share": 0.55,
+    "leader": "CPAchecker",
+    "leader_points": 19
+   },
+   {
+    "year": 2017,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 48,
+    "n_medalists": 9,
+    "hhi": 0.1866,
+    "hhi_normalized": 0.085,
+    "gini_participants": 0.7375,
+    "top1_share": 0.3125,
+    "top3_share": 0.6667,
+    "leader": "Ultimate",
+    "leader_points": 15
+   },
+   {
+    "year": 2018,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 48,
+    "n_medalists": 8,
+    "hhi": 0.2422,
+    "hhi_normalized": 0.1339,
+    "gini_participants": 0.7278,
+    "top1_share": 0.375,
+    "top3_share": 0.7708,
+    "leader": "CPAchecker",
+    "leader_points": 18
+   },
+   {
+    "year": 2019,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 11,
+    "hhi": 0.2209,
+    "hhi_normalized": 0.1429,
+    "gini_participants": 0.7352,
+    "top1_share": 0.4074,
+    "top3_share": 0.6852,
+    "leader": "CPAchecker",
+    "leader_points": 22
+   },
+   {
+    "year": 2020,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 11,
+    "hhi": 0.1948,
+    "hhi_normalized": 0.1143,
+    "gini_participants": 0.7148,
+    "top1_share": 0.3704,
+    "top3_share": 0.6481,
+    "leader": "CPAchecker",
+    "leader_points": 20
+   },
+   {
+    "year": 2021,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 10,
+    "hhi": 0.2407,
+    "hhi_normalized": 0.1564,
+    "gini_participants": 0.7505,
+    "top1_share": 0.4259,
+    "top3_share": 0.7222,
+    "leader": "CPAchecker",
+    "leader_points": 23
+   },
+   {
+    "year": 2022,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 11,
+    "hhi": 0.1941,
+    "hhi_normalized": 0.1135,
+    "gini_participants": 0.7685,
+    "top1_share": 0.3519,
+    "top3_share": 0.6852,
+    "leader": "CPAchecker",
+    "leader_points": 19
+   },
+   {
+    "year": 2023,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 11,
+    "hhi": 0.1564,
+    "hhi_normalized": 0.072,
+    "gini_participants": 0.7359,
+    "top1_share": 0.2778,
+    "top3_share": 0.5926,
+    "leader": "Ultimate",
+    "leader_points": 15
+   },
+   {
+    "year": 2024,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 12,
+    "hhi": 0.1529,
+    "hhi_normalized": 0.0759,
+    "gini_participants": 0.7037,
+    "top1_share": 0.2963,
+    "top3_share": 0.5926,
+    "leader": "Ultimate",
+    "leader_points": 16
+   },
+   {
+    "year": 2025,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 54,
+    "n_medalists": 13,
+    "hhi": 0.1632,
+    "hhi_normalized": 0.0935,
+    "gini_participants": 0.7207,
+    "top1_share": 0.2778,
+    "top3_share": 0.6296,
+    "leader": "CPAchecker",
+    "leader_points": 15
+   }
+  ],
+  "family_321_nometa": [
+   {
+    "year": 2015,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 12,
+    "n_medals": 36,
+    "total_points": 72,
+    "n_medalists": 12,
+    "hhi": 0.1161,
+    "hhi_normalized": 0.0358,
+    "gini_participants": 0.5602,
+    "top1_share": 0.2083,
+    "top3_share": 0.4444,
+    "leader": "CPAchecker",
+    "leader_points": 15
+   },
+   {
+    "year": 2016,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 48,
+    "n_medalists": 15,
+    "hhi": 0.1545,
+    "hhi_normalized": 0.0941,
+    "gini_participants": 0.7037,
+    "top1_share": 0.3333,
+    "top3_share": 0.5417,
+    "leader": "CPAchecker",
+    "leader_points": 16
+   },
+   {
+    "year": 2017,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 8,
+    "hhi": 0.2052,
+    "hhi_normalized": 0.0917,
+    "gini_participants": 0.7556,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "Ultimate",
+    "leader_points": 12
+   },
+   {
+    "year": 2018,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 7,
+    "hhi": 0.233,
+    "hhi_normalized": 0.1052,
+    "gini_participants": 0.7185,
+    "top1_share": 0.3333,
+    "top3_share": 0.75,
+    "leader": "CPAchecker",
+    "leader_points": 12
+   },
+   {
+    "year": 2019,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 8,
+    "hhi": 0.196,
+    "hhi_normalized": 0.0811,
+    "gini_participants": 0.7472,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "CPAchecker",
+    "leader_points": 12
+   },
+   {
+    "year": 2020,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 8,
+    "hhi": 0.2022,
+    "hhi_normalized": 0.0882,
+    "gini_participants": 0.7528,
+    "top1_share": 0.3611,
+    "top3_share": 0.6667,
+    "leader": "CPAchecker",
+    "leader_points": 13
+   },
+   {
+    "year": 2021,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 7,
+    "hhi": 0.2253,
+    "hhi_normalized": 0.0962,
+    "gini_participants": 0.7807,
+    "top1_share": 0.3611,
+    "top3_share": 0.75,
+    "leader": "CPAchecker",
+    "leader_points": 13
+   },
+   {
+    "year": 2022,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 8,
+    "hhi": 0.1975,
+    "hhi_normalized": 0.0829,
+    "gini_participants": 0.7986,
+    "top1_share": 0.3333,
+    "top3_share": 0.6944,
+    "leader": "CPAchecker",
+    "leader_points": 12
+   },
+   {
+    "year": 2023,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 8,
+    "hhi": 0.2068,
+    "hhi_normalized": 0.0935,
+    "gini_participants": 0.8019,
+    "top1_share": 0.3333,
+    "top3_share": 0.7222,
+    "leader": "Ultimate",
+    "leader_points": 12
+   },
+   {
+    "year": 2024,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 9,
+    "hhi": 0.1775,
+    "hhi_normalized": 0.0747,
+    "gini_participants": 0.7536,
+    "top1_share": 0.3056,
+    "top3_share": 0.6111,
+    "leader": "Ultimate",
+    "leader_points": 11
+   },
+   {
+    "year": 2025,
+    "unit": "family",
+    "scheme": "321",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 36,
+    "n_medalists": 9,
+    "hhi": 0.1852,
+    "hhi_normalized": 0.0833,
+    "gini_participants": 0.7708,
+    "top1_share": 0.2778,
+    "top3_share": 0.6389,
+    "leader": "CPAchecker",
+    "leader_points": 10
+   }
+  ],
+  "family_531_meta": [
+   {
+    "year": 2015,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 13,
+    "n_medals": 39,
+    "total_points": 117,
+    "n_medalists": 12,
+    "hhi": 0.1232,
+    "hhi_normalized": 0.0435,
+    "gini_participants": 0.5769,
+    "top1_share": 0.2308,
+    "top3_share": 0.4701,
+    "leader": "CPAchecker",
+    "leader_points": 27
+   },
+   {
+    "year": 2016,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 10,
+    "n_medals": 30,
+    "total_points": 90,
+    "n_medalists": 15,
+    "hhi": 0.1595,
+    "hhi_normalized": 0.0995,
+    "gini_participants": 0.7424,
+    "top1_share": 0.3222,
+    "top3_share": 0.5556,
+    "leader": "CPAchecker",
+    "leader_points": 29
+   },
+   {
+    "year": 2017,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 72,
+    "n_medalists": 9,
+    "hhi": 0.1929,
+    "hhi_normalized": 0.092,
+    "gini_participants": 0.7472,
+    "top1_share": 0.3056,
+    "top3_share": 0.6944,
+    "leader": "Ultimate",
+    "leader_points": 22
+   },
+   {
+    "year": 2018,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 72,
+    "n_medalists": 8,
+    "hhi": 0.2488,
+    "hhi_normalized": 0.1415,
+    "gini_participants": 0.7352,
+    "top1_share": 0.3889,
+    "top3_share": 0.7778,
+    "leader": "CPAchecker",
+    "leader_points": 28
+   },
+   {
+    "year": 2019,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 11,
+    "hhi": 0.2163,
+    "hhi_normalized": 0.1379,
+    "gini_participants": 0.7414,
+    "top1_share": 0.3951,
+    "top3_share": 0.6914,
+    "leader": "CPAchecker",
+    "leader_points": 32
+   },
+   {
+    "year": 2020,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 11,
+    "hhi": 0.1898,
+    "hhi_normalized": 0.1087,
+    "gini_participants": 0.7167,
+    "top1_share": 0.358,
+    "top3_share": 0.642,
+    "leader": "CPAchecker",
+    "leader_points": 29
+   },
+   {
+    "year": 2021,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 10,
+    "hhi": 0.2422,
+    "hhi_normalized": 0.158,
+    "gini_participants": 0.7537,
+    "top1_share": 0.4321,
+    "top3_share": 0.716,
+    "leader": "CPAchecker",
+    "leader_points": 35
+   },
+   {
+    "year": 2022,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 11,
+    "hhi": 0.1928,
+    "hhi_normalized": 0.1121,
+    "gini_participants": 0.7731,
+    "top1_share": 0.3457,
+    "top3_share": 0.679,
+    "leader": "CPAchecker",
+    "leader_points": 28
+   },
+   {
+    "year": 2023,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 11,
+    "hhi": 0.1559,
+    "hhi_normalized": 0.0715,
+    "gini_participants": 0.7397,
+    "top1_share": 0.2716,
+    "top3_share": 0.5802,
+    "leader": "Ultimate",
+    "leader_points": 22
+   },
+   {
+    "year": 2024,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 12,
+    "hhi": 0.1486,
+    "hhi_normalized": 0.0712,
+    "gini_participants": 0.7042,
+    "top1_share": 0.284,
+    "top3_share": 0.5802,
+    "leader": "Ultimate",
+    "leader_points": 23
+   },
+   {
+    "year": 2025,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 81,
+    "n_medalists": 13,
+    "hhi": 0.1699,
+    "hhi_normalized": 0.1008,
+    "gini_participants": 0.7341,
+    "top1_share": 0.2963,
+    "top3_share": 0.6296,
+    "leader": "CPAchecker",
+    "leader_points": 24
+   }
+  ],
+  "family_531_nometa": [
+   {
+    "year": 2015,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 12,
+    "n_medals": 36,
+    "total_points": 108,
+    "n_medalists": 12,
+    "hhi": 0.1154,
+    "hhi_normalized": 0.035,
+    "gini_participants": 0.5586,
+    "top1_share": 0.2037,
+    "top3_share": 0.4444,
+    "leader": "CPAchecker",
+    "leader_points": 22
+   },
+   {
+    "year": 2016,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 72,
+    "n_medalists": 15,
+    "hhi": 0.1674,
+    "hhi_normalized": 0.108,
+    "gini_participants": 0.7346,
+    "top1_share": 0.3472,
+    "top3_share": 0.5694,
+    "leader": "CPAchecker",
+    "leader_points": 25
+   },
+   {
+    "year": 2017,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 8,
+    "hhi": 0.2078,
+    "hhi_normalized": 0.0947,
+    "gini_participants": 0.763,
+    "top1_share": 0.3148,
+    "top3_share": 0.6852,
+    "leader": "Ultimate",
+    "leader_points": 17
+   },
+   {
+    "year": 2018,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 7,
+    "hhi": 0.2291,
+    "hhi_normalized": 0.1006,
+    "gini_participants": 0.716,
+    "top1_share": 0.3333,
+    "top3_share": 0.7407,
+    "leader": "CPAchecker",
+    "leader_points": 18
+   },
+   {
+    "year": 2019,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 8,
+    "hhi": 0.1845,
+    "hhi_normalized": 0.068,
+    "gini_participants": 0.7389,
+    "top1_share": 0.2963,
+    "top3_share": 0.6481,
+    "leader": "CPAchecker",
+    "leader_points": 16
+   },
+   {
+    "year": 2020,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 8,
+    "hhi": 0.19,
+    "hhi_normalized": 0.0743,
+    "gini_participants": 0.7463,
+    "top1_share": 0.3333,
+    "top3_share": 0.6481,
+    "leader": "CPAchecker",
+    "leader_points": 18
+   },
+   {
+    "year": 2021,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 7,
+    "hhi": 0.2202,
+    "hhi_normalized": 0.0902,
+    "gini_participants": 0.7778,
+    "top1_share": 0.3519,
+    "top3_share": 0.7407,
+    "leader": "CPAchecker",
+    "leader_points": 19
+   },
+   {
+    "year": 2022,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 8,
+    "hhi": 0.1914,
+    "hhi_normalized": 0.0758,
+    "gini_participants": 0.7963,
+    "top1_share": 0.3148,
+    "top3_share": 0.6852,
+    "leader": "CPAchecker",
+    "leader_points": 17
+   },
+   {
+    "year": 2023,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 8,
+    "hhi": 0.2092,
+    "hhi_normalized": 0.0962,
+    "gini_participants": 0.8084,
+    "top1_share": 0.3148,
+    "top3_share": 0.7407,
+    "leader": "Ultimate",
+    "leader_points": 17
+   },
+   {
+    "year": 2024,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 9,
+    "hhi": 0.1811,
+    "hhi_normalized": 0.0787,
+    "gini_participants": 0.7633,
+    "top1_share": 0.2963,
+    "top3_share": 0.6296,
+    "leader": "Ultimate",
+    "leader_points": 16
+   },
+   {
+    "year": 2025,
+    "unit": "family",
+    "scheme": "531",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 54,
+    "n_medalists": 9,
+    "hhi": 0.1872,
+    "hhi_normalized": 0.0856,
+    "gini_participants": 0.7778,
+    "top1_share": 0.2963,
+    "top3_share": 0.6481,
+    "leader": "CPAchecker",
+    "leader_points": 16
+   }
+  ],
+  "family_gold_meta": [
+   {
+    "year": 2015,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 13,
+    "n_medals": 39,
+    "total_points": 13,
+    "n_medalists": 12,
+    "hhi": 0.1361,
+    "hhi_normalized": 0.0576,
+    "gini_participants": 0.6111,
+    "top1_share": 0.2308,
+    "top3_share": 0.5385,
+    "leader": "CPAchecker",
+    "leader_points": 3
+   },
+   {
+    "year": 2016,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 10,
+    "n_medals": 30,
+    "total_points": 10,
+    "n_medalists": 15,
+    "hhi": 0.18,
+    "hhi_normalized": 0.1214,
+    "gini_participants": 0.8,
+    "top1_share": 0.3,
+    "top3_share": 0.6,
+    "leader": "CPAchecker",
+    "leader_points": 3
+   },
+   {
+    "year": 2017,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 8,
+    "n_medalists": 9,
+    "hhi": 0.2812,
+    "hhi_normalized": 0.1914,
+    "gini_participants": 0.8375,
+    "top1_share": 0.375,
+    "top3_share": 0.875,
+    "leader": "SMACK",
+    "leader_points": 3
+   },
+   {
+    "year": 2018,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 8,
+    "n_medalists": 8,
+    "hhi": 0.3438,
+    "hhi_normalized": 0.25,
+    "gini_participants": 0.8167,
+    "top1_share": 0.5,
+    "top3_share": 0.875,
+    "leader": "CPAchecker",
+    "leader_points": 4
+   },
+   {
+    "year": 2019,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 11,
+    "hhi": 0.2346,
+    "hhi_normalized": 0.158,
+    "gini_participants": 0.8056,
+    "top1_share": 0.3333,
+    "top3_share": 0.7778,
+    "leader": "CPAchecker",
+    "leader_points": 3
+   },
+   {
+    "year": 2020,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 11,
+    "hhi": 0.1852,
+    "hhi_normalized": 0.1037,
+    "gini_participants": 0.7167,
+    "top1_share": 0.3333,
+    "top3_share": 0.5556,
+    "leader": "CPAchecker",
+    "leader_points": 3
+   },
+   {
+    "year": 2021,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 10,
+    "hhi": 0.2099,
+    "hhi_normalized": 0.1221,
+    "gini_participants": 0.7602,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "CPAchecker",
+    "leader_points": 3
+   },
+   {
+    "year": 2022,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 11,
+    "hhi": 0.2099,
+    "hhi_normalized": 0.1309,
+    "gini_participants": 0.8102,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "Symbiotic",
+    "leader_points": 3
+   },
+   {
+    "year": 2023,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 11,
+    "hhi": 0.1852,
+    "hhi_normalized": 0.1037,
+    "gini_participants": 0.7826,
+    "top1_share": 0.2222,
+    "top3_share": 0.6667,
+    "leader": "TCS",
+    "leader_points": 2
+   },
+   {
+    "year": 2024,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 12,
+    "hhi": 0.1605,
+    "hhi_normalized": 0.0842,
+    "gini_participants": 0.744,
+    "top1_share": 0.2222,
+    "top3_share": 0.5556,
+    "leader": "TCS",
+    "leader_points": 2
+   },
+   {
+    "year": 2025,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": true,
+    "n_categories": 9,
+    "n_medals": 27,
+    "total_points": 9,
+    "n_medalists": 13,
+    "hhi": 0.284,
+    "hhi_normalized": 0.2243,
+    "gini_participants": 0.8565,
+    "top1_share": 0.4444,
+    "top3_share": 0.7778,
+    "leader": "CPAchecker",
+    "leader_points": 4
+   }
+  ],
+  "family_gold_nometa": [
+   {
+    "year": 2015,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 12,
+    "n_medals": 36,
+    "total_points": 12,
+    "n_medalists": 12,
+    "hhi": 0.125,
+    "hhi_normalized": 0.0455,
+    "gini_participants": 0.5833,
+    "top1_share": 0.1667,
+    "top3_share": 0.5,
+    "leader": "SMACK",
+    "leader_points": 2
+   },
+   {
+    "year": 2016,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 8,
+    "n_medals": 24,
+    "total_points": 8,
+    "n_medalists": 15,
+    "hhi": 0.2188,
+    "hhi_normalized": 0.1629,
+    "gini_participants": 0.8241,
+    "top1_share": 0.375,
+    "top3_share": 0.625,
+    "leader": "CPAchecker",
+    "leader_points": 3
+   },
+   {
+    "year": 2017,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 8,
+    "hhi": 0.3333,
+    "hhi_normalized": 0.2381,
+    "gini_participants": 0.85,
+    "top1_share": 0.5,
+    "top3_share": 0.8333,
+    "leader": "SMACK",
+    "leader_points": 3
+   },
+   {
+    "year": 2018,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 7,
+    "hhi": 0.2778,
+    "hhi_normalized": 0.1574,
+    "gini_participants": 0.7778,
+    "top1_share": 0.3333,
+    "top3_share": 0.8333,
+    "leader": "CPAchecker",
+    "leader_points": 2
+   },
+   {
+    "year": 2019,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 8,
+    "hhi": 0.2222,
+    "hhi_normalized": 0.1111,
+    "gini_participants": 0.7833,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "Ultimate",
+    "leader_points": 2
+   },
+   {
+    "year": 2020,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 8,
+    "hhi": 0.1667,
+    "hhi_normalized": 0.0476,
+    "gini_participants": 0.7,
+    "top1_share": 0.1667,
+    "top3_share": 0.5,
+    "leader": "TCS",
+    "leader_points": 1
+   },
+   {
+    "year": 2021,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 7,
+    "hhi": 0.2222,
+    "hhi_normalized": 0.0926,
+    "gini_participants": 0.7719,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "Symbiotic",
+    "leader_points": 2
+   },
+   {
+    "year": 2022,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 8,
+    "hhi": 0.2222,
+    "hhi_normalized": 0.1111,
+    "gini_participants": 0.8194,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "Symbiotic",
+    "leader_points": 2
+   },
+   {
+    "year": 2023,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 8,
+    "hhi": 0.2778,
+    "hhi_normalized": 0.1746,
+    "gini_participants": 0.8551,
+    "top1_share": 0.3333,
+    "top3_share": 0.8333,
+    "leader": "TCS",
+    "leader_points": 2
+   },
+   {
+    "year": 2024,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 9,
+    "hhi": 0.2222,
+    "hhi_normalized": 0.125,
+    "gini_participants": 0.8116,
+    "top1_share": 0.3333,
+    "top3_share": 0.6667,
+    "leader": "TCS",
+    "leader_points": 2
+   },
+   {
+    "year": 2025,
+    "unit": "family",
+    "scheme": "gold",
+    "include_meta": false,
+    "n_categories": 6,
+    "n_medals": 18,
+    "total_points": 6,
+    "n_medalists": 9,
+    "hhi": 0.3333,
+    "hhi_normalized": 0.25,
+    "gini_participants": 0.875,
+    "top1_share": 0.5,
+    "top3_share": 0.8333,
+    "leader": "CPAchecker",
+    "leader_points": 3
+   }
+  ]
+ },
+ "trends": {
+  "entry_321_meta_2015-2025": {
+   "unit": "entry",
+   "scheme": "321",
+   "include_meta": true,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1108,
+    0.0956,
+    0.1441,
+    0.1632,
+    0.118,
+    0.1509,
+    0.1646,
+    0.1241,
+    0.0892,
+    0.0919,
+    0.1255
+   ],
+   "spearman_rho": -0.1091,
+   "bootstrap_ci95": [
+    -0.6442,
+    0.6129
+   ],
+   "ols_slope_per_year": -0.00125
+  },
+  "entry_321_meta_2017-2025": {
+   "unit": "entry",
+   "scheme": "321",
+   "include_meta": true,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1441,
+    0.1632,
+    0.118,
+    0.1509,
+    0.1646,
+    0.1241,
+    0.0892,
+    0.0919,
+    0.1255
+   ],
+   "spearman_rho": -0.4833,
+   "bootstrap_ci95": [
+    -0.8462,
+    0.2632
+   ],
+   "ols_slope_per_year": -0.00621
+  },
+  "entry_321_nometa_2015-2025": {
+   "unit": "entry",
+   "scheme": "321",
+   "include_meta": false,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1038,
+    0.0894,
+    0.1605,
+    0.1451,
+    0.1235,
+    0.159,
+    0.1806,
+    0.1235,
+    0.1065,
+    0.0957,
+    0.1265
+   ],
+   "spearman_rho": 0.0592,
+   "bootstrap_ci95": [
+    -0.7315,
+    0.6442
+   ],
+   "ols_slope_per_year": -9e-05
+  },
+  "entry_321_nometa_2017-2025": {
+   "unit": "entry",
+   "scheme": "321",
+   "include_meta": false,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1605,
+    0.1451,
+    0.1235,
+    0.159,
+    0.1806,
+    0.1235,
+    0.1065,
+    0.0957,
+    0.1265
+   ],
+   "spearman_rho": -0.5607,
+   "bootstrap_ci95": [
+    -0.9825,
+    0.1321
+   ],
+   "ols_slope_per_year": -0.0059
+  },
+  "entry_531_meta_2015-2025": {
+   "unit": "entry",
+   "scheme": "531",
+   "include_meta": true,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1124,
+    0.1027,
+    0.1532,
+    0.1748,
+    0.1148,
+    0.1593,
+    0.1727,
+    0.1324,
+    0.0965,
+    0.0907,
+    0.1395
+   ],
+   "spearman_rho": -0.1455,
+   "bootstrap_ci95": [
+    -0.75,
+    0.6056
+   ],
+   "ols_slope_per_year": -0.001
+  },
+  "entry_531_meta_2017-2025": {
+   "unit": "entry",
+   "scheme": "531",
+   "include_meta": true,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1532,
+    0.1748,
+    0.1148,
+    0.1593,
+    0.1727,
+    0.1324,
+    0.0965,
+    0.0907,
+    0.1395
+   ],
+   "spearman_rho": -0.55,
+   "bootstrap_ci95": [
+    -0.9483,
+    0.113
+   ],
+   "ols_slope_per_year": -0.00618
+  },
+  "entry_531_nometa_2015-2025": {
+   "unit": "entry",
+   "scheme": "531",
+   "include_meta": false,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1051,
+    0.0984,
+    0.1701,
+    0.1529,
+    0.1193,
+    0.1619,
+    0.19,
+    0.1337,
+    0.118,
+    0.096,
+    0.1413
+   ],
+   "spearman_rho": 0.0,
+   "bootstrap_ci95": [
+    -0.6636,
+    0.69
+   ],
+   "ols_slope_per_year": 0.00043
+  },
+  "entry_531_nometa_2017-2025": {
+   "unit": "entry",
+   "scheme": "531",
+   "include_meta": false,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1701,
+    0.1529,
+    0.1193,
+    0.1619,
+    0.19,
+    0.1337,
+    0.118,
+    0.096,
+    0.1413
+   ],
+   "spearman_rho": -0.5333,
+   "bootstrap_ci95": [
+    -0.9478,
+    0.2105
+   ],
+   "ols_slope_per_year": -0.00528
+  },
+  "entry_gold_meta_2015-2025": {
+   "unit": "entry",
+   "scheme": "gold",
+   "include_meta": true,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1361,
+    0.14,
+    0.25,
+    0.25,
+    0.1605,
+    0.1852,
+    0.2099,
+    0.2099,
+    0.1605,
+    0.1358,
+    0.284
+   ],
+   "spearman_rho": 0.1922,
+   "bootstrap_ci95": [
+    -0.6541,
+    0.88
+   ],
+   "ols_slope_per_year": 0.00385
+  },
+  "entry_gold_meta_2017-2025": {
+   "unit": "entry",
+   "scheme": "gold",
+   "include_meta": true,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.25,
+    0.25,
+    0.1605,
+    0.1852,
+    0.2099,
+    0.2099,
+    0.1605,
+    0.1358,
+    0.284
+   ],
+   "spearman_rho": -0.2025,
+   "bootstrap_ci95": [
+    -0.953,
+    0.6312
+   ],
+   "ols_slope_per_year": -0.00303
+  },
+  "entry_gold_nometa_2015-2025": {
+   "unit": "entry",
+   "scheme": "gold",
+   "include_meta": false,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.125,
+    0.1562,
+    0.3333,
+    0.2222,
+    0.2222,
+    0.1667,
+    0.2222,
+    0.2222,
+    0.2222,
+    0.1667,
+    0.3333
+   ],
+   "spearman_rho": 0.4121,
+   "bootstrap_ci95": [
+    -0.5064,
+    0.9191
+   ],
+   "ols_slope_per_year": 0.00682
+  },
+  "entry_gold_nometa_2017-2025": {
+   "unit": "entry",
+   "scheme": "gold",
+   "include_meta": false,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.3333,
+    0.2222,
+    0.2222,
+    0.1667,
+    0.2222,
+    0.2222,
+    0.2222,
+    0.1667,
+    0.3333
+   ],
+   "spearman_rho": -0.1291,
+   "bootstrap_ci95": [
+    -0.8842,
+    0.7478
+   ],
+   "ols_slope_per_year": -0.00185
+  },
+  "family_321_meta_2015-2025": {
+   "unit": "family",
+   "scheme": "321",
+   "include_meta": true,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1236,
+    0.1522,
+    0.1866,
+    0.2422,
+    0.2209,
+    0.1948,
+    0.2407,
+    0.1941,
+    0.1564,
+    0.1529,
+    0.1632
+   ],
+   "spearman_rho": 0.1,
+   "bootstrap_ci95": [
+    -0.75,
+    0.7581
+   ],
+   "ols_slope_per_year": 0.00031
+  },
+  "family_321_meta_2017-2025": {
+   "unit": "family",
+   "scheme": "321",
+   "include_meta": true,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1866,
+    0.2422,
+    0.2209,
+    0.1948,
+    0.2407,
+    0.1941,
+    0.1564,
+    0.1529,
+    0.1632
+   ],
+   "spearman_rho": -0.65,
+   "bootstrap_ci95": [
+    -1.0,
+    0.0714
+   ],
+   "ols_slope_per_year": -0.00819
+  },
+  "family_321_nometa_2015-2025": {
+   "unit": "family",
+   "scheme": "321",
+   "include_meta": false,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1161,
+    0.1545,
+    0.2052,
+    0.233,
+    0.196,
+    0.2022,
+    0.2253,
+    0.1975,
+    0.2068,
+    0.1775,
+    0.1852
+   ],
+   "spearman_rho": 0.1545,
+   "bootstrap_ci95": [
+    -0.7062,
+    0.7921
+   ],
+   "ols_slope_per_year": 0.00364
+  },
+  "family_321_nometa_2017-2025": {
+   "unit": "family",
+   "scheme": "321",
+   "include_meta": false,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.2052,
+    0.233,
+    0.196,
+    0.2022,
+    0.2253,
+    0.1975,
+    0.2068,
+    0.1775,
+    0.1852
+   ],
+   "spearman_rho": -0.55,
+   "bootstrap_ci95": [
+    -0.9266,
+    0.2522
+   ],
+   "ols_slope_per_year": -0.00383
+  },
+  "family_531_meta_2015-2025": {
+   "unit": "family",
+   "scheme": "531",
+   "include_meta": true,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1232,
+    0.1595,
+    0.1929,
+    0.2488,
+    0.2163,
+    0.1898,
+    0.2422,
+    0.1928,
+    0.1559,
+    0.1486,
+    0.1699
+   ],
+   "spearman_rho": -0.0909,
+   "bootstrap_ci95": [
+    -0.8261,
+    0.6585
+   ],
+   "ols_slope_per_year": -7e-05
+  },
+  "family_531_meta_2017-2025": {
+   "unit": "family",
+   "scheme": "531",
+   "include_meta": true,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1929,
+    0.2488,
+    0.2163,
+    0.1898,
+    0.2422,
+    0.1928,
+    0.1559,
+    0.1486,
+    0.1699
+   ],
+   "spearman_rho": -0.75,
+   "bootstrap_ci95": [
+    -0.9487,
+    -0.1786
+   ],
+   "ols_slope_per_year": -0.00851
+  },
+  "family_531_nometa_2015-2025": {
+   "unit": "family",
+   "scheme": "531",
+   "include_meta": false,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1154,
+    0.1674,
+    0.2078,
+    0.2291,
+    0.1845,
+    0.19,
+    0.2202,
+    0.1914,
+    0.2092,
+    0.1811,
+    0.1872
+   ],
+   "spearman_rho": 0.2273,
+   "bootstrap_ci95": [
+    -0.6154,
+    0.8447
+   ],
+   "ols_slope_per_year": 0.00344
+  },
+  "family_531_nometa_2017-2025": {
+   "unit": "family",
+   "scheme": "531",
+   "include_meta": false,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.2078,
+    0.2291,
+    0.1845,
+    0.19,
+    0.2202,
+    0.1914,
+    0.2092,
+    0.1811,
+    0.1872
+   ],
+   "spearman_rho": -0.4167,
+   "bootstrap_ci95": [
+    -0.8868,
+    0.3504
+   ],
+   "ols_slope_per_year": -0.00293
+  },
+  "family_gold_meta_2015-2025": {
+   "unit": "family",
+   "scheme": "gold",
+   "include_meta": true,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.1361,
+    0.18,
+    0.2812,
+    0.3438,
+    0.2346,
+    0.1852,
+    0.2099,
+    0.2099,
+    0.1852,
+    0.1605,
+    0.284
+   ],
+   "spearman_rho": 0.1553,
+   "bootstrap_ci95": [
+    -0.6952,
+    0.829
+   ],
+   "ols_slope_per_year": 0.00074
+  },
+  "family_gold_meta_2017-2025": {
+   "unit": "family",
+   "scheme": "gold",
+   "include_meta": true,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.2812,
+    0.3438,
+    0.2346,
+    0.1852,
+    0.2099,
+    0.2099,
+    0.1852,
+    0.1605,
+    0.284
+   ],
+   "spearman_rho": -0.4202,
+   "bootstrap_ci95": [
+    -0.9871,
+    0.4643
+   ],
+   "ols_slope_per_year": -0.01021
+  },
+  "family_gold_nometa_2015-2025": {
+   "unit": "family",
+   "scheme": "gold",
+   "include_meta": false,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.125,
+    0.2188,
+    0.3333,
+    0.2778,
+    0.2222,
+    0.1667,
+    0.2222,
+    0.2222,
+    0.2778,
+    0.2222,
+    0.3333
+   ],
+   "spearman_rho": 0.4254,
+   "bootstrap_ci95": [
+    -0.3481,
+    0.9264
+   ],
+   "ols_slope_per_year": 0.00707
+  },
+  "family_gold_nometa_2017-2025": {
+   "unit": "family",
+   "scheme": "gold",
+   "include_meta": false,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "hhi": [
+    0.3333,
+    0.2778,
+    0.2222,
+    0.1667,
+    0.2222,
+    0.2222,
+    0.2778,
+    0.2222,
+    0.3333
+   ],
+   "spearman_rho": -0.0088,
+   "bootstrap_ci95": [
+    -0.8352,
+    0.854
+   ],
+   "ols_slope_per_year": -0.0
+  }
+ },
+ "score_hhi": [
+  {
+   "year": 2015,
+   "score_hhi": 0.385,
+   "score_hhi_family": 0.3977,
+   "score_top1_share": 0.5342,
+   "n_scored": 6
+  },
+  {
+   "year": 2016,
+   "score_hhi": 0.1052,
+   "score_hhi_family": 0.2333,
+   "score_top1_share": 0.1371,
+   "n_scored": 13
+  },
+  {
+   "year": 2017,
+   "score_hhi": null,
+   "n_scored": 0,
+   "note": "no Overall score row in official extract"
+  },
+  {
+   "year": 2018,
+   "score_hhi": 0.1172,
+   "score_hhi_family": 0.2138,
+   "score_top1_share": 0.1625,
+   "n_scored": 10
+  },
+  {
+   "year": 2019,
+   "score_hhi": 0.1116,
+   "score_hhi_family": 0.2115,
+   "score_top1_share": 0.174,
+   "n_scored": 13
+  },
+  {
+   "year": 2020,
+   "score_hhi": 0.1095,
+   "score_hhi_family": 0.2078,
+   "score_top1_share": 0.1594,
+   "n_scored": 11
+  },
+  {
+   "year": 2021,
+   "score_hhi": 0.1185,
+   "score_hhi_family": 0.2257,
+   "score_top1_share": 0.1572,
+   "n_scored": 10
+  },
+  {
+   "year": 2022,
+   "score_hhi": 0.1025,
+   "score_hhi_family": 0.2406,
+   "score_top1_share": 0.1314,
+   "n_scored": 11
+  },
+  {
+   "year": 2023,
+   "score_hhi": 0.0982,
+   "score_hhi_family": 0.2054,
+   "score_top1_share": 0.149,
+   "n_scored": 12
+  },
+  {
+   "year": 2024,
+   "score_hhi": 0.1078,
+   "score_hhi_family": 0.1755,
+   "score_top1_share": 0.1578,
+   "n_scored": 11
+  },
+  {
+   "year": 2025,
+   "score_hhi": 0.0979,
+   "score_hhi_family": 0.17,
+   "score_top1_share": 0.1439,
+   "n_scored": 11
+  }
+ ],
+ "score_vs_medal_hhi_spearman": 0.3818,
+ "turnover": [
+  {
+   "year": 2016,
+   "overall_champion_retained_entry": false,
+   "overall_champion_retained_family": false,
+   "family_champion_retention_rate": 0.1667,
+   "families_compared": 6,
+   "podium_jaccard_mean": 0.1643,
+   "new_podium_rate_entry": 0.6111,
+   "new_podium_rate_family": 0.2667,
+   "entrant_medal_rate_entry": 0.6111,
+   "n_medalists": 18,
+   "n_new_podium": 11,
+   "n_entrant_medalists": 11
+  },
+  {
+   "year": 2017,
+   "overall_champion_retained_entry": true,
+   "overall_champion_retained_family": true,
+   "family_champion_retention_rate": 0.2857,
+   "families_compared": 7,
+   "podium_jaccard_mean": 0.1857,
+   "new_podium_rate_entry": 0.5385,
+   "new_podium_rate_family": 0.0,
+   "entrant_medal_rate_entry": 0.5385,
+   "n_medalists": 13,
+   "n_new_podium": 7,
+   "n_entrant_medalists": 7
+  },
+  {
+   "year": 2018,
+   "overall_champion_retained_entry": false,
+   "overall_champion_retained_family": false,
+   "family_champion_retention_rate": 0.25,
+   "families_compared": 8,
+   "podium_jaccard_mean": 0.45,
+   "new_podium_rate_entry": 0.3077,
+   "new_podium_rate_family": 0.125,
+   "entrant_medal_rate_entry": 0.0769,
+   "n_medalists": 13,
+   "n_new_podium": 4,
+   "n_entrant_medalists": 1
+  },
+  {
+   "year": 2019,
+   "overall_champion_retained_entry": true,
+   "overall_champion_retained_family": true,
+   "family_champion_retention_rate": 0.875,
+   "families_compared": 8,
+   "podium_jaccard_mean": 0.55,
+   "new_podium_rate_entry": 0.3333,
+   "new_podium_rate_family": 0.2727,
+   "entrant_medal_rate_entry": 0.2667,
+   "n_medalists": 15,
+   "n_new_podium": 5,
+   "n_entrant_medalists": 4
+  },
+  {
+   "year": 2020,
+   "overall_champion_retained_entry": true,
+   "overall_champion_retained_family": true,
+   "family_champion_retention_rate": 0.4444,
+   "families_compared": 9,
+   "podium_jaccard_mean": 0.6333,
+   "new_podium_rate_entry": 0.4,
+   "new_podium_rate_family": 0.2727,
+   "entrant_medal_rate_entry": 0.4,
+   "n_medalists": 15,
+   "n_new_podium": 6,
+   "n_entrant_medalists": 6
+  },
+  {
+   "year": 2021,
+   "overall_champion_retained_entry": false,
+   "overall_champion_retained_family": true,
+   "family_champion_retention_rate": 0.5556,
+   "families_compared": 9,
+   "podium_jaccard_mean": 0.3111,
+   "new_podium_rate_entry": 0.3333,
+   "new_podium_rate_family": 0.1,
+   "entrant_medal_rate_entry": 0.0,
+   "n_medalists": 12,
+   "n_new_podium": 4,
+   "n_entrant_medalists": 0
+  },
+  {
+   "year": 2022,
+   "overall_champion_retained_entry": false,
+   "overall_champion_retained_family": false,
+   "family_champion_retention_rate": 0.4444,
+   "families_compared": 9,
+   "podium_jaccard_mean": 0.3667,
+   "new_podium_rate_entry": 0.4375,
+   "new_podium_rate_family": 0.1818,
+   "entrant_medal_rate_entry": 0.375,
+   "n_medalists": 16,
+   "n_new_podium": 7,
+   "n_entrant_medalists": 6
+  },
+  {
+   "year": 2023,
+   "overall_champion_retained_entry": false,
+   "overall_champion_retained_family": false,
+   "family_champion_retention_rate": 0.4444,
+   "families_compared": 9,
+   "podium_jaccard_mean": 0.2778,
+   "new_podium_rate_entry": 0.5294,
+   "new_podium_rate_family": 0.3636,
+   "entrant_medal_rate_entry": 0.2941,
+   "n_medalists": 17,
+   "n_new_podium": 9,
+   "n_entrant_medalists": 5
+  },
+  {
+   "year": 2024,
+   "overall_champion_retained_entry": true,
+   "overall_champion_retained_family": true,
+   "family_champion_retention_rate": 0.2222,
+   "families_compared": 9,
+   "podium_jaccard_mean": 0.4556,
+   "new_podium_rate_entry": 0.25,
+   "new_podium_rate_family": 0.1667,
+   "entrant_medal_rate_entry": 0.125,
+   "n_medalists": 16,
+   "n_new_podium": 4,
+   "n_entrant_medalists": 2
+  },
+  {
+   "year": 2025,
+   "overall_champion_retained_entry": true,
+   "overall_champion_retained_family": true,
+   "family_champion_retention_rate": 0.4444,
+   "families_compared": 9,
+   "podium_jaccard_mean": 0.4667,
+   "new_podium_rate_entry": 0.4118,
+   "new_podium_rate_family": 0.3077,
+   "entrant_medal_rate_entry": 0.0588,
+   "n_medalists": 17,
+   "n_new_podium": 7,
+   "n_entrant_medalists": 1
+  }
+ ],
+ "persistence_entry": {
+  "unit": "entry",
+  "transitions": {
+   "p_medal_t+1_given_medal_t": 0.5867,
+   "n_t+1": 150,
+   "p_medal_t+2_given_medal_t": 0.4627,
+   "n_t+2": 134,
+   "p_medal_t+3_given_medal_t": 0.359,
+   "n_t+3": 117
+  },
+  "n_spells": 74,
+  "spells": [
+   {
+    "unit": "2LS",
+    "start": 2016,
+    "last_medal": 2016,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "2LS",
+    "start": 2021,
+    "last_medal": 2024,
+    "duration": 4,
+    "event_observed": false
+   },
+   {
+    "unit": "2ls",
+    "start": 2020,
+    "last_medal": 2020,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "AProVE",
+    "start": 2015,
+    "last_medal": 2019,
+    "duration": 5,
+    "event_observed": true
+   },
+   {
+    "unit": "AProVE",
+    "start": 2022,
+    "last_medal": 2022,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "AProVE (KoAT + LoAT)",
+    "start": 2025,
+    "last_medal": 2025,
+    "duration": 1,
+    "event_observed": false
+   },
+   {
+    "unit": "BLAST",
+    "start": 2016,
+    "last_medal": 2016,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "BLAST 2.7.3",
+    "start": 2015,
+    "last_medal": 2015,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "Bubaak",
+    "start": 2023,
+    "last_medal": 2025,
+    "duration": 3,
+    "event_observed": false
+   },
+   {
+    "unit": "Bubaak-SpLit",
+    "start": 2024,
+    "last_medal": 2024,
+    "duration": 1,
+    "event_observed": false
+   },
+   {
+    "unit": "CBMC",
+    "start": 2015,
+    "last_medal": 2018,
+    "duration": 4,
+    "event_observed": true
+   },
+   {
+    "unit": "CIVL",
+    "start": 2016,
+    "last_medal": 2016,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "CPA-BAM-BnB",
+    "start": 2018,
+    "last_medal": 2020,
+    "duration": 3,
+    "event_observed": true
+   },
+   {
+    "unit": "CPA-BAM-SMG",
+    "start": 2022,
+    "last_medal": 2022,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "CPA-BAM-Slicing",
+    "start": 2018,
+    "last_medal": 2018,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "CPA-RefSel",
+    "start": 2016,
+    "last_medal": 2016,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "CPA-Seq",
+    "start": 2016,
+    "last_medal": 2020,
+    "duration": 5,
+    "event_observed": true
+   },
+   {
+    "unit": "CPA-kInd",
+    "start": 2016,
+    "last_medal": 2016,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "CPAchecker",
+    "start": 2015,
+    "last_medal": 2015,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "CPAchecker",
+    "start": 2021,
+    "last_medal": 2025,
+    "duration": 5,
+    "event_observed": false
+   },
+   {
+    "unit": "CPAchecker 2.1",
+    "start": 2022,
+    "last_medal": 2022,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "CPArec",
+    "start": 2015,
+    "last_medal": 2015,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "CPV",
+    "start": 2025,
+    "last_medal": 2025,
+    "duration": 1,
+    "event_observed": false
+   },
+   {
+    "unit": "CSeq",
+    "start": 2022,
+    "last_medal": 2022,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "Cascade",
+    "start": 2015,
+    "last_medal": 2016,
+    "duration": 2,
+    "event_observed": true
+   },
+   {
+    "unit": "Ceagle",
+    "start": 2016,
+    "last_medal": 2016,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "Dartagnan",
+    "start": 2024,
+    "last_medal": 2025,
+    "duration": 2,
+    "event_observed": false
+   },
+   {
+    "unit": "Deagle",
+    "start": 2022,
+    "last_medal": 2025,
+    "duration": 4,
+    "event_observed": false
+   },
+   {
+    "unit": "ESBMC",
+    "start": 2016,
+    "last_medal": 2016,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "ESBMC 1.24.1",
+    "start": 2015,
+    "last_medal": 2015,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "ESBMC-incr",
+    "start": 2017,
+    "last_medal": 2017,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "ESBMC-kind",
+    "start": 2017,
+    "last_medal": 2019,
+    "duration": 3,
+    "event_observed": true
+   },
+   {
+    "unit": "ESBMC-kind",
+    "start": 2025,
+    "last_medal": 2025,
+    "duration": 1,
+    "event_observed": false
+   },
+   {
+    "unit": "Esbmc",
+    "start": 2020,
+    "last_medal": 2020,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "GDart",
+    "start": 2023,
+    "last_medal": 2025,
+    "duration": 3,
+    "event_observed": false
+   },
+   {
+    "unit": "Graves-CPA",
+    "start": 2022,
+    "last_medal": 2022,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "HIPTNT+",
+    "start": 2015,
+    "last_medal": 2015,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "JBMC",
+    "start": 2019,
+    "last_medal": 2025,
+    "duration": 7,
+    "event_observed": false
+   },
+   {
+    "unit": "JBmc",
+    "start": 2020,
+    "last_medal": 2020,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "JDart",
+    "start": 2020,
+    "last_medal": 2022,
+    "duration": 3,
+    "event_observed": true
+   },
+   {
+    "unit": "JPF",
+    "start": 2019,
+    "last_medal": 2019,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "Java-Ranger",
+    "start": 2020,
+    "last_medal": 2022,
+    "duration": 3,
+    "event_observed": true
+   },
+   {
+    "unit": "Java-Ranger",
+    "start": 2025,
+    "last_medal": 2025,
+    "duration": 1,
+    "event_observed": false
+   },
+   {
+    "unit": "Lazy-CSeq",
+    "start": 2015,
+    "last_medal": 2016,
+    "duration": 2,
+    "event_observed": true
+   },
+   {
+    "unit": "Lazy-CSeq",
+    "start": 2019,
+    "last_medal": 2021,
+    "duration": 3,
+    "event_observed": true
+   },
+   {
+    "unit": "Lazy-CSeq-Abs",
+    "start": 2017,
+    "last_medal": 2017,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "Lazy-CSeq-Swarm",
+    "start": 2017,
+    "last_medal": 2017,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "MLB",
+    "start": 2023,
+    "last_medal": 2024,
+    "duration": 2,
+    "event_observed": false
+   },
+   {
+    "unit": "MU-CSeq",
+    "start": 2015,
+    "last_medal": 2016,
+    "duration": 2,
+    "event_observed": true
+   },
+   {
+    "unit": "Mopsa",
+    "start": 2023,
+    "last_medal": 2025,
+    "duration": 3,
+    "event_observed": false
+   },
+   {
+    "unit": "PROTON",
+    "start": 2024,
+    "last_medal": 2025,
+    "duration": 2,
+    "event_observed": false
+   },
+   {
+    "unit": "PeSCo",
+    "start": 2019,
+    "last_medal": 2022,
+    "duration": 4,
+    "event_observed": true
+   },
+   {
+    "unit": "PeSCo-CPA",
+    "start": 2023,
+    "last_medal": 2023,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "Predator",
+    "start": 2015,
+    "last_medal": 2015,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "PredatorHP",
+    "start": 2016,
+    "last_medal": 2020,
+    "duration": 5,
+    "event_observed": true
+   },
+   {
+    "unit": "PredatorHP",
+    "start": 2024,
+    "last_medal": 2024,
+    "duration": 1,
+    "event_observed": false
+   },
+   {
+    "unit": "SMACK",
+    "start": 2017,
+    "last_medal": 2017,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "SMACK",
+    "start": 2021,
+    "last_medal": 2021,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "SMACK+Corral",
+    "start": 2015,
+    "last_medal": 2016,
+    "duration": 2,
+    "event_observed": true
+   },
+   {
+    "unit": "SPF",
+    "start": 2019,
+    "last_medal": 2019,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "SeaHorn",
+    "start": 2015,
+    "last_medal": 2016,
+    "duration": 2,
+    "event_observed": true
+   },
+   {
+    "unit": "Symbiotic",
+    "start": 2016,
+    "last_medal": 2025,
+    "duration": 10,
+    "event_observed": false
+   },
+   {
+    "unit": "UAutomizer",
+    "start": 2016,
+    "last_medal": 2025,
+    "duration": 10,
+    "event_observed": false
+   },
+   {
+    "unit": "UGemCutter",
+    "start": 2022,
+    "last_medal": 2025,
+    "duration": 4,
+    "event_observed": false
+   },
+   {
+    "unit": "UKojak",
+    "start": 2018,
+    "last_medal": 2018,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "UKojak",
+    "start": 2023,
+    "last_medal": 2025,
+    "duration": 3,
+    "event_observed": false
+   },
+   {
+    "unit": "UTaipan",
+    "start": 2017,
+    "last_medal": 2025,
+    "duration": 9,
+    "event_observed": false
+   },
+   {
+    "unit": "Ultimate Automizer",
+    "start": 2015,
+    "last_medal": 2015,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "Ultimate Kojak",
+    "start": 2015,
+    "last_medal": 2015,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "VeriAbs",
+    "start": 2018,
+    "last_medal": 2024,
+    "duration": 7,
+    "event_observed": false
+   },
+   {
+    "unit": "VeriAbsL",
+    "start": 2023,
+    "last_medal": 2024,
+    "duration": 2,
+    "event_observed": false
+   },
+   {
+    "unit": "VeriFuzz",
+    "start": 2023,
+    "last_medal": 2023,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "Yogar-CBMC",
+    "start": 2017,
+    "last_medal": 2019,
+    "duration": 3,
+    "event_observed": true
+   },
+   {
+    "unit": "Yogar-Cbmc",
+    "start": 2020,
+    "last_medal": 2020,
+    "duration": 1,
+    "event_observed": true
+   }
+  ],
+  "kaplan_meier": [
+   {
+    "duration": 1,
+    "at_risk": 74,
+    "events": 35,
+    "hazard": 0.473,
+    "survival": 0.527
+   },
+   {
+    "duration": 2,
+    "at_risk": 33,
+    "events": 5,
+    "hazard": 0.1515,
+    "survival": 0.4472
+   },
+   {
+    "duration": 3,
+    "at_risk": 24,
+    "events": 6,
+    "hazard": 0.25,
+    "survival": 0.3354
+   },
+   {
+    "duration": 4,
+    "at_risk": 14,
+    "events": 2,
+    "hazard": 0.1429,
+    "survival": 0.2875
+   },
+   {
+    "duration": 5,
+    "at_risk": 9,
+    "events": 3,
+    "hazard": 0.3333,
+    "survival": 0.1916
+   },
+   {
+    "duration": 6,
+    "at_risk": 5,
+    "events": 0,
+    "hazard": 0.0,
+    "survival": 0.1916
+   },
+   {
+    "duration": 7,
+    "at_risk": 5,
+    "events": 0,
+    "hazard": 0.0,
+    "survival": 0.1916
+   },
+   {
+    "duration": 8,
+    "at_risk": 3,
+    "events": 0,
+    "hazard": 0.0,
+    "survival": 0.1916
+   },
+   {
+    "duration": 9,
+    "at_risk": 3,
+    "events": 0,
+    "hazard": 0.0,
+    "survival": 0.1916
+   },
+   {
+    "duration": 10,
+    "at_risk": 2,
+    "events": 0,
+    "hazard": 0.0,
+    "survival": 0.1916
+   }
+  ]
+ },
+ "persistence_family": {
+  "unit": "family",
+  "transitions": {
+   "p_medal_t+1_given_medal_t": 0.7909,
+   "n_t+1": 110,
+   "p_medal_t+2_given_medal_t": 0.6735,
+   "n_t+2": 98,
+   "p_medal_t+3_given_medal_t": 0.6092,
+   "n_t+3": 87
+  },
+  "n_spells": 34,
+  "spells": [
+   {
+    "unit": "2LS",
+    "start": 2016,
+    "last_medal": 2016,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "2LS",
+    "start": 2020,
+    "last_medal": 2024,
+    "duration": 5,
+    "event_observed": false
+   },
+   {
+    "unit": "AProVE",
+    "start": 2015,
+    "last_medal": 2019,
+    "duration": 5,
+    "event_observed": true
+   },
+   {
+    "unit": "AProVE",
+    "start": 2022,
+    "last_medal": 2022,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "AProVE",
+    "start": 2025,
+    "last_medal": 2025,
+    "duration": 1,
+    "event_observed": false
+   },
+   {
+    "unit": "BLAST",
+    "start": 2015,
+    "last_medal": 2016,
+    "duration": 2,
+    "event_observed": true
+   },
+   {
+    "unit": "Bubaak",
+    "start": 2023,
+    "last_medal": 2025,
+    "duration": 3,
+    "event_observed": false
+   },
+   {
+    "unit": "CIVL",
+    "start": 2016,
+    "last_medal": 2016,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "CPAchecker",
+    "start": 2015,
+    "last_medal": 2025,
+    "duration": 11,
+    "event_observed": false
+   },
+   {
+    "unit": "CProver",
+    "start": 2015,
+    "last_medal": 2025,
+    "duration": 11,
+    "event_observed": false
+   },
+   {
+    "unit": "CSeq",
+    "start": 2015,
+    "last_medal": 2022,
+    "duration": 8,
+    "event_observed": true
+   },
+   {
+    "unit": "Cascade",
+    "start": 2015,
+    "last_medal": 2016,
+    "duration": 2,
+    "event_observed": true
+   },
+   {
+    "unit": "Ceagle",
+    "start": 2016,
+    "last_medal": 2016,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "Dartagnan",
+    "start": 2024,
+    "last_medal": 2025,
+    "duration": 2,
+    "event_observed": false
+   },
+   {
+    "unit": "Deagle",
+    "start": 2022,
+    "last_medal": 2025,
+    "duration": 4,
+    "event_observed": false
+   },
+   {
+    "unit": "ESBMC",
+    "start": 2015,
+    "last_medal": 2020,
+    "duration": 6,
+    "event_observed": true
+   },
+   {
+    "unit": "ESBMC",
+    "start": 2025,
+    "last_medal": 2025,
+    "duration": 1,
+    "event_observed": false
+   },
+   {
+    "unit": "GDart",
+    "start": 2023,
+    "last_medal": 2025,
+    "duration": 3,
+    "event_observed": false
+   },
+   {
+    "unit": "HIPTNT",
+    "start": 2015,
+    "last_medal": 2015,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "JDart",
+    "start": 2020,
+    "last_medal": 2022,
+    "duration": 3,
+    "event_observed": true
+   },
+   {
+    "unit": "JPF",
+    "start": 2019,
+    "last_medal": 2019,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "Java-Ranger",
+    "start": 2020,
+    "last_medal": 2022,
+    "duration": 3,
+    "event_observed": true
+   },
+   {
+    "unit": "Java-Ranger",
+    "start": 2025,
+    "last_medal": 2025,
+    "duration": 1,
+    "event_observed": false
+   },
+   {
+    "unit": "MLB",
+    "start": 2023,
+    "last_medal": 2024,
+    "duration": 2,
+    "event_observed": false
+   },
+   {
+    "unit": "Mopsa",
+    "start": 2023,
+    "last_medal": 2025,
+    "duration": 3,
+    "event_observed": false
+   },
+   {
+    "unit": "Predator",
+    "start": 2015,
+    "last_medal": 2020,
+    "duration": 6,
+    "event_observed": true
+   },
+   {
+    "unit": "Predator",
+    "start": 2024,
+    "last_medal": 2024,
+    "duration": 1,
+    "event_observed": false
+   },
+   {
+    "unit": "SMACK",
+    "start": 2015,
+    "last_medal": 2017,
+    "duration": 3,
+    "event_observed": true
+   },
+   {
+    "unit": "SMACK",
+    "start": 2021,
+    "last_medal": 2021,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "SPF",
+    "start": 2019,
+    "last_medal": 2019,
+    "duration": 1,
+    "event_observed": true
+   },
+   {
+    "unit": "SeaHorn",
+    "start": 2015,
+    "last_medal": 2016,
+    "duration": 2,
+    "event_observed": true
+   },
+   {
+    "unit": "Symbiotic",
+    "start": 2016,
+    "last_medal": 2025,
+    "duration": 10,
+    "event_observed": false
+   },
+   {
+    "unit": "TCS",
+    "start": 2018,
+    "last_medal": 2025,
+    "duration": 8,
+    "event_observed": false
+   },
+   {
+    "unit": "Ultimate",
+    "start": 2015,
+    "last_medal": 2025,
+    "duration": 11,
+    "event_observed": false
+   }
+  ],
+  "kaplan_meier": [
+   {
+    "duration": 1,
+    "at_risk": 34,
+    "events": 8,
+    "hazard": 0.2353,
+    "survival": 0.7647
+   },
+   {
+    "duration": 2,
+    "at_risk": 22,
+    "events": 3,
+    "hazard": 0.1364,
+    "survival": 0.6604
+   },
+   {
+    "duration": 3,
+    "at_risk": 17,
+    "events": 3,
+    "hazard": 0.1765,
+    "survival": 0.5439
+   },
+   {
+    "duration": 4,
+    "at_risk": 11,
+    "events": 0,
+    "hazard": 0.0,
+    "survival": 0.5439
+   },
+   {
+    "duration": 5,
+    "at_risk": 10,
+    "events": 1,
+    "hazard": 0.1,
+    "survival": 0.4895
+   },
+   {
+    "duration": 6,
+    "at_risk": 8,
+    "events": 2,
+    "hazard": 0.25,
+    "survival": 0.3671
+   },
+   {
+    "duration": 7,
+    "at_risk": 6,
+    "events": 0,
+    "hazard": 0.0,
+    "survival": 0.3671
+   },
+   {
+    "duration": 8,
+    "at_risk": 6,
+    "events": 1,
+    "hazard": 0.1667,
+    "survival": 0.3059
+   },
+   {
+    "duration": 9,
+    "at_risk": 4,
+    "events": 0,
+    "hazard": 0.0,
+    "survival": 0.3059
+   },
+   {
+    "duration": 10,
+    "at_risk": 4,
+    "events": 0,
+    "hazard": 0.0,
+    "survival": 0.3059
+   },
+   {
+    "duration": 11,
+    "at_risk": 3,
+    "events": 0,
+    "hazard": 0.0,
+    "survival": 0.3059
+   }
+  ]
+ },
+ "dynasty_entry": [
+  {
+   "unit": "UAutomizer",
+   "medal_years": 10,
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 42,
+   "golds": 17,
+   "overall_golds": 5,
+   "points_321": 89,
+   "max_champion_streak": 6,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "CPA-Seq",
+   "medal_years": 5,
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020
+   ],
+   "medals": 30,
+   "golds": 10,
+   "overall_golds": 3,
+   "points_321": 61,
+   "max_champion_streak": 3,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "CPAchecker",
+   "medal_years": 5,
+   "years": [
+    2015,
+    2021,
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 28,
+   "golds": 11,
+   "overall_golds": 2,
+   "points_321": 60,
+   "max_champion_streak": 2,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "Symbiotic",
+   "medal_years": 10,
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 22,
+   "golds": 10,
+   "overall_golds": 1,
+   "points_321": 48,
+   "max_champion_streak": 4,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "VeriAbs",
+   "medal_years": 7,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "medals": 8,
+   "golds": 5,
+   "overall_golds": 0,
+   "points_321": 20,
+   "max_champion_streak": 5,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "UTaipan",
+   "medal_years": 9,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 13,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 18,
+   "max_champion_streak": 0,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "PredatorHP",
+   "medal_years": 6,
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2024
+   ],
+   "medals": 6,
+   "golds": 4,
+   "overall_golds": 0,
+   "points_321": 16,
+   "max_champion_streak": 2,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "PeSCo",
+   "medal_years": 4,
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "medals": 11,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 16,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "SMACK+Corral",
+   "medal_years": 2,
+   "years": [
+    2015,
+    2016
+   ],
+   "medals": 8,
+   "golds": 2,
+   "overall_golds": 0,
+   "points_321": 15,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "CBMC",
+   "medal_years": 4,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "medals": 9,
+   "golds": 2,
+   "overall_golds": 0,
+   "points_321": 15,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "AProVE",
+   "medal_years": 6,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2022
+   ],
+   "medals": 6,
+   "golds": 2,
+   "overall_golds": 0,
+   "points_321": 14,
+   "max_champion_streak": 2,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "Lazy-CSeq",
+   "medal_years": 5,
+   "years": [
+    2015,
+    2016,
+    2019,
+    2020,
+    2021
+   ],
+   "medals": 5,
+   "golds": 3,
+   "overall_golds": 0,
+   "points_321": 13,
+   "max_champion_streak": 2,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "SMACK",
+   "medal_years": 2,
+   "years": [
+    2017,
+    2021
+   ],
+   "medals": 5,
+   "golds": 3,
+   "overall_golds": 0,
+   "points_321": 13,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "JBMC",
+   "medal_years": 6,
+   "years": [
+    2019,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 6,
+   "golds": 2,
+   "overall_golds": 0,
+   "points_321": 13,
+   "max_champion_streak": 1,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "CPAchecker 2.1",
+   "medal_years": 1,
+   "years": [
+    2022
+   ],
+   "medals": 6,
+   "golds": 2,
+   "overall_golds": 0,
+   "points_321": 13,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Java-Ranger",
+   "medal_years": 4,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2025
+   ],
+   "medals": 4,
+   "golds": 3,
+   "overall_golds": 0,
+   "points_321": 10,
+   "max_champion_streak": 2,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Yogar-CBMC",
+   "medal_years": 3,
+   "years": [
+    2017,
+    2018,
+    2019
+   ],
+   "medals": 3,
+   "golds": 3,
+   "overall_golds": 0,
+   "points_321": 9,
+   "max_champion_streak": 3,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "Deagle",
+   "medal_years": 3,
+   "years": [
+    2022,
+    2023,
+    2025
+   ],
+   "medals": 3,
+   "golds": 3,
+   "overall_golds": 0,
+   "points_321": 9,
+   "max_champion_streak": 2,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Ultimate Automizer",
+   "medal_years": 1,
+   "years": [
+    2015
+   ],
+   "medals": 5,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 8,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "ESBMC 1.24.1",
+   "medal_years": 1,
+   "years": [
+    2015
+   ],
+   "medals": 4,
+   "golds": 2,
+   "overall_golds": 0,
+   "points_321": 8,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "SeaHorn",
+   "medal_years": 2,
+   "years": [
+    2015,
+    2016
+   ],
+   "medals": 4,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 8,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "2LS",
+   "medal_years": 5,
+   "years": [
+    2016,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "medals": 5,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 7,
+   "max_champion_streak": 0,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "CPA-BAM-BnB",
+   "medal_years": 3,
+   "years": [
+    2018,
+    2019,
+    2020
+   ],
+   "medals": 3,
+   "golds": 2,
+   "overall_golds": 0,
+   "points_321": 7,
+   "max_champion_streak": 2,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "ESBMC-kind",
+   "medal_years": 4,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2025
+   ],
+   "medals": 4,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 6,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "JDart",
+   "medal_years": 3,
+   "years": [
+    2020,
+    2021,
+    2022
+   ],
+   "medals": 3,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 6,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Bubaak",
+   "medal_years": 2,
+   "years": [
+    2023,
+    2025
+   ],
+   "medals": 3,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 6,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Mopsa",
+   "medal_years": 3,
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 3,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 6,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "PROTON",
+   "medal_years": 2,
+   "years": [
+    2024,
+    2025
+   ],
+   "medals": 2,
+   "golds": 2,
+   "overall_golds": 0,
+   "points_321": 6,
+   "max_champion_streak": 2,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "MU-CSeq",
+   "medal_years": 2,
+   "years": [
+    2015,
+    2016
+   ],
+   "medals": 2,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 5,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Predator",
+   "medal_years": 1,
+   "years": [
+    2015
+   ],
+   "medals": 2,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 5,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "ESBMC",
+   "medal_years": 1,
+   "years": [
+    2016
+   ],
+   "medals": 2,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 5,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "UGemCutter",
+   "medal_years": 4,
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 4,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 5,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "VeriAbsL",
+   "medal_years": 2,
+   "years": [
+    2023,
+    2024
+   ],
+   "medals": 2,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 5,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "PeSCo-CPA",
+   "medal_years": 1,
+   "years": [
+    2023
+   ],
+   "medals": 3,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 5,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Dartagnan",
+   "medal_years": 2,
+   "years": [
+    2024,
+    2025
+   ],
+   "medals": 2,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 5,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "CPA-kInd",
+   "medal_years": 1,
+   "years": [
+    2016
+   ],
+   "medals": 3,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 4,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "GDart",
+   "medal_years": 3,
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 3,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 4,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "MLB",
+   "medal_years": 2,
+   "years": [
+    2023,
+    2024
+   ],
+   "medals": 2,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 4,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "BLAST 2.7.3",
+   "medal_years": 1,
+   "years": [
+    2015
+   ],
+   "medals": 1,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 3,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "CPA-RefSel",
+   "medal_years": 1,
+   "years": [
+    2016
+   ],
+   "medals": 1,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 3,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "UKojak",
+   "medal_years": 3,
+   "years": [
+    2018,
+    2023,
+    2025
+   ],
+   "medals": 3,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 3,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "VeriFuzz",
+   "medal_years": 1,
+   "years": [
+    2023
+   ],
+   "medals": 1,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 3,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Ultimate Kojak",
+   "medal_years": 1,
+   "years": [
+    2015
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Cascade",
+   "medal_years": 2,
+   "years": [
+    2015,
+    2016
+   ],
+   "medals": 2,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Ceagle",
+   "medal_years": 1,
+   "years": [
+    2016
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Lazy-CSeq-Abs",
+   "medal_years": 1,
+   "years": [
+    2017
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "SPF",
+   "medal_years": 1,
+   "years": [
+    2019
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Yogar-Cbmc",
+   "medal_years": 1,
+   "years": [
+    2020
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "JBmc",
+   "medal_years": 1,
+   "years": [
+    2020
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "CPA-BAM-SMG",
+   "medal_years": 1,
+   "years": [
+    2022
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "CSeq",
+   "medal_years": 1,
+   "years": [
+    2022
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Bubaak-SpLit",
+   "medal_years": 1,
+   "years": [
+    2024
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "CPArec",
+   "medal_years": 1,
+   "years": [
+    2015
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "HIPTNT+",
+   "medal_years": 1,
+   "years": [
+    2015
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "CIVL",
+   "medal_years": 1,
+   "years": [
+    2016
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "BLAST",
+   "medal_years": 1,
+   "years": [
+    2016
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Lazy-CSeq-Swarm",
+   "medal_years": 1,
+   "years": [
+    2017
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "ESBMC-incr",
+   "medal_years": 1,
+   "years": [
+    2017
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "CPA-BAM-Slicing",
+   "medal_years": 1,
+   "years": [
+    2018
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "JPF",
+   "medal_years": 1,
+   "years": [
+    2019
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "2ls",
+   "medal_years": 1,
+   "years": [
+    2020
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Esbmc",
+   "medal_years": 1,
+   "years": [
+    2020
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Graves-CPA",
+   "medal_years": 1,
+   "years": [
+    2022
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "CPV",
+   "medal_years": 1,
+   "years": [
+    2025
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "AProVE (KoAT + LoAT)",
+   "medal_years": 1,
+   "years": [
+    2025
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  }
+ ],
+ "dynasty_family": [
+  {
+   "unit": "CPAchecker",
+   "medal_years": 11,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 90,
+   "golds": 26,
+   "overall_golds": 5,
+   "points_321": 175,
+   "max_champion_streak": 8,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "Ultimate",
+   "medal_years": 11,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 68,
+   "golds": 17,
+   "overall_golds": 5,
+   "points_321": 125,
+   "max_champion_streak": 9,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "Symbiotic",
+   "medal_years": 10,
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 22,
+   "golds": 10,
+   "overall_golds": 1,
+   "points_321": 48,
+   "max_champion_streak": 4,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "CProver",
+   "medal_years": 11,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 20,
+   "golds": 7,
+   "overall_golds": 0,
+   "points_321": 41,
+   "max_champion_streak": 3,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "TCS",
+   "medal_years": 8,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 13,
+   "golds": 9,
+   "overall_golds": 0,
+   "points_321": 34,
+   "max_champion_streak": 6,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "SMACK",
+   "medal_years": 4,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2021
+   ],
+   "medals": 13,
+   "golds": 5,
+   "overall_golds": 0,
+   "points_321": 28,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "CSeq",
+   "medal_years": 7,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "medals": 10,
+   "golds": 4,
+   "overall_golds": 0,
+   "points_321": 23,
+   "max_champion_streak": 3,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "ESBMC",
+   "medal_years": 7,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2025
+   ],
+   "medals": 12,
+   "golds": 3,
+   "overall_golds": 0,
+   "points_321": 21,
+   "max_champion_streak": 1,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "Predator",
+   "medal_years": 7,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2024
+   ],
+   "medals": 8,
+   "golds": 5,
+   "overall_golds": 0,
+   "points_321": 21,
+   "max_champion_streak": 3,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "AProVE",
+   "medal_years": 7,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2022,
+    2025
+   ],
+   "medals": 7,
+   "golds": 2,
+   "overall_golds": 0,
+   "points_321": 15,
+   "max_champion_streak": 2,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "Java-Ranger",
+   "medal_years": 4,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2025
+   ],
+   "medals": 4,
+   "golds": 3,
+   "overall_golds": 0,
+   "points_321": 10,
+   "max_champion_streak": 2,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Deagle",
+   "medal_years": 3,
+   "years": [
+    2022,
+    2023,
+    2025
+   ],
+   "medals": 3,
+   "golds": 3,
+   "overall_golds": 0,
+   "points_321": 9,
+   "max_champion_streak": 2,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "SeaHorn",
+   "medal_years": 2,
+   "years": [
+    2015,
+    2016
+   ],
+   "medals": 4,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 8,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "2LS",
+   "medal_years": 6,
+   "years": [
+    2016,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "medals": 6,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 8,
+   "max_champion_streak": 0,
+   "dynasty_gate": true
+  },
+  {
+   "unit": "Bubaak",
+   "medal_years": 3,
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 4,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 8,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "JDart",
+   "medal_years": 3,
+   "years": [
+    2020,
+    2021,
+    2022
+   ],
+   "medals": 3,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 6,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Mopsa",
+   "medal_years": 3,
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 3,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 6,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Dartagnan",
+   "medal_years": 2,
+   "years": [
+    2024,
+    2025
+   ],
+   "medals": 2,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 5,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "BLAST",
+   "medal_years": 2,
+   "years": [
+    2015,
+    2016
+   ],
+   "medals": 2,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 4,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "GDart",
+   "medal_years": 3,
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "medals": 3,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 4,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "MLB",
+   "medal_years": 2,
+   "years": [
+    2023,
+    2024
+   ],
+   "medals": 2,
+   "golds": 1,
+   "overall_golds": 0,
+   "points_321": 4,
+   "max_champion_streak": 1,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Cascade",
+   "medal_years": 2,
+   "years": [
+    2015,
+    2016
+   ],
+   "medals": 2,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "Ceagle",
+   "medal_years": 1,
+   "years": [
+    2016
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "SPF",
+   "medal_years": 1,
+   "years": [
+    2019
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 2,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "HIPTNT",
+   "medal_years": 1,
+   "years": [
+    2015
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "CIVL",
+   "medal_years": 1,
+   "years": [
+    2016
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  },
+  {
+   "unit": "JPF",
+   "medal_years": 1,
+   "years": [
+    2019
+   ],
+   "medals": 1,
+   "golds": 0,
+   "overall_golds": 0,
+   "points_321": 1,
+   "max_champion_streak": 0,
+   "dynasty_gate": false
+  }
+ ],
+ "dynasty_verdicts": [
+  {
+   "entry": "UAutomizer",
+   "family": "Ultimate",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 10,
+   "family_medal_years": 11,
+   "entry_streak": 6,
+   "family_streak": 9
+  },
+  {
+   "entry": "CPA-Seq",
+   "family": "CPAchecker",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 5,
+   "family_medal_years": 11,
+   "entry_streak": 3,
+   "family_streak": 8
+  },
+  {
+   "entry": "CPAchecker",
+   "family": "CPAchecker",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 5,
+   "family_medal_years": 11,
+   "entry_streak": 2,
+   "family_streak": 8
+  },
+  {
+   "entry": "Symbiotic",
+   "family": "Symbiotic",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 10,
+   "family_medal_years": 10,
+   "entry_streak": 4,
+   "family_streak": 4
+  },
+  {
+   "entry": "VeriAbs",
+   "family": "TCS",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 7,
+   "family_medal_years": 8,
+   "entry_streak": 5,
+   "family_streak": 6
+  },
+  {
+   "entry": "UTaipan",
+   "family": "Ultimate",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 9,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 9
+  },
+  {
+   "entry": "PredatorHP",
+   "family": "Predator",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 6,
+   "family_medal_years": 7,
+   "entry_streak": 2,
+   "family_streak": 3
+  },
+  {
+   "entry": "PeSCo",
+   "family": "CPAchecker",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 4,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 8
+  },
+  {
+   "entry": "CBMC",
+   "family": "CProver",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 4,
+   "family_medal_years": 11,
+   "entry_streak": 1,
+   "family_streak": 3
+  },
+  {
+   "entry": "AProVE",
+   "family": "AProVE",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 6,
+   "family_medal_years": 7,
+   "entry_streak": 2,
+   "family_streak": 2
+  },
+  {
+   "entry": "Lazy-CSeq",
+   "family": "CSeq",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 5,
+   "family_medal_years": 7,
+   "entry_streak": 2,
+   "family_streak": 3
+  },
+  {
+   "entry": "JBMC",
+   "family": "CProver",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 6,
+   "family_medal_years": 11,
+   "entry_streak": 1,
+   "family_streak": 3
+  },
+  {
+   "entry": "CPAchecker 2.1",
+   "family": "CPAchecker",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 1,
+   "family_streak": 8
+  },
+  {
+   "entry": "Yogar-CBMC",
+   "family": "CProver",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 3,
+   "family_medal_years": 11,
+   "entry_streak": 3,
+   "family_streak": 3
+  },
+  {
+   "entry": "Ultimate Automizer",
+   "family": "Ultimate",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 9
+  },
+  {
+   "entry": "ESBMC 1.24.1",
+   "family": "ESBMC",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 7,
+   "entry_streak": 0,
+   "family_streak": 1
+  },
+  {
+   "entry": "2LS",
+   "family": "2LS",
+   "entry_gate": true,
+   "family_gate": true,
+   "dynasty_confirmed": true,
+   "entry_medal_years": 5,
+   "family_medal_years": 6,
+   "entry_streak": 0,
+   "family_streak": 0
+  },
+  {
+   "entry": "CPA-BAM-BnB",
+   "family": "CPAchecker",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 3,
+   "family_medal_years": 11,
+   "entry_streak": 2,
+   "family_streak": 8
+  },
+  {
+   "entry": "ESBMC-kind",
+   "family": "ESBMC",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 4,
+   "family_medal_years": 7,
+   "entry_streak": 0,
+   "family_streak": 1
+  },
+  {
+   "entry": "PROTON",
+   "family": "TCS",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 2,
+   "family_medal_years": 8,
+   "entry_streak": 2,
+   "family_streak": 6
+  },
+  {
+   "entry": "MU-CSeq",
+   "family": "CSeq",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 2,
+   "family_medal_years": 7,
+   "entry_streak": 1,
+   "family_streak": 3
+  },
+  {
+   "entry": "Predator",
+   "family": "Predator",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 7,
+   "entry_streak": 1,
+   "family_streak": 3
+  },
+  {
+   "entry": "ESBMC",
+   "family": "ESBMC",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 7,
+   "entry_streak": 0,
+   "family_streak": 1
+  },
+  {
+   "entry": "UGemCutter",
+   "family": "Ultimate",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 4,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 9
+  },
+  {
+   "entry": "VeriAbsL",
+   "family": "TCS",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 2,
+   "family_medal_years": 8,
+   "entry_streak": 1,
+   "family_streak": 6
+  },
+  {
+   "entry": "PeSCo-CPA",
+   "family": "CPAchecker",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 8
+  },
+  {
+   "entry": "CPA-kInd",
+   "family": "CPAchecker",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 8
+  },
+  {
+   "entry": "CPA-RefSel",
+   "family": "CPAchecker",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 1,
+   "family_streak": 8
+  },
+  {
+   "entry": "UKojak",
+   "family": "Ultimate",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 3,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 9
+  },
+  {
+   "entry": "VeriFuzz",
+   "family": "TCS",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 8,
+   "entry_streak": 1,
+   "family_streak": 6
+  },
+  {
+   "entry": "Ultimate Kojak",
+   "family": "Ultimate",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 9
+  },
+  {
+   "entry": "Lazy-CSeq-Abs",
+   "family": "CSeq",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 7,
+   "entry_streak": 0,
+   "family_streak": 3
+  },
+  {
+   "entry": "Yogar-Cbmc",
+   "family": "CProver",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 3
+  },
+  {
+   "entry": "JBmc",
+   "family": "CProver",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 3
+  },
+  {
+   "entry": "CPA-BAM-SMG",
+   "family": "CPAchecker",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 8
+  },
+  {
+   "entry": "CSeq",
+   "family": "CSeq",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 7,
+   "entry_streak": 0,
+   "family_streak": 3
+  },
+  {
+   "entry": "CPArec",
+   "family": "CPAchecker",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 8
+  },
+  {
+   "entry": "Lazy-CSeq-Swarm",
+   "family": "CSeq",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 7,
+   "entry_streak": 0,
+   "family_streak": 3
+  },
+  {
+   "entry": "ESBMC-incr",
+   "family": "ESBMC",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 7,
+   "entry_streak": 0,
+   "family_streak": 1
+  },
+  {
+   "entry": "CPA-BAM-Slicing",
+   "family": "CPAchecker",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 8
+  },
+  {
+   "entry": "2ls",
+   "family": "2LS",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 6,
+   "entry_streak": 0,
+   "family_streak": 0
+  },
+  {
+   "entry": "Esbmc",
+   "family": "ESBMC",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 7,
+   "entry_streak": 0,
+   "family_streak": 1
+  },
+  {
+   "entry": "Graves-CPA",
+   "family": "CPAchecker",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 8
+  },
+  {
+   "entry": "CPV",
+   "family": "CPAchecker",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 11,
+   "entry_streak": 0,
+   "family_streak": 8
+  },
+  {
+   "entry": "AProVE (KoAT + LoAT)",
+   "family": "AProVE",
+   "entry_gate": false,
+   "family_gate": true,
+   "dynasty_confirmed": false,
+   "entry_medal_years": 1,
+   "family_medal_years": 7,
+   "entry_streak": 0,
+   "family_streak": 2
+  }
+ ],
+ "technique": {
+  "per_year": {
+   "2015": {
+    "Abstract interpretation": 0.0128,
+    "BMC/k-induction": 0.3205,
+    "CEGAR": 0.3974,
+    "CHC/Horn solving": 0.0897,
+    "Concurrency sequentialization": 0.0641,
+    "Shape analysis": 0.0641,
+    "Termination": 0.0513
+   },
+   "2016": {
+    "Abstract interpretation": 0.0167,
+    "BMC/k-induction": 0.3167,
+    "CEGAR": 0.4333,
+    "CHC/Horn solving": 0.0167,
+    "Concurrency sequentialization": 0.0833,
+    "Shape analysis": 0.05,
+    "Symbolic execution": 0.0333,
+    "Termination": 0.05
+   },
+   "2017": {
+    "BMC/k-induction": 0.4167,
+    "CEGAR": 0.3958,
+    "Concurrency sequentialization": 0.0625,
+    "Shape analysis": 0.0625,
+    "Symbolic execution": 0.0208,
+    "Termination": 0.0417
+   },
+   "2018": {
+    "Abstraction + testing": 0.0417,
+    "BMC/k-induction": 0.1458,
+    "CEGAR": 0.6458,
+    "Shape analysis": 0.0417,
+    "Symbolic execution": 0.0833,
+    "Termination": 0.0417
+   },
+   "2019": {
+    "Abstraction + testing": 0.0741,
+    "BMC/k-induction": 0.1296,
+    "CEGAR": 0.5741,
+    "Concurrency sequentialization": 0.037,
+    "Shape analysis": 0.037,
+    "Symbolic execution": 0.0926,
+    "Symbolic/explicit model checking": 0.0185,
+    "Termination": 0.037
+   },
+   "2020": {
+    "Abstraction + testing": 0.0556,
+    "BMC/k-induction": 0.1111,
+    "CEGAR": 0.5185,
+    "Concurrency sequentialization": 0.0556,
+    "Shape analysis": 0.0556,
+    "Symbolic execution": 0.2037
+   },
+   "2021": {
+    "Abstraction + testing": 0.0556,
+    "BMC/k-induction": 0.0741,
+    "CEGAR": 0.6111,
+    "Concurrency sequentialization": 0.0556,
+    "Symbolic execution": 0.2037
+   },
+   "2022": {
+    "Abstraction + testing": 0.0556,
+    "BMC/k-induction": 0.1111,
+    "CEGAR": 0.5,
+    "Concurrency sequentialization": 0.037,
+    "Symbolic execution": 0.2593,
+    "Termination": 0.037
+   },
+   "2023": {
+    "Abstract interpretation": 0.0185,
+    "Abstraction + testing": 0.0926,
+    "BMC/k-induction": 0.1296,
+    "CEGAR": 0.4444,
+    "CHC/Horn solving": 0.0926,
+    "Fuzzing/testing": 0.0556,
+    "Symbolic execution": 0.1667
+   },
+   "2024": {
+    "Abstract interpretation": 0.0556,
+    "Abstraction + testing": 0.0926,
+    "BMC/k-induction": 0.0556,
+    "CEGAR": 0.4444,
+    "CHC/Horn solving": 0.037,
+    "Concurrency (SMT-based)": 0.0556,
+    "Shape analysis": 0.0556,
+    "Symbolic execution": 0.1481,
+    "Termination": 0.0556
+   },
+   "2025": {
+    "Abstract interpretation": 0.037,
+    "BMC/k-induction": 0.1296,
+    "CEGAR": 0.5185,
+    "CHC/Horn solving": 0.0185,
+    "Concurrency (SMT-based)": 0.037,
+    "Symbolic execution": 0.1852,
+    "Termination": 0.0741
+   }
+  },
+  "per_period": {
+   "2015-2016": {
+    "Abstract interpretation": 0.0145,
+    "BMC/k-induction": 0.3188,
+    "CEGAR": 0.413,
+    "CHC/Horn solving": 0.058,
+    "Concurrency sequentialization": 0.0725,
+    "Shape analysis": 0.058,
+    "Symbolic execution": 0.0145,
+    "Termination": 0.0507
+   },
+   "2017-2019": {
+    "Abstraction + testing": 0.04,
+    "BMC/k-induction": 0.2267,
+    "CEGAR": 0.54,
+    "Concurrency sequentialization": 0.0333,
+    "Shape analysis": 0.0467,
+    "Symbolic execution": 0.0667,
+    "Symbolic/explicit model checking": 0.0067,
+    "Termination": 0.04
+   },
+   "2020-2022": {
+    "Abstraction + testing": 0.0556,
+    "BMC/k-induction": 0.0988,
+    "CEGAR": 0.5432,
+    "Concurrency sequentialization": 0.0494,
+    "Shape analysis": 0.0185,
+    "Symbolic execution": 0.2222,
+    "Termination": 0.0123
+   },
+   "2023-2025": {
+    "Abstract interpretation": 0.037,
+    "Abstraction + testing": 0.0617,
+    "BMC/k-induction": 0.1049,
+    "CEGAR": 0.4691,
+    "CHC/Horn solving": 0.0494,
+    "Concurrency (SMT-based)": 0.0309,
+    "Fuzzing/testing": 0.0185,
+    "Shape analysis": 0.0185,
+    "Symbolic execution": 0.1667,
+    "Termination": 0.0432
+   }
+  },
+  "shift_2023_25_minus_2017_19": {
+   "Abstract interpretation": 0.037,
+   "Abstraction + testing": 0.0217,
+   "BMC/k-induction": -0.1218,
+   "CEGAR": -0.0709,
+   "CHC/Horn solving": 0.0494,
+   "Concurrency (SMT-based)": 0.0309,
+   "Concurrency sequentialization": -0.0333,
+   "Fuzzing/testing": 0.0185,
+   "Shape analysis": -0.0282,
+   "Symbolic execution": 0.1,
+   "Symbolic/explicit model checking": -0.0067,
+   "Termination": 0.0032
+  }
+ },
+ "technique_no_meta": {
+  "per_year": {
+   "2015": {
+    "Abstract interpretation": 0.0139,
+    "BMC/k-induction": 0.3333,
+    "CEGAR": 0.3611,
+    "CHC/Horn solving": 0.0972,
+    "Concurrency sequentialization": 0.0694,
+    "Shape analysis": 0.0694,
+    "Termination": 0.0556
+   },
+   "2016": {
+    "Abstract interpretation": 0.0208,
+    "BMC/k-induction": 0.3125,
+    "CEGAR": 0.375,
+    "CHC/Horn solving": 0.0208,
+    "Concurrency sequentialization": 0.1042,
+    "Shape analysis": 0.0625,
+    "Symbolic execution": 0.0417,
+    "Termination": 0.0625
+   },
+   "2017": {
+    "BMC/k-induction": 0.3333,
+    "CEGAR": 0.4167,
+    "Concurrency sequentialization": 0.0833,
+    "Shape analysis": 0.0833,
+    "Symbolic execution": 0.0278,
+    "Termination": 0.0556
+   },
+   "2018": {
+    "Abstraction + testing": 0.0556,
+    "BMC/k-induction": 0.1111,
+    "CEGAR": 0.6389,
+    "Shape analysis": 0.0556,
+    "Symbolic execution": 0.0833,
+    "Termination": 0.0556
+   },
+   "2019": {
+    "Abstraction + testing": 0.1111,
+    "BMC/k-induction": 0.0833,
+    "CEGAR": 0.5556,
+    "Concurrency sequentialization": 0.0556,
+    "Shape analysis": 0.0556,
+    "Symbolic execution": 0.0833,
+    "Termination": 0.0556
+   },
+   "2020": {
+    "Abstraction + testing": 0.0833,
+    "BMC/k-induction": 0.0833,
+    "CEGAR": 0.5278,
+    "Concurrency sequentialization": 0.0833,
+    "Shape analysis": 0.0833,
+    "Symbolic execution": 0.1389
+   },
+   "2021": {
+    "Abstraction + testing": 0.0833,
+    "BMC/k-induction": 0.0833,
+    "CEGAR": 0.5833,
+    "Concurrency sequentialization": 0.0833,
+    "Symbolic execution": 0.1667
+   },
+   "2022": {
+    "Abstraction + testing": 0.0833,
+    "BMC/k-induction": 0.1111,
+    "CEGAR": 0.5278,
+    "Concurrency sequentialization": 0.0556,
+    "Symbolic execution": 0.1667,
+    "Termination": 0.0556
+   },
+   "2023": {
+    "Abstract interpretation": 0.0278,
+    "Abstraction + testing": 0.1389,
+    "BMC/k-induction": 0.1111,
+    "CEGAR": 0.4167,
+    "CHC/Horn solving": 0.0556,
+    "Fuzzing/testing": 0.0833,
+    "Symbolic execution": 0.1667
+   },
+   "2024": {
+    "Abstract interpretation": 0.0833,
+    "Abstraction + testing": 0.1389,
+    "BMC/k-induction": 0.0278,
+    "CEGAR": 0.3889,
+    "CHC/Horn solving": 0.0556,
+    "Concurrency (SMT-based)": 0.0833,
+    "Shape analysis": 0.0833,
+    "Symbolic execution": 0.0556,
+    "Termination": 0.0833
+   },
+   "2025": {
+    "Abstract interpretation": 0.0556,
+    "BMC/k-induction": 0.1389,
+    "CEGAR": 0.5556,
+    "Concurrency (SMT-based)": 0.0556,
+    "Symbolic execution": 0.0833,
+    "Termination": 0.1111
+   }
+  },
+  "per_period": {
+   "2015-2016": {
+    "Abstract interpretation": 0.0167,
+    "BMC/k-induction": 0.325,
+    "CEGAR": 0.3667,
+    "CHC/Horn solving": 0.0667,
+    "Concurrency sequentialization": 0.0833,
+    "Shape analysis": 0.0667,
+    "Symbolic execution": 0.0167,
+    "Termination": 0.0583
+   },
+   "2017-2019": {
+    "Abstraction + testing": 0.0556,
+    "BMC/k-induction": 0.1759,
+    "CEGAR": 0.537,
+    "Concurrency sequentialization": 0.0463,
+    "Shape analysis": 0.0648,
+    "Symbolic execution": 0.0648,
+    "Termination": 0.0556
+   },
+   "2020-2022": {
+    "Abstraction + testing": 0.0833,
+    "BMC/k-induction": 0.0926,
+    "CEGAR": 0.5463,
+    "Concurrency sequentialization": 0.0741,
+    "Shape analysis": 0.0278,
+    "Symbolic execution": 0.1574,
+    "Termination": 0.0185
+   },
+   "2023-2025": {
+    "Abstract interpretation": 0.0556,
+    "Abstraction + testing": 0.0926,
+    "BMC/k-induction": 0.0926,
+    "CEGAR": 0.4537,
+    "CHC/Horn solving": 0.037,
+    "Concurrency (SMT-based)": 0.0463,
+    "Fuzzing/testing": 0.0278,
+    "Shape analysis": 0.0278,
+    "Symbolic execution": 0.1019,
+    "Termination": 0.0648
+   }
+  },
+  "shift_2023_25_minus_2017_19": {
+   "Abstract interpretation": 0.0556,
+   "Abstraction + testing": 0.037,
+   "BMC/k-induction": -0.0833,
+   "CEGAR": -0.0833,
+   "CHC/Horn solving": 0.037,
+   "Concurrency (SMT-based)": 0.0463,
+   "Concurrency sequentialization": -0.0463,
+   "Fuzzing/testing": 0.0278,
+   "Shape analysis": -0.037,
+   "Symbolic execution": 0.0371,
+   "Symbolic/explicit model checking": 0,
+   "Termination": 0.0092
+  }
+ },
+ "category_stats": [
+  {
+   "family": "ConcurrencySafety",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "n_years": 11,
+   "distinct_champions_entry": [
+    "Dartagnan",
+    "Deagle",
+    "Lazy-CSeq",
+    "MU-CSeq",
+    "Yogar-CBMC"
+   ],
+   "champion_retention_rate": 0.4,
+   "top_family_pooled": "CSeq",
+   "top_family_share_pooled": 0.3485,
+   "is_meta": false
+  },
+  {
+   "family": "FalsificationOverall",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "n_years": 10,
+   "distinct_champions_entry": [
+    "Bubaak",
+    "CBMC",
+    "CPA-Seq",
+    "CPAchecker",
+    "CPAchecker 2.1",
+    "UAutomizer"
+   ],
+   "champion_retention_rate": 0.3333,
+   "top_family_pooled": "CPAchecker",
+   "top_family_share_pooled": 0.5167,
+   "is_meta": true
+  },
+  {
+   "family": "JavaOverall",
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "n_years": 7,
+   "distinct_champions_entry": [
+    "JBMC",
+    "JDart",
+    "Java-Ranger",
+    "MLB"
+   ],
+   "champion_retention_rate": 0.1667,
+   "top_family_pooled": "CProver",
+   "top_family_share_pooled": 0.3571,
+   "is_meta": true
+  },
+  {
+   "family": "MemSafety",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "n_years": 11,
+   "distinct_champions_entry": [
+    "CPAchecker",
+    "Predator",
+    "PredatorHP",
+    "Symbiotic"
+   ],
+   "champion_retention_rate": 0.4,
+   "top_family_pooled": "Symbiotic",
+   "top_family_share_pooled": 0.3056,
+   "is_meta": false
+  },
+  {
+   "family": "NoOverflows",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "n_years": 9,
+   "distinct_champions_entry": [
+    "CPA-Seq",
+    "CPAchecker",
+    "CPAchecker 2.1",
+    "SMACK",
+    "UAutomizer"
+   ],
+   "champion_retention_rate": 0.375,
+   "top_family_pooled": "Ultimate",
+   "top_family_share_pooled": 0.7037,
+   "is_meta": false
+  },
+  {
+   "family": "Overall",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "n_years": 11,
+   "distinct_champions_entry": [
+    "CPA-Seq",
+    "CPAchecker",
+    "Symbiotic",
+    "UAutomizer"
+   ],
+   "champion_retention_rate": 0.5,
+   "top_family_pooled": "CPAchecker",
+   "top_family_share_pooled": 0.4848,
+   "is_meta": true
+  },
+  {
+   "family": "ReachSafety",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "n_years": 11,
+   "distinct_champions_entry": [
+    "CPA-Seq",
+    "CPAchecker",
+    "SMACK",
+    "VeriAbs",
+    "VeriAbsL"
+   ],
+   "champion_retention_rate": 0.4,
+   "top_family_pooled": "CPAchecker",
+   "top_family_share_pooled": 0.3583,
+   "is_meta": false
+  },
+  {
+   "family": "SoftwareSystems",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "n_years": 11,
+   "distinct_champions_entry": [
+    "BLAST 2.7.3",
+    "CPA-BAM-BnB",
+    "CPA-RefSel",
+    "CPAchecker",
+    "Mopsa",
+    "SMACK",
+    "Symbiotic"
+   ],
+   "champion_retention_rate": 0.4,
+   "top_family_pooled": "CPAchecker",
+   "top_family_share_pooled": 0.3939,
+   "is_meta": false
+  },
+  {
+   "family": "Termination",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "n_years": 11,
+   "distinct_champions_entry": [
+    "AProVE",
+    "PROTON",
+    "UAutomizer",
+    "VeriFuzz"
+   ],
+   "champion_retention_rate": 0.7,
+   "top_family_pooled": "Ultimate",
+   "top_family_share_pooled": 0.4242,
+   "is_meta": false
+  }
+ ],
+ "conclusion_gates": {
+  "concentration_trend_weightings_passing": [],
+  "concentration_trend_confirmed": false,
+  "dynasties_confirmed": [
+   "UAutomizer",
+   "CPA-Seq",
+   "CPAchecker",
+   "Symbiotic",
+   "VeriAbs",
+   "UTaipan",
+   "PredatorHP",
+   "AProVE",
+   "Lazy-CSeq",
+   "JBMC",
+   "Yogar-CBMC",
+   "2LS"
+  ]
+ },
+ "seed": 20261218
+}

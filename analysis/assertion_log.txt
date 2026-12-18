@@ -1,0 +1,33 @@
+2015: listed=22 expected=22; medal-eligible=22 expected=22
+2015: Overall top3 scores=['CPAchecker', 'Ultimate Automizer', 'CBMC'] medals=['CPAchecker', 'Ultimate Automizer', 'CBMC']
+2015: categories=13 medals=39 score_rows=6 PASS
+2016: listed=35 expected=35; medal-eligible=35 expected=35
+2016: Overall top3 scores=['UAutomizer', 'CPA-Seq', 'SMACK+Corral'] medals=['UAutomizer', 'CPA-Seq', 'SMACK+Corral']
+2016: categories=10 medals=30 score_rows=26 PASS
+2017: listed=32 expected=32; medal-eligible=32 expected=32
+2017: categories=8 medals=24 score_rows=31 PASS
+2018: listed=21 expected=21; medal-eligible=21 expected=21
+2018: Overall top3 scores=['CPA-Seq', 'UAutomizer', 'ESBMC-kind'] medals=['CPA-Seq', 'UAutomizer', 'ESBMC-kind']
+2018: categories=8 medals=24 score_rows=58 PASS
+2019: listed=31 expected=31; medal-eligible=31 expected=31
+2019: Overall top3 scores=['CPA-Seq', 'PeSCo', 'UAutomizer'] medals=['CPA-Seq', 'PeSCo', 'UAutomizer']
+2019: categories=9 medals=27 score_rows=46 PASS
+2020: listed=28 expected=28; medal-eligible=28 expected=28
+2020: Overall top3 scores=['CPA-Seq', 'UAutomizer', 'PeSCo'] medals=['CPA-Seq', 'UAutomizer', 'PeSCo']
+2020: categories=9 medals=27 score_rows=18 PASS
+2021: listed=30 expected=30; medal-eligible=27 expected=27
+2021: Overall top3 scores=['CPAchecker', 'PeSCo', 'UAutomizer'] medals=['CPAchecker', 'PeSCo', 'UAutomizer']
+2021: categories=9 medals=27 score_rows=26 PASS
+2022: listed=47 expected=47; medal-eligible=33 expected=33
+2022: Overall top3 scores=['Symbiotic', 'CPAchecker 2.1', 'UAutomizer'] medals=['Symbiotic', 'CPAchecker 2.1', 'UAutomizer']
+2022: categories=9 medals=27 score_rows=33 PASS
+2023: listed=52 expected=52; medal-eligible=33 expected=33
+2023: Overall top3 scores=['UAutomizer', 'PeSCo-CPA', 'CPAchecker'] medals=['UAutomizer', 'PeSCo-CPA', 'CPAchecker']
+2023: categories=9 medals=27 score_rows=37 PASS
+2024: listed=58 expected=58; medal-eligible=32 expected=32
+2024: Overall top3 scores=['UAutomizer', 'CPAchecker', 'UTaipan'] medals=['UAutomizer', 'CPAchecker', 'UTaipan']
+2024: categories=9 medals=27 score_rows=40 PASS
+2025: listed=62 expected=62; medal-eligible=33 expected=33
+2025: Overall top3 scores=['UAutomizer', 'CPAchecker', 'Symbiotic'] medals=['UAutomizer', 'CPAchecker', 'Symbiotic']
+2025: categories=9 medals=27 score_rows=39 PASS
+TOTAL medals=306 participants=418 scores=360 entries=136 ALL PASS

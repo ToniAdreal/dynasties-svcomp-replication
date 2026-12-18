@@ -1,0 +1,419 @@
+year,entry,family,technique,affiliation,medal_eligible,hors_concours,meta_verifier,inactive
+2015,AProVE,AProVE,Termination,"Aachen, Germany",True,False,False,False
+2015,Beagle,Beagle,Other/mixed,"Beijing, China",True,False,False,False
+2015,BLAST 2.7.3,BLAST,CEGAR,"Moscow, Russia",True,False,False,False
+2015,Cascade,Cascade,Abstract interpretation,"New York, USA",True,False,False,False
+2015,CBMC,CProver,BMC/k-induction,"London, UK",True,False,False,False
+2015,CPAchecker,CPAchecker,CEGAR,"Passau, Germany",True,False,False,False
+2015,CPArec,CPAchecker,CEGAR,"Taipei, Taiwan",True,False,False,False
+2015,ESBMC 1.24.1,ESBMC,BMC/k-induction,"Bristol, UK",True,False,False,False
+2015,FOREST,FOREST,Other/mixed,"Cantabria, Spain",True,False,False,False
+2015,Forester,Forester,Shape analysis,"Brno, Czechia",True,False,False,False
+2015,FuncTion,FuncTion,Other/mixed,"Paris, France",True,False,False,False
+2015,HIPTNT+,HIPTNT,Termination,Singapore,True,False,False,False
+2015,Lazy-CSeq,CSeq,Concurrency sequentialization,"Southampton, UK",True,False,False,False
+2015,Map2Check,Map2Check,Symbolic execution,"Manaus, Brazil",True,False,False,False
+2015,MU-CSeq,CSeq,Concurrency sequentialization,"Stellenbosch, South Africa",True,False,False,False
+2015,Perentie,Perentie,Other/mixed,"Sydney, Australia",True,False,False,False
+2015,Predator,Predator,Shape analysis,"Brno, Czechia",True,False,False,False
+2015,SeaHorn,SeaHorn,CHC/Horn solving,"Pittsburgh, USA",True,False,False,False
+2015,SMACK+Corral,SMACK,BMC/k-induction,"Salt Lake City, USA",True,False,False,False
+2015,Ultimate Automizer,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2015,Ultimate Kojak,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2015,Unbounded Lazy-CSeq,CSeq,Concurrency sequentialization,"Southampton, UK",True,False,False,False
+2016,2LS,2LS,BMC/k-induction,"Oxford, UK",True,False,False,False
+2016,AProVE,AProVE,Termination,"RWTH Aachen, Germany",True,False,False,False
+2016,BLAST,BLAST,CEGAR,"ISPRAS, Russia",True,False,False,False
+2016,Cascade,Cascade,Abstract interpretation,"NYU, USA",True,False,False,False
+2016,CBMC,CProver,BMC/k-induction,"QMUL, UK",True,False,False,False
+2016,Ceagle,Ceagle,CEGAR,"Tsinghua, China",True,False,False,False
+2016,Ceagle-Absref,Ceagle-Absref,CEGAR,"Tsinghua, China",True,False,False,False
+2016,CIVL,CIVL,Symbolic execution,"Delaware, USA",True,False,False,False
+2016,CPA-BAM,CPAchecker,CEGAR,"Passau, Germany",True,False,False,False
+2016,CPA-kInd,CPAchecker,BMC/k-induction,"Passau, Germany",True,False,False,False
+2016,CPA-RefSel,CPAchecker,CEGAR,"Passau, Germany",True,False,False,False
+2016,CPA-Seq,CPAchecker,CEGAR,"Passau, Germany",True,False,False,False
+2016,DIVINE,DIVINE,Symbolic/explicit model checking,"Masaryk, Czech Republic",True,False,False,False
+2016,ESBMC,ESBMC,BMC/k-induction,"Southampton, UK",True,False,False,False
+2016,ESBMC+DepthK,ESBMC,BMC/k-induction,"UFAM, Brazil",True,False,False,False
+2016,Forest,Forest,Other/mixed,"Cantabria, Spain",True,False,False,False
+2016,Forester,Forester,Shape analysis,"BUT Brno, Czech Republic",True,False,False,False
+2016,HIPrec,HIPTNT,Termination,"NUS, Singapore",True,False,False,False
+2016,Impara,Impara,Abstract interpretation,"Oxford, UK",True,False,False,False
+2016,Lazy-CSeq,CSeq,Concurrency sequentialization,"GSSI, Italy",True,False,False,False
+2016,LCTD,LCTD,Other/mixed,"Aalto, Finland",True,False,False,False
+2016,LPI,LPI,Other/mixed,"VERIMAG, France",True,False,False,False
+2016,Map2Check,Map2Check,Symbolic execution,"UFRR, Brazil",True,False,False,False
+2016,MU-CSeq,CSeq,Concurrency sequentialization,"Southampton, UK",True,False,False,False
+2016,PAC-MAN,PAC-MAN,Other/mixed,"Academia Sinica, Taiwan",True,False,False,False
+2016,PredatorHP,Predator,Shape analysis,"BUT Brno, Czech Republic",True,False,False,False
+2016,SeaHorn,SeaHorn,CHC/Horn solving,"NASA Ames, USA",True,False,False,False
+2016,Skink,Skink,CEGAR,"Macquarie, Australia",True,False,False,False
+2016,SMACK+Corral,SMACK,BMC/k-induction,"Utah, USA",True,False,False,False
+2016,Symbiotic,Symbiotic,Symbolic execution,"Masaryk, Czech Republic",True,False,False,False
+2016,SymDIVINE,DIVINE,Symbolic/explicit model checking,"Masaryk, Czech Republic",True,False,False,False
+2016,UAutomizer,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2016,UKojak,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2016,UL-CSeq,CSeq,Concurrency sequentialization,"Stellenbosch, ZA",True,False,False,False
+2016,VVT,VVT,Other/mixed,"TU Vienna, Austria",True,False,False,False
+2017,2LS,2LS,BMC/k-induction,"Sussex, UK",True,False,False,False
+2017,AProVE,AProVE,Termination,"RWTH Aachen, Germany",True,False,False,False
+2017,BLAST,BLAST,CEGAR,"ISP RAS, Russia",True,False,False,False
+2017,CBMC,CProver,BMC/k-induction,"Queen Mary, UK",True,False,False,False
+2017,Ceagle,Ceagle,CEGAR,"Tsinghua, China",True,False,False,False
+2017,CIVL,CIVL,Symbolic execution,"Delaware, USA",True,False,False,False
+2017,ConSequence,ConSequence,Other/mixed,"TCS, India",True,False,False,False
+2017,CPA-BAM-BnB,CPAchecker,CEGAR,"ISP RAS, Russia",True,False,False,False
+2017,CPA-kInd,CPAchecker,BMC/k-induction,"Passau, Germany",True,False,False,False
+2017,CPA-Seq,CPAchecker,CEGAR,"Passau, Germany",True,False,False,False
+2017,DepthK,DepthK,BMC/k-induction,"UFRR, Brazil",True,False,False,False
+2017,ESBMC,ESBMC,BMC/k-induction,"Oxford, UK",True,False,False,False
+2017,ESBMC-falsi,ESBMC,BMC/k-induction,"Stellenbosch, ZA",True,False,False,False
+2017,ESBMC-incr,ESBMC,BMC/k-induction,"Southampton, UK",True,False,False,False
+2017,ESBMC-kind,ESBMC,BMC/k-induction,"Southampton, UK",True,False,False,False
+2017,Forester,Forester,Shape analysis,"BUT Brno, Czechia",True,False,False,False
+2017,HipTNT+,HIPTNT,Termination,"NUS, Singapore",True,False,False,False
+2017,Lazy-CSeq,CSeq,Concurrency sequentialization,"GSSI, Italy",True,False,False,False
+2017,Lazy-CSeq-Abs,CSeq,Concurrency sequentialization,"Stellenbosch, ZA",True,False,False,False
+2017,Lazy-CSeq-Swarm,CSeq,Concurrency sequentialization,"Southampton, UK",True,False,False,False
+2017,MU-CSeq,CSeq,Concurrency sequentialization,"Salerno, Italy",True,False,False,False
+2017,PredatorHP,Predator,Shape analysis,"BUT Brno, Czechia",True,False,False,False
+2017,Skink,Skink,CEGAR,"Macquarie, Australia",True,False,False,False
+2017,SMACK,SMACK,BMC/k-induction,"Utah, USA",True,False,False,False
+2017,Symbiotic,Symbiotic,Symbolic execution,"Masaryk, Czechia",True,False,False,False
+2017,SymDIVINE,DIVINE,Symbolic/explicit model checking,"Masaryk, Czechia",True,False,False,False
+2017,UAutomizer,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2017,UKojak,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2017,UL-CSeq,CSeq,Concurrency sequentialization,"Southampton, UK",True,False,False,False
+2017,UTaipan,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2017,VeriAbs,TCS,Abstraction + testing,"TCS, India",True,False,False,False
+2017,Yogar-CBMC,CProver,BMC/k-induction,"NUDT, China",True,False,False,False
+2018,2LS,2LS,BMC/k-induction,"Sussex, UK",True,False,False,False
+2018,AProVE,AProVE,Termination,"RWTH Aachen, Germany",True,False,False,False
+2018,CBMC,CProver,BMC/k-induction,"QMUL, UK",True,False,False,False
+2018,CPA-BAM-BnB,CPAchecker,CEGAR,"ISP RAS, Russia",True,False,False,False
+2018,CPA-BAM-Slicing,CPAchecker,CEGAR,"ISP RAS, Russia",True,False,False,False
+2018,CPA-Seq,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2018,DepthK,DepthK,BMC/k-induction,"UFAM, Brazil",True,False,False,False
+2018,ESBMC-incr,ESBMC,BMC/k-induction,"UFAM, Brazil",True,False,False,False
+2018,ESBMC-kind,ESBMC,BMC/k-induction,"Southampton, UK",True,False,False,False
+2018,Forester,Forester,Shape analysis,"BUT Brno, Czech Republic",True,False,False,False
+2018,InterpChecker,InterpChecker,Other/mixed,"Xidian, China",True,False,False,False
+2018,Map2Check,Map2Check,Symbolic execution,"UFRR, Brazil",True,False,False,False
+2018,PredatorHP,Predator,Shape analysis,"BUT Brno, Czech Republic",True,False,False,False
+2018,Skink,Skink,CEGAR,"Macquarie, Australia",True,False,False,False
+2018,Symbiotic,Symbiotic,Symbolic execution,"Masaryk, Czech Republic",True,False,False,False
+2018,UAutomizer,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2018,UKojak,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2018,UTaipan,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2018,VeriAbs,TCS,Abstraction + testing,"TCS, India",True,False,False,False
+2018,VIAP,VIAP,Other/mixed,"HKUST, China",True,False,False,False
+2018,Yogar-CBMC,CProver,BMC/k-induction,"NUDT, China",True,False,False,False
+2019,2LS,2LS,BMC/k-induction,"Sussex, UK",True,False,False,False
+2019,AProVE,AProVE,Termination,"RWTH Aachen, Germany",True,False,False,False
+2019,CBMC,CProver,BMC/k-induction,"AWS, UK",True,False,False,False
+2019,CBMC-Path,CProver,BMC/k-induction,"UCL, UK",True,False,False,False
+2019,CPA-BAM-BnB,CPAchecker,CEGAR,"ISP RAS, Russia",True,False,False,False
+2019,CPA-Lockator,CPAchecker,CEGAR,"ISP RAS, Russia",True,False,False,False
+2019,CPA-Seq,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2019,DepthK,DepthK,BMC/k-induction,"Manchester, UK",True,False,False,False
+2019,DIVINE-explicit,DIVINE,Symbolic/explicit model checking,"Masaryk, Czechia",True,False,False,False
+2019,DIVINE-SMT,DIVINE,Symbolic/explicit model checking,"Masaryk, Czechia",True,False,False,False
+2019,ESBMC-kind,ESBMC,BMC/k-induction,"Southampton, UK",True,False,False,False
+2019,JayHorn,JayHorn,Abstract interpretation,"Uppsala, Sweden",True,False,False,False
+2019,JBMC,CProver,BMC/k-induction,"Manchester, UK",True,False,False,False
+2019,JPF,JPF,Symbolic/explicit model checking,"KTH, Denmark",True,False,False,False
+2019,Lazy-CSeq,CSeq,Concurrency sequentialization,"GSSI, Italy",True,False,False,False
+2019,Map2Check,Map2Check,Symbolic execution,"UFRR, Brazil",True,False,False,False
+2019,PeSCo,CPAchecker,CEGAR,"Paderborn, Germany",True,False,False,False
+2019,Pinaka,Pinaka,Symbolic execution,"IIT Hyderabad, India",True,False,False,False
+2019,PredatorHP,Predator,Shape analysis,"BUT Brno, Czechia",True,False,False,False
+2019,Skink,Skink,CEGAR,"Macquarie, Australia",True,False,False,False
+2019,SMACK,SMACK,BMC/k-induction,"Utah, USA",True,False,False,False
+2019,SPF,SPF,Symbolic execution,"Stellenbosch, South Africa",True,False,False,False
+2019,Symbiotic,Symbiotic,Symbolic execution,"Masaryk, Czechia",True,False,False,False
+2019,UAutomizer,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2019,UKojak,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2019,UTaipan,Ultimate,CEGAR,"Freiburg, Germany",True,False,False,False
+2019,VeriAbs,TCS,Abstraction + testing,"TCS, India",True,False,False,False
+2019,VeriFuzz,TCS,Fuzzing/testing,"TCS Research, India",True,False,False,False
+2019,VIAP,VIAP,Other/mixed,"HKUST, China",True,False,False,False
+2019,Yogar-CBMC,CProver,BMC/k-induction,"NUDT, China",True,False,False,False
+2019,Yogar-CBMC-Parallel,CProver,BMC/k-induction,"NUDT, China",True,False,False,False
+2020,2ls,2LS,BMC/k-induction,,True,False,False,False
+2020,Brick,Brick,BMC/k-induction,,True,False,False,False
+2020,Cbmc,CProver,BMC/k-induction,,True,False,False,False
+2020,Coastal,Coastal,Symbolic execution,,True,False,False,False
+2020,CPA-BAM-BnB,CPAchecker,CEGAR,,True,False,False,False
+2020,CPA-Lockator,CPAchecker,CEGAR,,True,False,False,False
+2020,CPA-Seq,CPAchecker,CEGAR,,True,False,False,False
+2020,Dartagnan,Dartagnan,Concurrency (SMT-based),,True,False,False,False
+2020,Divine,DIVINE,Symbolic/explicit model checking,,True,False,False,False
+2020,Esbmc,ESBMC,BMC/k-induction,,True,False,False,False
+2020,Gacal,Gacal,Other/mixed,,True,False,False,False
+2020,Java-Ranger,Java-Ranger,Symbolic execution,,True,False,False,False
+2020,JayHorn,JayHorn,Abstract interpretation,,True,False,False,False
+2020,JBmc,CProver,BMC/k-induction,,True,False,False,False
+2020,JDart,JDart,Symbolic execution,,True,False,False,False
+2020,Lazy-CSeq,CSeq,Concurrency sequentialization,,True,False,False,False
+2020,Map2Check,Map2Check,Symbolic execution,,True,False,False,False
+2020,PeSCo,CPAchecker,CEGAR,,True,False,False,False
+2020,Pinaka,Pinaka,Symbolic execution,,True,False,False,False
+2020,PredatorHP,Predator,Shape analysis,,True,False,False,False
+2020,SPF,SPF,Symbolic execution,,True,False,False,False
+2020,Symbiotic,Symbiotic,Symbolic execution,,True,False,False,False
+2020,UAutomizer,Ultimate,CEGAR,,True,False,False,False
+2020,UKojak,Ultimate,CEGAR,,True,False,False,False
+2020,UTaipan,Ultimate,CEGAR,,True,False,False,False
+2020,VeriAbs,TCS,Abstraction + testing,,True,False,False,False
+2020,VeriFuzz,TCS,Fuzzing/testing,,True,False,False,False
+2020,Yogar-Cbmc,CProver,BMC/k-induction,,True,False,False,False
+2021,2LS,2LS,BMC/k-induction,"TU Brno, Czechia",True,False,False,False
+2021,BRICK,BRICK,BMC/k-induction,"Nanjing University, China",True,False,False,False
+2021,CBMC,CProver,BMC/k-induction,"Queen Mary University of London, UK",True,False,False,False
+2021,CPA-BAM-BnB,CPAchecker,CEGAR,"ISP RAS, Russia",True,False,False,False
+2021,CPALockator,CPAchecker,CEGAR,"ISP RAS, Russia",True,False,False,False
+2021,CPAchecker,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2021,Dartagnan,Dartagnan,Concurrency (SMT-based),"University of the Bundeswehr Munich, Germany",True,False,False,False
+2021,DIVINE,DIVINE,Symbolic/explicit model checking,"Masaryk University Brno, Czechia",True,False,False,False
+2021,ESBMC-incr,ESBMC,BMC/k-induction,"Amazon Web Services, USA",True,False,False,False
+2021,ESBMC-kind,ESBMC,BMC/k-induction,"University of Manchester, UK",True,False,False,False
+2021,Frama-C,Frama-C,Other/mixed,"LMU Munich, Germany",True,False,False,False
+2021,Gazer-Theta,Theta,CEGAR,"Budapest University of Technology and Economics, Hungary",True,False,False,False
+2021,Goblint,Goblint,Abstract interpretation,"University of Tartu, Estonia",True,False,False,False
+2021,Korn,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2021,Lazy-CSeq,CSeq,Concurrency sequentialization,"Gran Sasso Science Institute, Italy",True,False,False,False
+2021,PeSCo,CPAchecker,CEGAR,"Paderborn University, Germany",True,False,False,False
+2021,Pinaka,Pinaka,Symbolic execution,"IIT Hyderabad, India",True,False,False,False
+2021,PredatorHP,Predator,Shape analysis,Hors Concours; affiliation shown as --,False,True,False,False
+2021,SMACK,SMACK,BMC/k-induction,"University of Utah, USA",True,False,False,False
+2021,Symbiotic,Symbiotic,Symbolic execution,"Masaryk University Brno, Czechia",True,False,False,False
+2021,UAutomizer,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2021,UKojak,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2021,UTaipan,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2021,VeriAbs,TCS,Abstraction + testing,"Tata Consultancy Services, India",True,False,False,False
+2021,COASTAL,COASTAL,Symbolic execution,Hors Concours; affiliation shown as --,False,True,False,False
+2021,Java-Ranger,Java-Ranger,Symbolic execution,"University of Minnesota, USA",True,False,False,False
+2021,JayHorn,JayHorn,Abstract interpretation,"University of Tehran, Iran",True,False,False,False
+2021,JBMC,CProver,BMC/k-induction,"University of Sussex and Diffblue, UK",True,False,False,False
+2021,JDart,JDart,Symbolic execution,"TU Dortmund, Germany",True,False,False,False
+2021,SPF,SPF,Symbolic execution,Hors Concours; affiliation shown as --,False,True,False,False
+2022,2LS,2LS,BMC/k-induction,"Brno University of Technology, Czechia",True,False,False,False
+2022,AProVE,AProVE,Termination,"RWTH Aachen, Germany",True,False,False,False
+2022,BRICK,BRICK,BMC/k-induction,"Nanjing University, China",True,False,False,False
+2022,CBMC,CProver,BMC/k-induction,"Queen Mary University of London, UK",True,False,False,False
+2022,CoVeriTeam-Verifier-AlgoSelection,CoVeriTeam,Portfolio/meta,Hors Concours,False,True,False,False
+2022,CoVeriTeam-Verifier-ParallelPortfolio,CoVeriTeam,Portfolio/meta,Hors Concours,False,True,False,False
+2022,CPA-BAM-BnB,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2022,CPA-BAM-SMG,CPAchecker,CEGAR,"ISP RAS, Russia",True,False,False,False
+2022,CPALockator,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2022,CPAchecker 2.1,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2022,Crux,Crux,Symbolic execution,"Galois, USA",True,False,False,False
+2022,CSeq,CSeq,Concurrency sequentialization,"Gran Sasso Science Institute, Italy",True,False,False,False
+2022,Dartagnan,Dartagnan,Concurrency (SMT-based),"Bundeswehr University Munich, Germany",True,False,False,False
+2022,Deagle,Deagle,BMC/k-induction,"Tsinghua University, China",True,False,False,False
+2022,DIVINE,DIVINE,Symbolic/explicit model checking,Hors Concours,False,True,False,False
+2022,EBF,EBF,BMC/k-induction,"University of Manchester, UK",True,False,False,False
+2022,ESBMC-incr,ESBMC,BMC/k-induction,Hors Concours,False,True,False,False
+2022,ESBMC-kind,ESBMC,BMC/k-induction,"University of Manchester, UK",True,False,False,False
+2022,Frama-C-SV,Frama-C-SV,Abstract interpretation,"LMU Munich, Germany",True,False,False,False
+2022,Gazer-Theta,Theta,CEGAR,Hors Concours,False,True,False,False
+2022,Goblint,Goblint,Abstract interpretation,"University of Tartu, Estonia",True,False,False,False
+2022,Graves-CPA,CPAchecker,CEGAR,"University of Virginia, United States of America",True,False,False,False
+2022,Infer,Infer,Abstract interpretation,Hors Concours,False,True,False,False
+2022,Korn,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2022,LART,LART,Other/mixed,"Masaryk University, Brno, Czechia",True,False,False,False
+2022,Lazy-CSeq,CSeq,Concurrency sequentialization,Hors Concours,False,True,False,False
+2022,Locksmith,Locksmith,Abstract interpretation,"University of Tartu, Estonia",True,False,False,False
+2022,PeSCo,CPAchecker,CEGAR,"University of Oldenburg, Germany",True,False,False,False
+2022,Pinaka,Pinaka,Symbolic execution,Hors Concours,False,True,False,False
+2022,PredatorHP,Predator,Shape analysis,Hors Concours,False,True,False,False
+2022,SESL,SESL,Other/mixed,"Academy of Sciences, China",True,False,False,False
+2022,SMACK,SMACK,BMC/k-induction,Hors Concours,False,True,False,False
+2022,Symbiotic,Symbiotic,Symbolic execution,"Masaryk University, Brno, Czechia",True,False,False,False
+2022,Theta,Theta,CEGAR,"Budapest University of Technology and Economics, Hungary",True,False,False,False
+2022,UAutomizer,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2022,UGemCutter,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2022,UKojak,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2022,UTaipan,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2022,VeriAbs,TCS,Abstraction + testing,"Tata Consultancy Services, India",True,False,False,False
+2022,VeriFuzz,TCS,Fuzzing/testing,"Tata Consultancy Services, India",True,False,False,False
+2022,COASTAL,COASTAL,Symbolic execution,Hors Concours,False,True,False,False
+2022,GDart,GDart,Symbolic execution,"TU Dortmund, Germany",True,False,False,False
+2022,Java-Ranger,Java-Ranger,Symbolic execution,"University of Minnesota, USA",True,False,False,False
+2022,JayHorn,JayHorn,Abstract interpretation,"Tehran Institute for Advanced Studies, Iran",True,False,False,False
+2022,JBMC,CProver,BMC/k-induction,"University of Sussex and Diffblue, UK",True,False,False,False
+2022,JDart,JDart,Symbolic execution,"TU Dortmund, Germany",True,False,False,False
+2022,SPF,SPF,Symbolic execution,Hors Concours,False,True,False,False
+2023,2LS,2LS,BMC/k-induction,"Brno University of Technology, Czechia",True,False,False,False
+2023,BRICK,BRICK,BMC/k-induction,"Nanjing University, China",True,False,False,False
+2023,Bubaak,Bubaak,CHC/Horn solving,"ISTA, Austria",True,False,False,False
+2023,CBMC,CProver,BMC/k-induction,"Queen Mary University of London, UK",True,False,False,False
+2023,CoVeriTeam-Verifier-AlgoSelection,CoVeriTeam,Portfolio/meta,Hors Concours,False,True,False,False
+2023,CoVeriTeam-Verifier-ParallelPortfolio,CoVeriTeam,Portfolio/meta,Hors Concours,False,True,False,False
+2023,CPA-BAM-BnB,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2023,CPA-BAM-SMG,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2023,CPALockator,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2023,CPAchecker,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2023,Crux,Crux,Symbolic execution,Hors Concours,False,True,False,False
+2023,CSeq,CSeq,Concurrency sequentialization,Hors Concours,False,True,False,False
+2023,Dartagnan,Dartagnan,Concurrency (SMT-based),"Huawei Dresden Research Center, Germany",True,False,False,False
+2023,Deagle,Deagle,BMC/k-induction,"Tsinghua University, China",True,False,False,False
+2023,DIVINE,DIVINE,Symbolic/explicit model checking,Hors Concours,False,True,False,False
+2023,EBF,EBF,BMC/k-induction,"University of Manchester, UK",True,False,False,False
+2023,ESBMC-incr,ESBMC,BMC/k-induction,Hors Concours,False,True,False,False
+2023,ESBMC-kind,ESBMC,BMC/k-induction,"University of Manchester, UK",True,False,False,False
+2023,Frama-C-SV,Frama-C-SV,Abstract interpretation,"LMU Munich, Germany",True,False,False,False
+2023,Gazer-Theta,Theta,CEGAR,Hors Concours,False,True,False,False
+2023,GDart-LLVM,GDart,Symbolic execution,"TU Dortmund, Germany",True,False,False,False
+2023,Goblint,Goblint,Abstract interpretation,"University of Tartu, Estonia",True,False,False,False
+2023,Graves-CPA,CPAchecker,CEGAR,"University of Virginia, USA",True,False,False,False
+2023,Graves-Par,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2023,Infer,Infer,Abstract interpretation,Hors Concours,False,True,False,False
+2023,Korn,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2023,Lazy-CSeq,CSeq,Concurrency sequentialization,Hors Concours,False,True,False,False
+2023,LF-checker,LF-checker,Other/mixed,"University of Manchester, UK",True,False,False,False
+2023,Locksmith,Locksmith,Abstract interpretation,"University of Tartu, Estonia",True,False,False,False
+2023,Mopsa,Mopsa,Abstract interpretation,"Inria and University of Lille, France",True,False,False,False
+2023,PeSCo-CPA,CPAchecker,CEGAR,"University of Oldenburg, Germany",True,False,False,False
+2023,PIChecker,PIChecker,Abstract interpretation,"Xidian University, China",True,False,False,False
+2023,Pinaka,Pinaka,Symbolic execution,Hors Concours,False,True,False,False
+2023,PredatorHP,Predator,Shape analysis,Hors Concours,False,True,False,False
+2023,Symbiotic,Symbiotic,Symbolic execution,"Masaryk University, Brno, Czechia",True,False,False,False
+2023,Theta,Theta,CEGAR,"Budapest University of Technology and Economics, Hungary",True,False,False,False
+2023,UAutomizer,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2023,UGemCutter,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2023,UKojak,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2023,UTaipan,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2023,VeriAbs,TCS,Abstraction + testing,"Tata Consultancy Services, India",True,False,False,False
+2023,VeriAbsL,TCS,Abstraction + testing,"Tata Consultancy Services, India",True,False,False,False
+2023,VeriFuzz,TCS,Fuzzing/testing,"Tata Consultancy Services, India",True,False,False,False
+2023,VeriOover,VeriOover,BMC/k-induction,"Ocean University of China, China",True,False,False,False
+2023,COASTAL,COASTAL,Symbolic execution,Hors Concours,False,True,False,False
+2023,GDart,GDart,Symbolic execution,"TU Dortmund, Germany",True,False,False,False
+2023,Java-Ranger,Java-Ranger,Symbolic execution,"University of Minnesota, USA",True,False,False,False
+2023,JayHorn,JayHorn,Abstract interpretation,Hors Concours,False,True,False,False
+2023,JBMC,CProver,BMC/k-induction,"University of Sussex and Diffblue, UK",True,False,False,False
+2023,JDart,JDart,Symbolic execution,Hors Concours,False,True,False,False
+2023,MLB,MLB,Symbolic execution,"Nanjing University, China",True,False,False,False
+2023,SPF,SPF,Symbolic execution,Hors Concours,False,True,False,False
+2024,2LS,2LS,BMC/k-induction,"Brno University of Technology, Czechia",True,False,False,False
+2024,aise,aise,Other/mixed,"National University of Defense Technology, China",True,False,False,False
+2024,BRICK,BRICK,BMC/k-induction,"Nanjing University, China",True,False,False,False
+2024,Bubaak,Bubaak,CHC/Horn solving,"ISTA, Austria",True,False,False,False
+2024,Bubaak-SpLit,Bubaak,CHC/Horn solving,"ISTA, Austria",True,False,False,False
+2024,CBMC,CProver,BMC/k-induction,Hors Concours,False,True,False,False
+2024,CoVeriTeam-Verifier-AlgoSelection,CoVeriTeam,Portfolio/meta,Hors Concours,False,True,False,False
+2024,CoVeriTeam-Verifier-ParallelPortfolio,CoVeriTeam,Portfolio/meta,Hors Concours,False,True,False,False
+2024,CPA-BAM-BnB,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2024,CPA-BAM-SMG,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2024,CPALockator,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2024,CPAchecker,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2024,CPV,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2024,Crux,Crux,Symbolic execution,Hors Concours,False,True,False,False
+2024,CSeq,CSeq,Concurrency sequentialization,Hors Concours,False,True,False,False
+2024,Dartagnan,Dartagnan,Concurrency (SMT-based),"Huawei Dresden Research Center, Germany",True,False,False,False
+2024,Deagle,Deagle,BMC/k-induction,"Tsinghua University, China; disqualified from several categories, see note",True,False,False,False
+2024,DIVINE,DIVINE,Symbolic/explicit model checking,Hors Concours,False,True,False,False
+2024,EBF,EBF,BMC/k-induction,"University of Manchester, UK",True,False,False,False
+2024,EmergenTheta,Theta,CEGAR,"Budapest University of Technology and Economics, Hungary",True,False,False,False
+2024,ESBMC-incr,ESBMC,BMC/k-induction,Hors Concours,False,True,False,False
+2024,ESBMC-kind,ESBMC,BMC/k-induction,"University of Manchester, UK",True,False,False,False
+2024,Frama-C-SV,Frama-C-SV,Abstract interpretation,"LMU Munich, Germany",True,False,False,False
+2024,Gazer-Theta,Theta,CEGAR,Hors Concours,False,True,False,False
+2024,GDart-LLVM,GDart,Symbolic execution,Hors Concours,False,True,False,False
+2024,Goblint,Goblint,Abstract interpretation,"University of Tartu, Estonia",True,False,False,False
+2024,Graves-CPA,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2024,Graves-Par,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2024,Infer,Infer,Abstract interpretation,Hors Concours,False,True,False,False
+2024,Korn,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2024,Lazy-CSeq,CSeq,Concurrency sequentialization,Hors Concours,False,True,False,False
+2024,LF-checker,LF-checker,Other/mixed,Hors Concours,False,True,False,False
+2024,Locksmith,Locksmith,Abstract interpretation,Hors Concours,False,True,False,False
+2024,Mopsa,Mopsa,Abstract interpretation,"Inria and University of Lille, France",True,False,False,False
+2024,PeSCo-CPA,CPAchecker,CEGAR,Hors Concours,False,True,False,False
+2024,PIChecker,PIChecker,Abstract interpretation,Hors Concours,False,True,False,False
+2024,Pinaka,Pinaka,Symbolic execution,Hors Concours,False,True,False,False
+2024,PredatorHP,Predator,Shape analysis,"Brno University of Technology, Czechia",True,False,False,False
+2024,PROTON,TCS,Termination,"TCS, India",True,False,False,False
+2024,sv-sanitizers,sv-sanitizers,Fuzzing/testing,"University of Tartu, Estonia",True,False,False,False
+2024,Symbiotic,Symbiotic,Symbolic execution,"Masaryk University, Brno, Czechia",True,False,False,False
+2024,Theta,Theta,CEGAR,"Budapest University of Technology and Economics, Hungary",True,False,False,False
+2024,UAutomizer,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2024,UGemCutter,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2024,UKojak,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2024,UTaipan,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2024,VeriAbs,TCS,Abstraction + testing,"Tata Consultancy Services, India",True,False,False,False
+2024,VeriAbsL,TCS,Abstraction + testing,"Tata Consultancy Services, India",True,False,False,False
+2024,VeriOover,VeriOover,BMC/k-induction,Hors Concours,False,True,False,False
+2024,COASTAL,COASTAL,Symbolic execution,Hors Concours,False,True,False,False
+2024,GDart,GDart,Symbolic execution,"TU Dortmund, Germany",True,False,False,False
+2024,Java-Ranger,Java-Ranger,Symbolic execution,Hors Concours,False,True,False,False
+2024,JayHorn,JayHorn,Abstract interpretation,"University of Tehran, Tehran Institute for Advanced Studies, Iran",True,False,False,False
+2024,JBMC,CProver,BMC/k-induction,"University of Sussex and Diffblue, UK",True,False,False,False
+2024,JDart,JDart,Symbolic execution,Hors Concours,False,True,False,False
+2024,MLB,MLB,Symbolic execution,"Nanjing University, China",True,False,False,False
+2024,SPF,SPF,Symbolic execution,Hors Concours,False,True,False,False
+2024,SWAT,SWAT,Symbolic execution,"University of Luebeck, Germany",True,False,False,False
+2025,2LS,2LS,BMC/k-induction,"Brno University of Technology, Czechia",True,False,False,False
+2025,aise,aise,Other/mixed,"National University of Defense Technology, China",True,False,False,False
+2025,AProVE (KoAT + LoAT),AProVE,Termination,"RWTH Aachen, Germany",True,False,False,False
+2025,BRICK,BRICK,BMC/k-induction,"Nanjing University, China",True,False,False,False
+2025,Bubaak,Bubaak,CHC/Horn solving,"ISTA, Austria",True,False,False,False
+2025,Bubaak-SpLit,Bubaak,CHC/Horn solving,"ISTA, Austria",True,False,False,False
+2025,CoOpeRace,CoVeriTeam,Portfolio/meta,"University of Tartu, Estonia; meta verifier",False,False,True,False
+2025,CPAchecker,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2025,CPV,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2025,Dartagnan,Dartagnan,Concurrency (SMT-based),"Huawei Dresden Research Center, Germany",True,False,False,False
+2025,Deagle,Deagle,BMC/k-induction,"Tsinghua University, China",True,False,False,False
+2025,EmergenTheta,Theta,CEGAR,"Budapest University of Technology and Economics, Hungary",True,False,False,False
+2025,ESBMC-incr,ESBMC,BMC/k-induction,"University of Manchester, UK",True,False,False,False
+2025,ESBMC-kind,ESBMC,BMC/k-induction,"University of Manchester, UK",True,False,False,False
+2025,Goblint,Goblint,Abstract interpretation,"University of Tartu, Estonia",True,False,False,False
+2025,Hornix,Hornix,CHC/Horn solving,"University of Lugano, Switzerland",True,False,False,False
+2025,Korn,CPAchecker,CEGAR,"LMU Munich, Germany",True,False,False,False
+2025,Mopsa,Mopsa,Abstract interpretation,"Inria and University of Lille, France",True,False,False,False
+2025,Nacpa,CPAchecker,Portfolio/meta,"LMU Munich, Germany; meta verifier",False,False,True,False
+2025,PROTON,TCS,Termination,"Tata Consulting Services, India",True,False,False,False
+2025,RacerF,RacerF,Abstract interpretation,"Brno University of Technology, Czechia",True,False,False,False
+2025,sv-sanitizers,sv-sanitizers,Fuzzing/testing,"University of Tartu, Estonia",True,False,False,False
+2025,SVF-SVC,SVF-SVC,Abstract interpretation,"University of New South Wales, Australia",True,False,False,False
+2025,Symbiotic,Symbiotic,Symbolic execution,"Masaryk University, Brno, Czechia",True,False,False,False
+2025,Theta,Theta,CEGAR,"Budapest University of Technology and Economics, Hungary",True,False,False,False
+2025,Thorn,Theta,CEGAR,"Budapest University of Technology and Economics, Hungary",True,False,False,False
+2025,UAutomizer,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2025,UGemCutter,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2025,UKojak,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2025,UTaipan,Ultimate,CEGAR,"University of Freiburg, Germany",True,False,False,False
+2025,GDart,GDart,Symbolic execution,"TU Dortmund, Germany",True,False,False,False
+2025,Java-Ranger,Java-Ranger,Symbolic execution,"Ain Shams University, Egypt",True,False,False,False
+2025,JBMC,CProver,BMC/k-induction,"Diffblue, UK",True,False,False,False
+2025,MLB,MLB,Symbolic execution,"Nanjing University, China",True,False,False,False
+2025,SWAT,SWAT,Symbolic execution,"University of Luebeck, Germany",True,False,False,False
+2025,CBMC,CProver,BMC/k-induction,,False,True,False,True
+2025,CPA-BAM-BnB,CPAchecker,CEGAR,,False,True,False,True
+2025,CPA-BAM-SMG,CPAchecker,CEGAR,,False,True,False,True
+2025,CPALockator,CPAchecker,CEGAR,,False,True,False,True
+2025,Crux,Crux,Symbolic execution,,False,True,False,True
+2025,CSeq,CSeq,Concurrency sequentialization,,False,True,False,True
+2025,DIVINE,DIVINE,Symbolic/explicit model checking,,False,True,False,True
+2025,EBF,EBF,BMC/k-induction,,False,True,False,True
+2025,Frama-C-SV,Frama-C-SV,Abstract interpretation,,False,True,False,True
+2025,Gazer-Theta,Theta,CEGAR,,False,True,False,True
+2025,GDart-LLVM,GDart,Symbolic execution,,False,True,False,True
+2025,Graves-CPA,CPAchecker,CEGAR,,False,True,False,True
+2025,Infer,Infer,Abstract interpretation,,False,True,False,True
+2025,Lazy-CSeq,CSeq,Concurrency sequentialization,,False,True,False,True
+2025,LF-checker,LF-checker,Other/mixed,,False,True,False,True
+2025,Locksmith,Locksmith,Abstract interpretation,,False,True,False,True
+2025,PeSCo-CPA,CPAchecker,CEGAR,,False,True,False,True
+2025,PIChecker,PIChecker,Abstract interpretation,,False,True,False,True
+2025,Pinaka,Pinaka,Symbolic execution,,False,True,False,True
+2025,PredatorHP,Predator,Shape analysis,,False,True,False,True
+2025,VeriAbs,TCS,Abstraction + testing,,False,True,False,True
+2025,VeriAbsL,TCS,Abstraction + testing,,False,True,False,True
+2025,VeriOover,VeriOover,BMC/k-induction,,False,True,False,True
+2025,COASTAL,COASTAL,Symbolic execution,,False,True,False,True
+2025,JayHorn,JayHorn,Abstract interpretation,,False,True,False,True
+2025,JDart,JDart,Symbolic execution,,False,True,False,True
+2025,SPF,SPF,Symbolic execution,,False,True,False,True

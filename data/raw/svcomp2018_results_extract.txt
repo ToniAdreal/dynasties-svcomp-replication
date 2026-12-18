@@ -1,0 +1,16 @@
+Source: https://sv-comp.sosy-lab.org/2018/results/results-verified/ (fetched 2026-12-18)
+Ranking by Category:
+ReachSafety: CPA-Seq, VeriAbs, UAutomizer
+MemSafety: Symbiotic, PredatorHP, UKojak
+ConcurrencySafety: Yogar-CBMC, CPA-Seq, CBMC
+NoOverflows: UAutomizer, CPA-Seq, UTaipan
+Termination: UAutomizer, AProVE, CPA-Seq
+SoftwareSystems: CPA-BAM-BnB, UAutomizer, CPA-BAM-Slicing
+FalsificationOverall: CPA-Seq, CBMC, Symbiotic
+Overall: CPA-Seq, UAutomizer, ESBMC-kind
+Participants (21): 2LS (Sussex, UK), AProVE (RWTH Aachen, Germany), CBMC (QMUL, UK), CPA-BAM-BnB (ISP RAS, Russia), CPA-BAM-Slicing (ISP RAS, Russia), CPA-Seq (LMU Munich, Germany), DepthK (UFAM, Brazil), ESBMC-incr (UFAM, Brazil), ESBMC-kind (Southampton, UK), Forester (BUT Brno, Czech Republic), InterpChecker (Xidian, China), Map2Check (UFRR, Brazil), PredatorHP (BUT Brno, Czech Republic), Skink (Macquarie, Australia), Symbiotic (Masaryk, Czech Republic), UAutomizer (Freiburg, Germany), UKojak (Freiburg, Germany), UTaipan (Freiburg, Germany), VeriAbs (TCS, India), VIAP (HKUST, China), Yogar-CBMC (NUDT, China)
+Overall scores (9523 tasks, max 15291): 2LS 4417, CBMC 4541, CPA-Seq 7792, DepthK 219, ESBMC-incr 3835, ESBMC-kind 5476, Symbiotic 4959, UAutomizer 7590, UKojak 4374, UTaipan 4750.
+FalsificationOverall scores (7514 tasks, max 3189): 2LS 678, CBMC 1611, CPA-Seq 2213, DepthK -831, ESBMC-incr 1146, ESBMC-kind 1307, Symbiotic 1461, UAutomizer 1000, UKojak 892, UTaipan 872.
+ReachSafety scores (2941 tasks, max 4775): 2LS 2016, CBMC 2117, CPA-Seq 3058, DepthK 1594, ESBMC-incr 2106, ESBMC-kind 2363, InterpChecker -8183, Symbiotic 2227, UAutomizer 2475, UKojak 1619, UTaipan 1969, VeriAbs 2760.
+MemSafety scores (326 tasks, max 539): 2LS 169, CBMC 132, CPA-Seq 181, DepthK -28, ESBMC-incr 115, ESBMC-kind 238, Forester 83, Map2Check 228, PredatorHP 286, Symbiotic 411, UAutomizer 254, UKojak 265, UTaipan 249.
+SoftwareSystems scores (2842 tasks, max 5014): 2LS 102, CBMC -11, CPA-BAM-BnB 1270, CPA-BAM-Slicing 1050, CPA-Seq 1018, DepthK 255, ESBMC-incr -24, ESBMC-kind 779, InterpChecker 753, Symbiotic 571, UAutomizer 1163, UKojak 727, UTaipan 1050.

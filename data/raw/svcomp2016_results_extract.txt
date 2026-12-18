@@ -1,0 +1,16 @@
+Source: https://sv-comp.sosy-lab.org/2016/results/results-verified/ (fetched 2026-12-18)
+Ranking by Category:
+Arrays: ESBMC, SMACK+Corral, Symbiotic
+BitVectors: CPA-Seq, ESBMC, CPA-kInd
+Heap: PredatorHP, CPA-Seq, Cascade
+Floats: 2LS, Ceagle, CBMC
+IntegersControlFlow: CPA-Seq, CPA-kInd, SMACK+Corral
+Termination: AProVE, UAutomizer, SeaHorn
+Concurrency: MU-CSeq, Lazy-CSeq, CIVL
+DeviceDriversLinux64: CPA-RefSel, CPA-Seq, BLAST
+FalsificationOverall: UAutomizer, SMACK+Corral, CPA-kInd
+Overall: UAutomizer, CPA-Seq, SMACK+Corral
+Participants (35): 2LS (Oxford, UK), AProVE (RWTH Aachen, Germany), BLAST (ISPRAS, Russia), Cascade (NYU, USA), CBMC (QMUL, UK), Ceagle (Tsinghua, China), Ceagle-Absref (Tsinghua, China), CIVL (Delaware, USA), CPA-BAM (Passau, Germany), CPA-kInd (Passau, Germany), CPA-RefSel (Passau, Germany), CPA-Seq (Passau, Germany), DIVINE (Masaryk, Czech Republic), ESBMC (Southampton, UK), ESBMC+DepthK (UFAM, Brazil), Forest (Cantabria, Spain), Forester (BUT Brno, Czech Republic), HIPrec (NUS, Singapore), Impara (Oxford, UK), Lazy-CSeq (GSSI, Italy), LCTD (Aalto, Finland), LPI (VERIMAG, France), Map2Check (UFRR, Brazil), MU-CSeq (Southampton, UK), PAC-MAN (Academia Sinica, Taiwan), PredatorHP (BUT Brno, Czech Republic), SeaHorn (NASA Ames, USA), Skink (Macquarie, Australia), SMACK+Corral (Utah, USA), Symbiotic (Masaryk, Czech Republic), SymDIVINE (Masaryk, Czech Republic), UAutomizer (Freiburg, Germany), UKojak (Freiburg, Germany), UL-CSeq (Stellenbosch, ZA), VVT (TU Vienna, Austria)
+Overall scores (6661 tasks, max 10855): 2LS -38205, CBMC 3386, CPA-BAM 1939, CPA-kInd 4094, CPA-RefSel 2157, CPA-Seq 4794, ESBMC 4145, ESBMC+DepthK 3110, PredatorHP -22393, SMACK+Corral 4223, Symbiotic 1223, UAutomizer 4843, UKojak 1407.
+FalsificationOverall scores (6030 tasks, max 2371): 2LS -2438, CBMC 391, CPA-BAM -1218, CPA-kInd 707, CPA-RefSel 36, CPA-Seq 496, ESBMC 248, ESBMC+DepthK 495, PredatorHP -4333, SMACK+Corral 800, Symbiotic -370, UAutomizer 823, UKojak 339.
+Ranked category task counts: Arrays 183, BitVectors 60, Heap 239, Floats 81, IntegersControlFlow 2331, Termination 631, Concurrency 1016, DeviceDriversLinux64 2120, FalsificationOverall 6030, Overall 6661.

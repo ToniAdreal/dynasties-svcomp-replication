@@ -1,0 +1,34 @@
+period,technique,share
+2015-2016,Abstract interpretation,0.0145
+2015-2016,BMC/k-induction,0.3188
+2015-2016,CEGAR,0.413
+2015-2016,CHC/Horn solving,0.058
+2015-2016,Concurrency sequentialization,0.0725
+2015-2016,Shape analysis,0.058
+2015-2016,Symbolic execution,0.0145
+2015-2016,Termination,0.0507
+2017-2019,Abstraction + testing,0.04
+2017-2019,BMC/k-induction,0.2267
+2017-2019,CEGAR,0.54
+2017-2019,Concurrency sequentialization,0.0333
+2017-2019,Shape analysis,0.0467
+2017-2019,Symbolic execution,0.0667
+2017-2019,Symbolic/explicit model checking,0.0067
+2017-2019,Termination,0.04
+2020-2022,Abstraction + testing,0.0556
+2020-2022,BMC/k-induction,0.0988
+2020-2022,CEGAR,0.5432
+2020-2022,Concurrency sequentialization,0.0494
+2020-2022,Shape analysis,0.0185
+2020-2022,Symbolic execution,0.2222
+2020-2022,Termination,0.0123
+2023-2025,Abstract interpretation,0.037
+2023-2025,Abstraction + testing,0.0617
+2023-2025,BMC/k-induction,0.1049
+2023-2025,CEGAR,0.4691
+2023-2025,CHC/Horn solving,0.0494
+2023-2025,Concurrency (SMT-based),0.0309
+2023-2025,Fuzzing/testing,0.0185
+2023-2025,Shape analysis,0.0185
+2023-2025,Symbolic execution,0.1667
+2023-2025,Termination,0.0432

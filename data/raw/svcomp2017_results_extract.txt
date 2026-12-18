@@ -1,0 +1,14 @@
+Source: https://sv-comp.sosy-lab.org/2017/results/index.php (fetched 2026-12-18; fetched text truncated after MemSafety row, rankings and participant header complete)
+Ranking by Category:
+ReachSafety: SMACK, CPA-Seq, UAutomizer
+MemSafety: PredatorHP, UAutomizer, Symbiotic
+ConcurrencySafety: Yogar-CBMC, Lazy-CSeq-Abs, Lazy-CSeq-Swarm
+Overflows: SMACK, UAutomizer, UTaipan
+Termination: UAutomizer, AProVE, CPA-Seq
+SoftwareSystems: SMACK, UTaipan, UAutomizer
+FalsificationOverall: CBMC, ESBMC-kind, ESBMC-incr
+Overall: UAutomizer, SMACK, CPA-Seq
+Participants (32): 2LS (Sussex, UK), AProVE (RWTH Aachen, Germany), BLAST (ISP RAS, Russia), CBMC (Queen Mary, UK), Ceagle (Tsinghua, China), CIVL (Delaware, USA), ConSequence (TCS, India), CPA-BAM-BnB (ISP RAS, Russia), CPA-kInd (Passau, Germany), CPA-Seq (Passau, Germany), DepthK (UFRR, Brazil), ESBMC (Oxford, UK), ESBMC-falsi (Stellenbosch, ZA), ESBMC-incr (Southampton, UK), ESBMC-kind (Southampton, UK), Forester (BUT Brno, Czechia), HipTNT+ (NUS, Singapore), Lazy-CSeq (GSSI, Italy), Lazy-CSeq-Abs (Stellenbosch, ZA), Lazy-CSeq-Swarm (Southampton, UK), MU-CSeq (Salerno, Italy), PredatorHP (BUT Brno, Czechia), Skink (Macquarie, Australia), SMACK (Utah, USA), Symbiotic (Masaryk, Czechia), SymDIVINE (Masaryk, Czechia), UAutomizer (Freiburg, Germany), UKojak (Freiburg, Germany), UL-CSeq (Southampton, UK), UTaipan (Freiburg, Germany), VeriAbs (TCS, India), Yogar-CBMC (NUDT, China)
+ReachSafety scores (2897 tasks, max 4696): 2LS 1038, CBMC 2154, Ceagle 2170, CPA-kInd 2156, CPA-Seq 2862, DepthK 1552, ESBMC 1125, ESBMC-falsi 583, ESBMC-incr 1810, ESBMC-kind 1940, SMACK 3432, Symbiotic 2063, UAutomizer 2372, UKojak 1564, UTaipan 1894.
+MemSafety scores (328 tasks, max 541): 2LS -918, CBMC 219, Ceagle 138, CPA-kInd 0, CPA-Seq 88, DepthK 27, ESBMC -85, ESBMC-falsi -65, ESBMC-incr 80, ESBMC-kind 191, PredatorHP 319, SMACK 150, Symbiotic 304, UAutomizer 308, UKojak 268, UTaipan 296.
+Note: 2017 introduced property-first category structure (8 ranked categories). Overall full score row not in fetched text; medal cross-check for ReachSafety/MemSafety consistent with scores.

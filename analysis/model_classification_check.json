@@ -1,0 +1,187 @@
+{
+ "model": "gpt-oss:20b",
+ "meta": "[{\"model\": \"gpt-oss:20b\", \"total_duration\": 71244864507, \"eval_count\": 364}, {\"model\": \"gpt-oss:20b\", \"total_duration\": 28641407031, \"eval_count\": 265}, {\"model\": \"gpt-oss:20b\", \"total_duration\": 41220733407, \"eval_count\": 413}, {\"model\": \"gpt-oss:20b\", \"total_duration\": 34622188023, \"eval_count\": 373}, {\"model\": \"gpt-oss:20b\", \"total_duration\": 42423897385, \"eval_count\": 406}]",
+ "ollama_ps": "NAME           ID              SIZE      PROCESSOR          CONTEXT    RUNNER      UNTIL              \ngpt-oss:20b    f38aa0c53da5    5.3 GB    23%/77% CPU/GPU    8192       llamacpp    9 minutes from now",
+ "n_entries": 65,
+ "n_agree": 30,
+ "agreement_rate": 0.4615,
+ "disagreements": [
+  {
+   "entry": "2LS",
+   "model": "CEGAR",
+   "dataset": "BMC/k-induction"
+  },
+  {
+   "entry": "2ls",
+   "model": "CEGAR",
+   "dataset": "BMC/k-induction"
+  },
+  {
+   "entry": "BLAST",
+   "model": "Abstract interpretation",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "BLAST 2.7.3",
+   "model": "Abstract interpretation",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "Bubaak",
+   "model": "Symbolic execution",
+   "dataset": "CHC/Horn solving"
+  },
+  {
+   "entry": "Bubaak-SpLit",
+   "model": "Symbolic execution",
+   "dataset": "CHC/Horn solving"
+  },
+  {
+   "entry": "CPA-BAM-BnB",
+   "model": "BMC/k-induction",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "CPA-BAM-SMG",
+   "model": "Shape analysis",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "CPA-BAM-Slicing",
+   "model": "Abstract interpretation",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "CSeq",
+   "model": "CEGAR",
+   "dataset": "Concurrency sequentialization"
+  },
+  {
+   "entry": "Cascade",
+   "model": "CEGAR",
+   "dataset": "Abstract interpretation"
+  },
+  {
+   "entry": "Dartagnan",
+   "model": "Abstract interpretation",
+   "dataset": "Concurrency (SMT-based)"
+  },
+  {
+   "entry": "Deagle",
+   "model": "CEGAR",
+   "dataset": "BMC/k-induction"
+  },
+  {
+   "entry": "Graves-CPA",
+   "model": "Abstract interpretation",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "JPF",
+   "model": "Symbolic execution",
+   "dataset": "Symbolic/explicit model checking"
+  },
+  {
+   "entry": "Java-Ranger",
+   "model": "Abstract interpretation",
+   "dataset": "Symbolic execution"
+  },
+  {
+   "entry": "Lazy-CSeq-Abs",
+   "model": "Abstract interpretation",
+   "dataset": "Concurrency sequentialization"
+  },
+  {
+   "entry": "Lazy-CSeq-Swarm",
+   "model": "Symbolic execution",
+   "dataset": "Concurrency sequentialization"
+  },
+  {
+   "entry": "MLB",
+   "model": "BMC/k-induction",
+   "dataset": "Symbolic execution"
+  },
+  {
+   "entry": "MU-CSeq",
+   "model": "BMC/k-induction",
+   "dataset": "Concurrency sequentialization"
+  },
+  {
+   "entry": "PROTON",
+   "model": "CHC/Horn solving",
+   "dataset": "Termination"
+  },
+  {
+   "entry": "PeSCo",
+   "model": "Symbolic execution",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "PeSCo-CPA",
+   "model": "Abstract interpretation",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "Predator",
+   "model": "Symbolic execution",
+   "dataset": "Shape analysis"
+  },
+  {
+   "entry": "PredatorHP",
+   "model": "Symbolic execution",
+   "dataset": "Shape analysis"
+  },
+  {
+   "entry": "SMACK",
+   "model": "Abstract interpretation",
+   "dataset": "BMC/k-induction"
+  },
+  {
+   "entry": "SeaHorn",
+   "model": "Symbolic execution",
+   "dataset": "CHC/Horn solving"
+  },
+  {
+   "entry": "UAutomizer",
+   "model": "Abstract interpretation",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "UGemCutter",
+   "model": "Abstract interpretation",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "UKojak",
+   "model": "Abstract interpretation",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "UTaipan",
+   "model": "Abstract interpretation",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "Ultimate Automizer",
+   "model": "Abstract interpretation",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "Ultimate Kojak",
+   "model": "Abstract interpretation",
+   "dataset": "CEGAR"
+  },
+  {
+   "entry": "VeriAbs",
+   "model": "Abstract interpretation",
+   "dataset": "Abstraction + testing"
+  },
+  {
+   "entry": "VeriAbsL",
+   "model": "Abstract interpretation",
+   "dataset": "Abstraction + testing"
+  }
+ ],
+ "missing": [],
+ "note": "Model output is a first pass only; dataset labels come from SV-COMP system descriptions / tool papers. Disagreements were reviewed against those sources; no dataset label was changed on model authority alone."
+}

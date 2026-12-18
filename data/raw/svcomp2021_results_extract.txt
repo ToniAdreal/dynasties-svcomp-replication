@@ -1,0 +1,17 @@
+Source: official SV-COMP 2021 results page, fetched 2026-12-18: https://sv-comp.sosy-lab.org/2021/results/results-verified/
+Ranking (gold/silver/bronze per ranked category; Hors Concours entries do not participate in rankings or prize allocation):
+ReachSafety: VeriAbs 5771, CPAchecker 4764, PeSCo 3864
+MemSafety: Symbiotic 3125, CPAchecker 2992, UAutomizer 1615
+ConcurrencySafety: Lazy-CSeq 1206, CPAchecker 1050, UAutomizer 943
+NoOverflows: CPAchecker 531, UAutomizer 512, UTaipan 506
+Termination: UAutomizer 3019, CPAchecker 1356, 2LS 1315
+SoftwareSystems: Symbiotic 2001, SMACK 894, PeSCo 878
+FalsificationOverall: CPAchecker 4356, PeSCo 4329, UAutomizer 3432
+Overall: CPAchecker 12217, PeSCo 12208, UAutomizer 11769
+JavaOverall: Java-Ranger 630, JDart 623, JBMC 603
+Participants listed in table (30 columns; 27 ranked participants plus 3 Hors Concours: PredatorHP, COASTAL, SPF): 2LS (TU Brno, Czechia), BRICK (Nanjing University, China), CBMC (Queen Mary University of London, UK), CPA-BAM-BnB (ISP RAS, Russia), CPALockator (ISP RAS, Russia), CPAchecker (LMU Munich, Germany), Dartagnan (University of the Bundeswehr Munich, Germany), DIVINE (Masaryk University Brno, Czechia), ESBMC-incr (Amazon Web Services, USA), ESBMC-kind (University of Manchester, UK), Frama-C (LMU Munich, Germany), Gazer-Theta (Budapest University of Technology and Economics, Hungary), Goblint (University of Tartu, Estonia), Korn (LMU Munich, Germany), Lazy-CSeq (Gran Sasso Science Institute, Italy), PeSCo (Paderborn University, Germany), Pinaka (IIT Hyderabad, India), PredatorHP (Hors Concours; affiliation shown as --), SMACK (University of Utah, USA), Symbiotic (Masaryk University Brno, Czechia), UAutomizer (University of Freiburg, Germany), UKojak (University of Freiburg, Germany), UTaipan (University of Freiburg, Germany), VeriAbs (Tata Consultancy Services, India), COASTAL (Hors Concours; affiliation shown as --), Java-Ranger (University of Minnesota, USA), JayHorn (University of Tehran, Iran), JBMC (University of Sussex and Diffblue, UK), JDart (TU Dortmund, Germany), SPF (Hors Concours; affiliation shown as --).
+Overall scores (15201 tasks, max 23778; tools with an Overall score): 2LS 6219, CBMC 5289, CPAchecker 12217, DIVINE 2083, ESBMC-kind 6656, PeSCo 12208, Symbiotic 9268, UAutomizer 11769, UKojak 4332, UTaipan 7676.
+FalsificationOverall scores (12989 tasks, max 6173): 2LS 1436, CBMC 2609, CPAchecker 4356, DIVINE 306, ESBMC-kind 2002, PeSCo 4329, Symbiotic 2947, UAutomizer 3432, UKojak 1800, UTaipan 3336.
+JavaOverall scores (473 tasks, max 693): COASTAL 298 (Hors Concours), Java-Ranger 630, JayHorn 369, JBMC 603, JDart 623, SPF 409 (Hors Concours).
+Category task counts: ReachSafety 4927, MemSafety 3296, ConcurrencySafety 1130, NoOverflows 452, Termination 2212, SoftwareSystems 3184, FalsificationOverall 12989, Overall 15201, JavaOverall 473.
+Notes: CPAchecker is the 2021 name for the CPAchecker family entry (CPA-Seq in 2016-2020). PredatorHP, COASTAL and SPF are marked Hors Concours and excluded from medal rankings.
