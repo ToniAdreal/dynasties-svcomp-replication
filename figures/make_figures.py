@@ -334,3 +334,89 @@ ax.set_yticks(range(len(items))); ax.set_yticklabels([i[0] for i in items], font
 style(ax, "Spearman rho (HHI vs year), bootstrap 95% CI")
 save(fig, "fig16.pdf")
 print("ALL FIGURES DONE")
+
+# ===== Readability fixes merged 2026-12-18 (fig06/fig12/fig14, layout only) =====
+# ---- fig06 fixed: manual label offsets, zoomed axes, 2015 annotated ----
+fig, ax = plt.subplots(figsize=(3.6, 2.9))
+medal_hhi = {r["year"]: r["hhi"] for r in A["concentration"]["entry_321_meta"]}
+pts = []
+for r in A["score_hhi"]:
+    if r["score_hhi"] is None: continue
+    pts.append((r["year"], medal_hhi[r["year"]], r["score_hhi"]))
+xs = [p[1] for p in pts]; ys = [p[2] for p in pts]
+ax.scatter(xs, ys, color=NAVY, s=30, zorder=3)
+offsets = {2015:(6,4), 2016:(-22,-10), 2018:(6,4), 2019:(-24,5), 2020:(6,-9),
+           2021:(-10,7), 2022:(7,3), 2023:(-26,-11), 2024:(6,5), 2025:(-8,-12)}
+for yr, x, y in pts:
+    dx, dy = offsets.get(yr, (4,4))
+    ax.annotate(str(yr), (x, y), fontsize=6.8, xytext=(dx, dy), textcoords="offset points",
+                arrowprops=dict(arrowstyle="-", color="#bbbbbb", lw=0.5) if abs(dx)>14 else None)
+ax.set_xlim(0.075, 0.175); ax.set_ylim(0.085, 0.415)
+ax.plot([0.075,0.175],[0.075,0.175], "--", color=WARMGREY, lw=1)
+ax.annotate("2015: small scored\nfield (6 tools)", xy=(medal_hhi[2015], [p[2] for p in pts if p[0]==2015][0]),
+            xytext=(0.128, 0.30), fontsize=6.8, color="#555555",
+            arrowprops=dict(arrowstyle="->", color=WARMGREY, lw=0.8))
+ax.text(0.98, 0.04, "2017: score data missing", transform=ax.transAxes, ha="right", fontsize=7, color=WARMGREY)
+style(ax, "Medal HHI (entry, 3/2/1)", "Score HHI (Overall)")
+save(fig, "fig06.pdf")
+
+# ---- fig12 fixed: full-width, vertical champion names inside tall bars, runner-up row below ----
+champ, runner = {}, {}
+for m in medals:
+    if m["harmonized"] == "Overall" and m["rank"] == 1: champ[m["year"]] = m["entry"]
+    if m["harmonized"] == "Overall" and m["rank"] == 2: runner[m["year"]] = m["entry"]
+colors = {c: col for c, col in zip(overall_champs, [NAVY, BRICK, OLIVE, WARMGREY])}
+fig, ax = plt.subplots(figsize=(7.2, 2.7)); ax.set_xlim(2014.3, 2025.7); ax.set_ylim(-0.85, 1.25); ax.axis("off")
+for y in YEARS:
+    c = champ[y]
+    ax.add_patch(FancyBboxPatch((y-0.40, 0.30), 0.80, 0.85, boxstyle="round,pad=0.02", fc=colors[c], ec="none"))
+    ax.text(y, 0.725, c, ha="center", va="center", fontsize=7.5, color="white", rotation=90, weight="bold")
+    ax.text(y, 0.12, str(y), ha="center", fontsize=7.5, weight="bold")
+    if y in runner:
+        ax.text(y, -0.08, runner[y], ha="center", va="top", fontsize=6.2, color="#666666", rotation=38)
+ax.text(2014.35, -0.62, "runner-up:", fontsize=6.5, color="#666666", ha="left")
+handles = [mpatches.Patch(color=colors[c], label=c) for c in overall_champs]
+ax.legend(handles=handles, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.18), ncol=4, fontsize=7)
+save(fig, "fig12.pdf")
+
+# ---- fig14 fixed: short labels, taller, short x label ----
+def shift_ci(unit_meta=True, reps=600, seed=7):
+    rng = random.Random(seed)
+    pool_a = [m for m in medals if 2017 <= m["year"] <= 2019 and (unit_meta or not m["is_meta"])]
+    pool_b = [m for m in medals if 2023 <= m["year"] <= 2025 and (unit_meta or not m["is_meta"])]
+    def shares(pool):
+        tot = sum(m["points_321"] for m in pool); s = {}
+        for m in pool: s[m["technique"]] = s.get(m["technique"], 0) + m["points_321"]
+        return {k: v/tot for k, v in s.items()}
+    techs = sorted({m["technique"] for m in pool_a+pool_b})
+    boots = {t: [] for t in techs}
+    for _ in range(reps):
+        sa = shares([rng.choice(pool_a) for _ in pool_a]); sb = shares([rng.choice(pool_b) for _ in pool_b])
+        for t in techs: boots[t].append(sb.get(t,0)-sa.get(t,0))
+    return {t: (sorted(b)[int(0.025*reps)], sorted(b)[int(0.975*reps)]) for t,b in boots.items()}
+
+SHORT = {"BMC/k-induction":"BMC/k-induction","CEGAR":"CEGAR","CHC/Horn solving":"CHC/Horn",
+ "Abstract interpretation":"Abstract interp.","Symbolic execution":"Symbolic exec.",
+ "Concurrency (SMT-based)":"Concurrency (SMT)","Concurrency sequentialization":"Concurrency seq.",
+ "Shape analysis":"Shape analysis","Abstraction + testing":"Abstraction+test",
+ "Fuzzing/testing":"Fuzzing/testing","Termination":"Termination",
+ "Symbolic/explicit model checking":"Symb./explicit MC"}
+fig, ax = plt.subplots(figsize=(3.6, 4.0))
+shifts_in = A["technique"]["shift_2023_25_minus_2017_19"]
+shifts_ex = A["technique_no_meta"]["shift_2023_25_minus_2017_19"]
+ci_in, ci_ex = shift_ci(True), shift_ci(False)
+techs14 = sorted(shifts_in, key=lambda t: shifts_in[t])
+for i, tname in enumerate(techs14):
+    for shift, ci, c, dy in [(shifts_in, ci_in, NAVY, 0.18), (shifts_ex, ci_ex, GREYBLUE, -0.18)]:
+        v = shift[tname]*100; lo, hi = ci.get(tname,(shift[tname],shift[tname]))[0]*100, ci.get(tname,(shift[tname],shift[tname]))[1]*100
+        ax.errorbar(v, i+dy, xerr=[[v-lo],[hi-v]], fmt="o", ms=3.2, color=c, ecolor=c, elinewidth=1, capsize=2)
+ax.axvline(0, color=WARMGREY, ls="--", lw=1)
+ax.set_yticks(range(len(techs14))); ax.set_yticklabels([SHORT.get(t,t) for t in techs14], fontsize=7)
+ax.set_ylim(-0.7, len(techs14)-0.3)
+style(ax, "Shift (pp), 2023-25 minus 2017-19")
+ax.legend(handles=[plt.Line2D([],[],marker="o",color=NAVY,ls="",label="Meta included"),
+                   plt.Line2D([],[],marker="o",color=GREYBLUE,ls="",label="Meta excluded")],
+          frameon=False, loc="lower right", fontsize=7)
+save(fig, "fig14.pdf")
+print("done")
+
